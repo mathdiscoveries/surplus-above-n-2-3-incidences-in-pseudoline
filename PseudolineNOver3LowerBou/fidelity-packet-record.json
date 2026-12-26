@@ -1,0 +1,96 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "77cb98b63a7be3d6d0a73775df7350003b1ed9507bb77f0c764820c6d036e55a",
+    "lake-manifest.json": "a174b96df2526758bfd70f6a4d61538779555e563ae0ee050b62679ae80b3892",
+    "lakefile.toml": "ec477092dfc75b0cdc292bb7e60a7dbe26f2629563af1df850fa9a5a429bb57a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "fff36542f5ae2bd9cc94de5d6637131dff741f73adfbffd8141bce43b369964c",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.mult",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PseudolineNOver3LowerBou.WiringDiagram.height",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PseudolineNOver3LowerBou.level",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PseudolineNOver3LowerBou.small_mult",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PseudolineNOver3LowerBou.small_mult_wiring",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "PseudolineNOver3LowerBou.sum_mult_mul_pred",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      }
+    ],
+    "nonvacuity": {
+      "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn": "∃ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), True",
+      "PseudolineNOver3LowerBou.small_mult": "∃ (_ : PseudolineNOver3LowerBou.WiringTheorem), True",
+      "PseudolineNOver3LowerBou.small_mult_wiring": "True",
+      "PseudolineNOver3LowerBou.sum_mult_mul_pred": "∃ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), True",
+      "PseudolineNOver3LowerBou.vertices_finite": "∃ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn": "87458f58c2eaaeca3213773a6753eabf3e7dae3a8fac0b9776d6a6594147ce59",
+      "PseudolineNOver3LowerBou.small_mult": "97466a61ac8fa8a22883fc7a334dfe448b43eaafeea5848d5b21cefbe8519a08",
+      "PseudolineNOver3LowerBou.small_mult_wiring": "a19da970d7b2c5b132e8692456e394e2f628ae8993707b3084199198a57a220c",
+      "PseudolineNOver3LowerBou.sum_mult_mul_pred": "6052936e8eb129973c5d05d02b2e43ca1a5df5d1c30646e135ff459e4d5d13de",
+      "PseudolineNOver3LowerBou.vertices_finite": "f7e6654778a889950e6296e1a5f60090340c08adb504a6eed7c62742b965d366"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "PseudolineNOver3LowerBou"
+}

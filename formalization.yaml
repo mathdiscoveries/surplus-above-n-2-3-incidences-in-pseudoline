@@ -1,0 +1,330 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A Uniform Surplus Above n^2/3 Incidences for Low-Multiplicity Pseudoline Arrangements"
+  description: "There is an absolute constant δ in (0, 1) such that every arrangement of n ≥ 3 pseudolines in the real projective plane, not all through one point, with at most δn pseudolines through each point, has more than (1/3 + δ)n² incidences. Some pseudoline then contains at least ⌈n/3⌉ + 1 vertices. Pseudolines are arbitrary topological curves. Lean proves 5 of 5 compared statements. The main theorem assumes one published theorem that Mathlib lacks, that every arrangement of pseudolines, not all through one point, is isomorphic to a wiring diagram. The same bound for wiring diagrams has no such assumption. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/surplus-above-n-2-3-incidences-in-pseudoline"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "cs.CG", "math.MG"]
+  msc2020: ["52C30", "52C35", "52C10"]
+
+sources:
+  - title: "A Uniform Surplus Above n^2/3 Incidences for Low-Multiplicity Pseudoline Arrangements"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/surplus-above-n-2-3-incidences-in-pseudoline"
+    type: paper
+    location: "https://mathdiscoveries.org/results/surplus-above-n-2-3-incidences-in-pseudoline"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Pseudoline arrangements"
+    authors:
+      - "Stefan Felsner"
+      - "Jacob E. Goodman"
+    id: "https://www.csun.edu/~ctoth/Handbook/chap5.pdf"
+    type: paper
+    location: "Handbook of Discrete and Computational Geometry, 3rd edition (2017), Chapter 5, Theorem 5.1.4"
+    relationship: background
+    author_endorsement: n/a
+    note: "Every arrangement of pseudolines is isomorphic to a wiring diagram. The hypothesis `WiringTheorem` is this theorem for arrangements whose pseudolines do not all pass through one point."
+  - title: "Proof of a conjecture of Burr, Grünbaum, and Sloane"
+    authors:
+      - "Jacob E. Goodman"
+    id: "https://www.sciencedirect.com/science/article/pii/0012365X80900965"
+    type: paper
+    location: "Discrete Mathematics 32 (1980), 27–35"
+    relationship: background
+    author_endorsement: n/a
+    note: "A duality principle for arrangements of pseudolines. The handbook chapter attributes the wiring diagram theorem to this paper. Only the abstract was read."
+  - title: "A Note on Weak Dirac Conjecture"
+    authors:
+      - "Zeye Han"
+    id: "https://arxiv.org/abs/1701.06266"
+    type: paper
+    location: "Theorem 9"
+    relationship: background
+    author_endorsement: n/a
+    note: "A point on at least ⌈n/3⌉ + 1 of the spanned lines. By duality this is the integer consequence for straight lines."
+  - title: "Spanned lines and Langer's inequality"
+    authors:
+      - "Frank de Zeeuw"
+    id: "https://arxiv.org/abs/1802.08015"
+    type: paper
+    location: "Theorem 1.1"
+    relationship: background
+    author_endorsement: n/a
+    note: "At least n(n + 3)/3 incidences over the complex numbers when at most 2n/3 points are collinear. It applies to straight lines."
+  - title: "Logarithmic orbifold Euler numbers of surfaces with applications"
+    authors:
+      - "Adrian Langer"
+    id: "https://arxiv.org/abs/math/0012180"
+    type: paper
+    location: "Proposition 11.3.1"
+    relationship: background
+    author_endorsement: n/a
+    note: "The lower bound n²/3 + n for the incidences of n complex projective lines with no point on more than 2n/3 of them."
+  - title: "The Dirac–Goodman–Pollack Conjecture"
+    authors:
+      - "Adrian Dumitrescu"
+    id: "https://arxiv.org/abs/2204.06101"
+    type: paper
+    location: "Theorems 8 and 9"
+    relationship: background
+    author_endorsement: n/a
+    note: "Linearly many pseudolines with linearly many vertices each, and the constant 1/845 for one pseudoline."
+  - title: "A Pseudoline Counterexample to the Strong Dirac Conjecture"
+    authors:
+      - "Ben D. Lund"
+      - "George B. Purdy"
+      - "Justin W. Smith"
+    id: "https://arxiv.org/abs/1202.3110"
+    type: paper
+    location: "Theorem 3"
+    relationship: background
+    author_endorsement: n/a
+    note: "Arrangements of 18j + 7 pseudolines with at most 8j + 2 vertices on each."
+  - title: "A t_k Inequality for Arrangements of Pseudolines"
+    authors:
+      - "I. N. Shnurnikov"
+    id: "https://doi.org/10.1007/s00454-015-9744-4"
+    type: paper
+    location: "Discrete & Computational Geometry 55 (2016), 284–295, arXiv:1203.1296"
+    relationship: background
+    author_endorsement: n/a
+    note: "A linear inequality between the numbers of vertices of each multiplicity."
+  - title: "A new progress on Weak Dirac conjecture"
+    authors:
+      - "Hoang-Ha Pham"
+      - "Tien-Cuong Phi"
+    id: "https://arxiv.org/abs/1607.08398"
+    type: paper
+    location: "Main theorem 1"
+    relationship: background
+    author_endorsement: n/a
+    note: "A point on at least n/26 + 2 spanned lines."
+  - title: "Progress on Dirac's conjecture"
+    authors:
+      - "Michael S. Payne"
+      - "David R. Wood"
+    id: "https://arxiv.org/abs/1207.3594"
+    type: paper
+    location: "Theorem 4"
+    relationship: background
+    author_endorsement: n/a
+    note: "At least n²/37 incidences in the plane when at most n/37 points are collinear."
+  - title: "Hirzebruch-type inequalities viewed as tools in combinatorics"
+    authors:
+      - "Piotr Pokora"
+    id: "https://arxiv.org/abs/1808.09167"
+    type: paper
+    location: "Theorems 1.3 and 5.6"
+    relationship: background
+    author_endorsement: n/a
+    note: "A survey of linear inequalities between the numbers of vertices of each multiplicity."
+  - title: "Ordinary lines, point degrees, and matroid density"
+    authors:
+      - "Matthew E. Kroeker"
+      - "Ben Lund"
+    id: "https://arxiv.org/abs/2610.21415"
+    type: paper
+    location: "Theorem 1.3"
+    relationship: background
+    author_endorsement: n/a
+    note: "One point of large degree for complex point sets."
+  - title: "Characterizing real-representable matroids with large average hyperplane-size"
+    authors:
+      - "Rutger Campbell"
+      - "Matthew E. Kroeker"
+      - "Ben Lund"
+    id: "https://arxiv.org/abs/2410.05513"
+    type: paper
+    location: "Theorem 1.3"
+    relationship: background
+    author_endorsement: n/a
+    note: "Average sizes of hyperplanes in real-representable matroids."
+  - title: "Über Vielseite der projektiven Ebene"
+    authors:
+      - "Eberhard Melchior"
+    id: "https://zbmath.org/0025.09105"
+    type: paper
+    location: "Deutsche Mathematik 5 (1941), 461–475"
+    relationship: background
+    author_endorsement: n/a
+    note: "The source of Melchior’s inequality, which the written proof uses and the Lean proof does not need. Only the reviews were read."
+  - title: "Zonotopal tilings and the Bohne–Dress theorem"
+    authors:
+      - "Jürgen Richter-Gebert"
+      - "Günter M. Ziegler"
+    id: "https://science-to-touch.com/Articles/jrg/13_BohneDress.pdf"
+    type: paper
+    location: "Theorem 1.7"
+    relationship: background
+    author_endorsement: n/a
+    note: "The correspondence between zonotopal tilings and liftings of oriented matroids."
+  - title: "Random sorting networks"
+    authors:
+      - "Omer Angel"
+      - "Alexander E. Holroyd"
+      - "Dan Romik"
+      - "Bálint Virág"
+    id: "https://arxiv.org/abs/math/0609538"
+    type: paper
+    location: "Theorem 1"
+    relationship: background
+    author_endorsement: n/a
+    note: "The limit shape of uniformly random networks of adjacent swaps."
+  - title: "The Archimedean limit of random sorting networks"
+    authors:
+      - "Duncan Dauvergne"
+    id: "https://arxiv.org/abs/1802.08934"
+    type: paper
+    location: "Theorem 1"
+    relationship: background
+    author_endorsement: n/a
+    note: "Trajectories in uniformly random sorting networks follow sine curves."
+  - title: "On the lattice property of the plane and some problems of Dirac, Motzkin and Erdős in combinatorial geometry"
+    authors:
+      - "József Beck"
+    id: "https://www.researchwithrutgers.org/en/publications/on-the-lattice-property-of-the-plane-and-some-problems-of-dirac-m/"
+    type: paper
+    location: "Combinatorica 3 (1983), 281–297"
+    relationship: background
+    author_endorsement: n/a
+    note: "A point on at least c n spanned lines. Only the abstract was read."
+  - title: "Extremal problems in discrete geometry"
+    authors:
+      - "Endre Szemerédi"
+      - "William T. Trotter"
+    id: "https://trotter.math.gatech.edu/papers/38.pdf"
+    type: paper
+    location: "Theorem 3"
+    relationship: background
+    author_endorsement: n/a
+    note: "A point on more than c n spanned lines, from an upper bound for incidences."
+  - title: "Pseudoline arrangement graphs: degree sequences and eccentricities"
+    authors:
+      - "Sandip Das"
+      - "Siddani Bhaskara Rao"
+      - "Uma kant Sahoo"
+    id: "https://arxiv.org/abs/2103.02283"
+    type: paper
+    location: "Theorem 1"
+    relationship: background
+    author_endorsement: n/a
+    note: "Vertex counts of simple arrangements in wiring diagrams."
+  - title: "On sets defining few ordinary lines"
+    authors:
+      - "Ben Green"
+      - "Terence Tao"
+    id: "https://arxiv.org/abs/1208.4714"
+    type: paper
+    location: "Theorem 1.3"
+    relationship: background
+    author_endorsement: n/a
+    note: "The orchard problem for large sets of real points."
+  - title: "In Search of Melchior's Ordinary Points"
+    authors:
+      - "Jonathan Lenchner"
+      - "Rik Sengupta"
+    id: "https://arxiv.org/abs/2608.24656"
+    type: paper
+    location: "Theorem 5.4"
+    relationship: background
+    author_endorsement: n/a
+    note: "At least three double points, also for pseudolines."
+  - title: "On the Sylvester-Gallai and the orchard problem for pseudoline arrangements"
+    authors:
+      - "Jürgen Bokowski"
+      - "Piotr Pokora"
+    id: "https://arxiv.org/abs/1607.05864"
+    type: paper
+    location: "Section 3 and Proposition 1.9"
+    relationship: background
+    author_endorsement: n/a
+    note: "Small arrangements of pseudolines with many triple points."
+  - title: "A bigon-free dichotomy for pseudoline arrangements, after a note of Grothendieck"
+    authors:
+      - "Michel Hua"
+    id: "https://hexagonmath.org/2611.00188v2"
+    type: paper
+    location: "Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "Arrangements in which no two pseudolines bound a bigon. Only the abstract was read."
+  - title: "Combinatorics of free and simplicial line arrangements"
+    authors:
+      - "David Geis"
+    id: "https://arxiv.org/abs/1809.09362"
+    type: paper
+    location: "Page 12"
+    relationship: background
+    author_endorsement: n/a
+    note: "Double points of pseudoline arrangements whose characteristic polynomials have only real roots."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "PseudolineNOver3LowerBou"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "PseudolineNOver3LowerBou/Verify.lean"
+  sanity_file: "PseudolineNOver3LowerBou/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 5
+  exact_claims: 5
+  total_claims: 5
+  claims_counted_in: "PseudolineNOver3LowerBou/receipt.json"
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All 5 compared statements: the lower bound for arrangements of pseudolines, assuming the published wiring diagram theorem, the same bound for wiring diagrams, and three counting identities."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the proofs and reports the axioms of the compared statements."
+      prompting_notes: "The model wrote the statements, the proofs and the tests from the written claim and proof."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The main theorem explicitly assumes the published theorem that every arrangement of pseudolines, not all through one point, is isomorphic to a wiring diagram. An arrangement is a family of distinct curves labelled by Fin n instead of a set. The Lean proof chooses δ directly and estimates one wiring diagram at a time, whereas the written proof passes to a limit of counterexamples."
+
+review:
+  status: unchecked
+  reviewers: []
+
+alignment:
+  namespace: "PseudolineNOver3LowerBou"
+  theorems:
+    - name: "small_mult"
+      informal: "There is an absolute δ in (0, 1) such that n ≥ 3 pseudolines, not all through one point, with at most δn through each point have more than (1/3 + δ)n² incidences, and some pseudoline contains more than (1/3 + δ)n vertices and at least ⌈n/3⌉ + 1. It assumes that every arrangement of pseudolines, not all through one point, is isomorphic to a wiring diagram."
+    - name: "small_mult_wiring"
+      informal: "The same bound for wiring diagrams with at most δn wires in each crossing, with no hypothesis from the literature."
+    - name: "vertices_finite"
+      informal: "An arrangement of pseudolines has finitely many vertices."
+    - name: "incidences_eq_sum_vertsOn"
+      informal: "The number of incidences is the sum over the pseudolines of the number of vertices on each."
+    - name: "sum_mult_mul_pred"
+      informal: "The sum of r(r - 1) over the vertices, r being the multiplicity, is n(n - 1)."

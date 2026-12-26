@@ -1,0 +1,3111 @@
+{
+  "status": "PASS",
+  "verify_file": "PseudolineNOver3LowerBou/Verify.lean",
+  "declarations_verified": 226,
+  "axioms_stdout_sha256": "9d9a2f803370c8f0b4a91d4dee430145dade9090ba91e9d39c8bce798ad82d4f",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 87,
+      "kind": "junk_value_api",
+      "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult",
+      "api": "sSup",
+      "snippet": "noncomputable def maxMult : ℕ := sSup (A.mult '' A.vertices)",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 83,
+      "kind": "junk_value_api",
+      "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.mult",
+      "api": ".ncard",
+      "snippet": "noncomputable def mult (p : RP2) : ℕ := {i | p ∈ A.curve i}.ncard",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 94,
+      "kind": "junk_value_api",
+      "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn",
+      "api": ".ncard",
+      "snippet": "noncomputable def vertsOn (l : Fin n) : ℕ := (A.vertices ∩ A.curve l).ncard",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 154,
+      "kind": "division_operator",
+      "declaration": "PseudolineNOver3LowerBou.WiringDiagram.height",
+      "snippet": "let t : ℝ := (x + 1) * W.len / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 156,
+      "kind": "nat_truncating_sub",
+      "declaration": "PseudolineNOver3LowerBou.WiringDiagram.height",
+      "snippet": "(t - ⌊t⌋₊) * (level n (W.pos (⌊t⌋₊ + 1) i) - level n (W.pos ⌊t⌋₊ i))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 165,
+      "kind": "nat_truncating_sub",
+      "declaration": "PseudolineNOver3LowerBou.WiringDiagram.wire",
+      "snippet": "Represents ![x, W.height i x, 1 - max |x| |W.height i x|] p}",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 132,
+      "kind": "division_operator",
+      "declaration": "PseudolineNOver3LowerBou.level",
+      "snippet": "noncomputable def level (n : ℕ) (k : Fin n) : ℝ := (2 * (k : ℝ) + 1) / n - 1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 132,
+      "kind": "nat_truncating_sub",
+      "declaration": "PseudolineNOver3LowerBou.level",
+      "snippet": "noncomputable def level (n : ℕ) (k : Fin n) : ℝ := (2 * (k : ℝ) + 1) / n - 1",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 191,
+      "kind": "division_operator",
+      "declaration": "PseudolineNOver3LowerBou.small_mult",
+      "snippet": "(1 / 3 + δ) * (n : ℝ) ^ 2 < A.incidences ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 199,
+      "kind": "division_operator",
+      "declaration": "PseudolineNOver3LowerBou.small_mult_wiring",
+      "snippet": "(1 / 3 + δ) * (n : ℝ) ^ 2 < W.incidences ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 217,
+      "kind": "nat_truncating_sub",
+      "declaration": "PseudolineNOver3LowerBou.sum_mult_mul_pred",
+      "snippet": "∑ᶠ p ∈ A.vertices, A.mult p * (A.mult p - 1) = n * (n - 1)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 5,
+    "exact_lean_claims": 5,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 5,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "PseudolineNOver3LowerBou.small_mult": "PseudolineNOver3LowerBou.WiringTheorem →   Exists fun δ =>     And (Real.instLT.lt 0 δ)       (And (Real.instLT.lt δ 1)         (∀ (n : Nat) (A : PseudolineNOver3LowerBou.PseudolineArrangement n),           instLENat.le 3 n →             Not A.IsPencil →               Real.instLE.le A.maxMult.cast (instHMul.hMul δ n.cast) →                 And                   (Real.instLT.lt (instHMul.hMul (instHAdd.hAdd (1 / 3) δ) (instHPow.hPow n.cast 2)) A.incidences.cast)                   (Exists fun l =>                     And (Real.instLT.lt (instHMul.hMul (instHAdd.hAdd (1 / 3) δ) n.cast) (A.vertsOn l).cast)                       (instLENat.le (instHAdd.hAdd (Nat.ceil (instHDiv.hDiv n.cast 3)) 1) (A.vertsOn l)))))",
+      "PseudolineNOver3LowerBou.small_mult_wiring": "Exists fun δ =>   And (Real.instLT.lt 0 δ)     (And (Real.instLT.lt δ 1)       (∀ (n : Nat) (W : PseudolineNOver3LowerBou.WiringDiagram n),         instLENat.le 3 n →           (∀ (s : Nat), instLTNat.lt s W.len → Real.instLE.le (W.mult s).cast (instHMul.hMul δ n.cast)) →             And (Real.instLT.lt (instHMul.hMul (instHAdd.hAdd (1 / 3) δ) (instHPow.hPow n.cast 2)) W.incidences.cast)               (Exists fun i =>                 And (Real.instLT.lt (instHMul.hMul (instHAdd.hAdd (1 / 3) δ) n.cast) (W.crossingsOn i).cast)                   (instLENat.le (instHAdd.hAdd (Nat.ceil (instHDiv.hDiv n.cast 3)) 1) (W.crossingsOn i)))))",
+      "PseudolineNOver3LowerBou.vertices_finite": "∀ {n : Nat} (A : PseudolineNOver3LowerBou.PseudolineArrangement n), A.vertices.Finite",
+      "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn": "∀ {n : Nat} (A : PseudolineNOver3LowerBou.PseudolineArrangement n),   Eq A.incidences (Finset.univ.sum fun l => A.vertsOn l)",
+      "PseudolineNOver3LowerBou.sum_mult_mul_pred": "∀ {n : Nat} (A : PseudolineNOver3LowerBou.PseudolineArrangement n),   Eq (finsum fun p => finsum fun h => instHMul.hMul (A.mult p) (instHSub.hSub (A.mult p) 1))     (instHMul.hMul n (instHSub.hSub n 1))",
+      "PseudolineNOver3LowerBou.Represents.exists_smul": "∀ {v w : Fin 3 → Real} {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents v p →     PseudolineNOver3LowerBou.Represents w p → Exists fun c => And (Ne c 0) (Eq v (instHSMul.hSMul c w))",
+      "PseudolineNOver3LowerBou.Represents.ne_zero": "∀ {v : Fin 3 → Real} {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents v p → Ne v 0",
+      "PseudolineNOver3LowerBou.Represents.of_smul": "∀ {v w : Fin 3 → Real} {p : PseudolineNOver3LowerBou.RP2} {c : Real},   Ne c 0 →     Eq w (instHSMul.hSMul c v) → PseudolineNOver3LowerBou.Represents v p → PseudolineNOver3LowerBou.Represents w p",
+      "PseudolineNOver3LowerBou.Represents.unique": "∀ {v : Fin 3 → Real} {p q : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents v p → PseudolineNOver3LowerBou.Represents v q → Eq p q",
+      "PseudolineNOver3LowerBou.WiringDiagram.abs_below_step_le": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {φ : Fin n → Real},   (∀ (i : Fin n), Real.instLE.le (abs (φ i)) 1) →     ∀ {c s : Nat},       instLTNat.lt s W.len →         Real.instLE.le (abs (instHSub.hSub (W.below φ c (instHAdd.hAdd s 1)) (W.below φ c s))) (W.mult s).cast",
+      "PseudolineNOver3LowerBou.WiringDiagram.abs_below_step_le_slope": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {φ : Fin n → Real} {L : Real},   (∀ (i l : Fin n),       Real.instLE.le (abs (instHSub.hSub (φ i) (φ l)))         (instHMul.hMul L           (abs             (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.slope i)               (PseudolineNOver3LowerBou.WiringDiagram.slope l))))) →     ∀ (c : Nat) {s : Nat},       instLTNat.lt s W.len →         Real.instLE.le (abs (instHSub.hSub (W.below φ c (instHAdd.hAdd s 1)) (W.below φ c s)))           (instHMul.hMul L             (instHSub.hSub (W.below PseudolineNOver3LowerBou.WiringDiagram.slope c (instHAdd.hAdd s 1))               (W.below PseudolineNOver3LowerBou.WiringDiagram.slope c s)))",
+      "PseudolineNOver3LowerBou.WiringDiagram.abs_below_sub_le": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {φ : Fin n → Real} {A : Real},   (∀ (i : Fin n), Real.instLE.le (abs (φ i)) A) →     ∀ {c d : Nat},       instLENat.le c d →         instLENat.le d n →           ∀ (s : Nat),             Real.instLE.le (abs (instHSub.hSub (W.below φ d s) (W.below φ c s)))               (instHMul.hMul A (instHSub.hSub d.cast c.cast))",
+      "PseudolineNOver3LowerBou.WiringDiagram.abs_hatWeight_le": "∀ {n : Nat} (k : Nat) (p : Fin (instHAdd.hAdd k 1)) (i : Fin n),   Real.instLE.le (abs (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k p i)) 1",
+      "PseudolineNOver3LowerBou.WiringDiagram.abs_hatWeight_sub_le": "∀ {n : Nat} (k : Nat) (p : Fin (instHAdd.hAdd k 1)) (i l : Fin n),   Real.instLE.le     (abs       (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k p i)         (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k p l)))     (instHMul.hMul (instHMul.hMul 2 k.cast)       (abs         (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.slope i)           (PseudolineNOver3LowerBou.WiringDiagram.slope l))))",
+      "PseudolineNOver3LowerBou.WiringDiagram.abs_height_lt": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n) {x : Real},   Real.instLE.le (-1) x → Real.instLT.lt (abs (W.height i x)) 1",
+      "PseudolineNOver3LowerBou.WiringDiagram.abs_slope_le": "∀ {n : Nat} (i : Fin n), Real.instLE.le (abs (PseudolineNOver3LowerBou.WiringDiagram.slope i)) 1",
+      "PseudolineNOver3LowerBou.WiringDiagram.abs_sum_pairing_le": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {k : Nat} {w : Nat → Real},   (∀ (s : Nat), Real.instLE.le 0 (w s)) →     ∀ (p q : Fin (instHAdd.hAdd k 1)),       Real.instLE.le         (abs           ((Finset.range W.len).sum fun s =>             instHMul.hMul (w s)               (W.pairing (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k p)                 (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k q) s)))         (W.pairSum k w p q)",
+      "PseudolineNOver3LowerBou.WiringDiagram.below_lin": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (a b : Real) (φ ψ : Fin n → Real) (c s : Nat),   Eq (W.below (fun i => instHAdd.hAdd (instHMul.hMul a (φ i)) (instHMul.hMul b (ψ i))) c s)     (instHAdd.hAdd (instHMul.hMul a (W.below φ c s)) (instHMul.hMul b (W.below ψ c s)))",
+      "PseudolineNOver3LowerBou.WiringDiagram.below_mono_step": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {φ : Fin n → Real},   Monotone φ →     ∀ (c : Nat) {s : Nat}, instLTNat.lt s W.len → Real.instLE.le (W.below φ c s) (W.below φ c (instHAdd.hAdd s 1))",
+      "PseudolineNOver3LowerBou.WiringDiagram.below_one": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {c : Nat},   instLENat.le c n → ∀ (s : Nat), Eq (W.below (fun x => 1) c s) c.cast",
+      "PseudolineNOver3LowerBou.WiringDiagram.below_slope_le": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {c : Nat},   instLENat.le c n → ∀ (s : Nat), Real.instLE.le (W.below PseudolineNOver3LowerBou.WiringDiagram.slope c s) n.cast",
+      "PseudolineNOver3LowerBou.WiringDiagram.below_slope_nonneg": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (c s : Nat),   Real.instLE.le 0 (W.below PseudolineNOver3LowerBou.WiringDiagram.slope c s)",
+      "PseudolineNOver3LowerBou.WiringDiagram.below_step_eq_zero": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (φ : Fin n → Real) {c s : Nat},   instLTNat.lt s W.len →     Or (instLENat.le c (W.lo s).val) (instLTNat.lt (W.hi s).val c) →       Eq (W.below φ c (instHAdd.hAdd s 1)) (W.below φ c s)",
+      "PseudolineNOver3LowerBou.WiringDiagram.below_succ": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (φ : Fin n → Real) (c s : Nat),   Eq (instHSub.hSub (W.below φ (instHAdd.hAdd c 1) s) (W.below φ c s))     (Finset.univ.sum fun i => ite (Eq (EquivLike.toFunLike.coe (W.pos s) i).val c) (φ i) 0)",
+      "PseudolineNOver3LowerBou.WiringDiagram.below_succ_eq": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (φ : Fin n → Real) {c : Nat} (hc : instLTNat.lt c n)   (s : Nat),   Eq (instHSub.hSub (W.below φ (instHAdd.hAdd c 1) s) (W.below φ c s))     (φ (EquivLike.toFunLike.coe (Equiv.symm (W.pos s)) ⟨c, hc⟩))",
+      "PseudolineNOver3LowerBou.WiringDiagram.below_top": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (φ : Fin n → Real) (s : Nat),   Eq (W.below φ n s) (Finset.univ.sum fun i => φ i)",
+      "PseudolineNOver3LowerBou.WiringDiagram.below_zero": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (φ : Fin n → Real) (s : Nat), Eq (W.below φ 0 s) 0",
+      "PseudolineNOver3LowerBou.WiringDiagram.block_unique": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {i l : Fin n},   Ne i l →     ∀ {s t : Nat},       instLTNat.lt s W.len →         instLTNat.lt t W.len →           SetLike.instMembership.mem (W.block s) i →             SetLike.instMembership.mem (W.block s) l →               SetLike.instMembership.mem (W.block t) i → SetLike.instMembership.mem (W.block t) l → Eq s t",
+      "PseudolineNOver3LowerBou.WiringDiagram.card_block": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (s : Nat), Eq (W.block s).card (W.mult s)",
+      "PseudolineNOver3LowerBou.WiringDiagram.card_near": "∀ (S : Finset Nat) {x r : Real},   Real.instLE.le 0 r →     (∀ (c : Nat), SetLike.instMembership.mem S c → Real.instLT.lt (abs (instHSub.hSub c.cast x)) r) →       Real.instLE.le S.card.cast (instHAdd.hAdd (instHMul.hMul 2 r) 1)",
+      "PseudolineNOver3LowerBou.WiringDiagram.centre_mem_wire": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n),   Eq W.len 1 →     ∀ (i : Fin n) {p : PseudolineNOver3LowerBou.RP2},       PseudolineNOver3LowerBou.Represents (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))) p →         Set.instMembership.mem (W.wire i) p",
+      "PseudolineNOver3LowerBou.WiringDiagram.continuousOn_height": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n), ContinuousOn (W.height i) (Set.Icc (-1) 1)",
+      "PseudolineNOver3LowerBou.WiringDiagram.crossingsOn_ne_zero": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {i : Fin n}, Ne i i.rev → Ne (W.crossingsOn i) 0",
+      "PseudolineNOver3LowerBou.WiringDiagram.exists_affine_cells": "∀ (K : Nat) {L ε : Real},   Real.instLE.le 0 L →     Real.instLT.lt 0 ε →       Exists fun N₀ =>         ∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (φ : Fin K → Fin n → Real),           instLTNat.lt 0 n →             (∀ (p : Fin K) (i : Fin n), Real.instLE.le (abs (φ p i)) 1) →               (∀ (p : Fin K) (i l : Fin n),                   Real.instLE.le (abs (instHSub.hSub (φ p i) (φ p l)))                     (instHMul.hMul L                       (abs                         (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.slope i)                           (PseudolineNOver3LowerBou.WiringDiagram.slope l))))) →                 Exists fun N =>                   And (instLENat.le N N₀)                     (And (instLTNat.lt 0 N)                       (Exists fun bad =>                         And                           (Finset.instPartialOrder.le bad                             (Finset.instSProd.sprod (Finset.range (instHAdd.hAdd N 1))                               (Finset.range (instHAdd.hAdd N 1))))                           (And (Real.instLE.le bad.card.cast (instHMul.hMul ε (instHPow.hPow N.cast 2)))                             (∀ (Q : Prod Nat Nat),                               SetLike.instMembership.mem                                   (Finset.instSProd.sprod (Finset.range (instHAdd.hAdd N 1))                                     (Finset.range (instHAdd.hAdd N 1)))                                   Q →                                 Not (SetLike.instMembership.mem bad Q) →                                   Exists fun γ =>                                     Exists fun α =>                                       Exists fun β =>                                         And                                           (∀ (p : Fin K),                                             Real.instLE.le (abs (α p)) (instHAdd.hAdd (instHMul.hMul 2 L) 1))                                           (And                                             (∀ (p : Fin K),                                               Real.instLE.le (abs (β p)) (instHAdd.hAdd (instHMul.hMul 2 L) 1))                                             (∀ (c : Nat),                                               instLENat.le c n →                                                 ∀ (s : Nat),                                                   instLENat.le s W.len →                                                     Real.instLE.le                                                         (abs                                                           (instHSub.hSub (instHDiv.hDiv c.cast n.cast)                                                             (instHDiv.hDiv Q.fst.cast N.cast)))                                                         (instHDiv.hDiv 3 N.cast) →                                                       Real.instLE.le                                                           (abs                                                             (instHSub.hSub                                                               (instHDiv.hDiv                                                                 (W.below PseudolineNOver3LowerBou.WiringDiagram.slope c                                                                   s)                                                                 n.cast)                                                               (instHDiv.hDiv Q.snd.cast N.cast)))                                                           (instHDiv.hDiv 3 N.cast) →                                                         ∀ (p : Fin K),                                                           Real.instLE.le                                                             (abs                                                               (instHSub.hSub (W.below (φ p) c s)                                                                 (instHAdd.hAdd                                                                   (instHAdd.hAdd (γ p) (instHMul.hMul (α p) c.cast))                                                                   (instHMul.hMul (β p)                                                                     (W.below                                                                       PseudolineNOver3LowerBou.WiringDiagram.slope c                                                                       s)))))                                                             (instHDiv.hDiv (instHMul.hMul ε n.cast) N.cast)))))))",
+      "PseudolineNOver3LowerBou.WiringDiagram.exists_angles": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {k : Nat},   instLTNat.lt 0 k →     ∀ {κ : Real → Real},       (∀ (x : Real), Real.instLE.le (-1) x → Real.instLE.le x 1 → Real.instLE.le (abs (κ x)) 4) →         (∀ (K : Nat) (w θ : Fin K → Real),             Eq (Finset.univ.sum fun p => instHMul.hMul (w p) (Real.cos (θ p))) 0 →               Eq (Finset.univ.sum fun p => instHMul.hMul (w p) (Real.sin (θ p))) 0 →                 Real.instLE.le                   (Finset.univ.sum fun p =>                     Finset.univ.sum fun q =>                       instHMul.hMul                         (instHMul.hMul (instHMul.hMul (w p) (w q))                           (abs (Real.sin (instHDiv.hDiv (instHSub.hSub (θ p) (θ q)) 2))))                         (κ (Real.cos (instHSub.hSub (θ p) (θ q)))))                   0) →           ∀ {w : Nat → Real},             (∀ (s : Nat), Real.instLE.le 0 (w s)) →               ∀ {A e : Real},                 Real.instLE.le 0 A →                   ∀ (α β : Fin (instHAdd.hAdd k 1) → Real),                     (∀ (p q : Fin (instHAdd.hAdd k 1)),                         Real.instLE.le                           (abs                             (instHSub.hSub                               ((Finset.range W.len).sum fun s =>                                 instHMul.hMul (w s)                                   (W.pairing (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k p)                                     (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k q) s))                               (instHMul.hMul (instHSub.hSub (instHMul.hMul (α p) (β q)) (instHMul.hMul (β p) (α q)))                                 A)))                           e) →                       Exists fun θ =>                         Real.instLE.le                           (Finset.univ.sum fun p =>                             Finset.univ.sum fun q =>                               instHMul.hMul (W.pairSum k w p q) (κ (Real.cos (instHSub.hSub (θ p) (θ q)))))                           (instHAdd.hAdd                             (instHMul.hMul 8                               ((Finset.range W.len).sum fun s =>                                 instHMul.hMul (w s)                                   ((W.block s).offDiag.sum fun x =>                                     ite                                       (Real.instLT.lt                                         (abs                                           (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.slope x.fst)                                             (PseudolineNOver3LowerBou.WiringDiagram.slope x.snd)))                                         (instHDiv.hDiv 2 k.cast))                                       1 0)))                             (instHMul.hMul (instHMul.hMul 4 (instHPow.hPow (instHAdd.hAdd k.cast 1) 2)) e))",
+      "PseudolineNOver3LowerBou.WiringDiagram.exists_block": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {i l : Fin n},   Ne i l →     Exists fun s =>       And (instLTNat.lt s W.len)         (And (SetLike.instMembership.mem (W.block s) i) (SetLike.instMembership.mem (W.block s) l))",
+      "PseudolineNOver3LowerBou.WiringDiagram.exists_cells": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {N M : Nat},   instLTNat.lt 0 N →     instLENat.le N n →       (∀ (s : Nat), instLTNat.lt s W.len → instLENat.le (W.mult s) M) →         instLENat.le (instHMul.hMul M N) n →           Exists fun w =>             Exists fun D =>               Exists fun R =>                 And (∀ (Q : Prod Nat Nat) (s : Nat), Real.instLE.le 0 (w Q s))                   (And                     (∀ (s : Nat),                       Eq                         ((Finset.instSProd.sprod (Finset.range (instHAdd.hAdd N 1))                               (Finset.range (instHAdd.hAdd N 1))).sum                           fun Q => w Q s)                         1)                     (And (∀ (Q : Prod Nat Nat), Real.instLE.le 0 (D Q))                       (And (∀ (Q : Prod Nat Nat), Real.instLE.le 0 (R Q))                         (And                           (Real.instLE.le                             ((Finset.instSProd.sprod (Finset.range (instHAdd.hAdd N 1))                                   (Finset.range (instHAdd.hAdd N 1))).sum                               fun Q => D Q)                             (instHMul.hMul (instHMul.hMul (instHMul.hMul 8 N.cast) M.cast) n.cast))                           (And                             (Real.instLE.le                               ((Finset.instSProd.sprod (Finset.range (instHAdd.hAdd N 1))                                     (Finset.range (instHAdd.hAdd N 1))).sum                                 fun Q => R Q)                               (instHAdd.hAdd (instHMul.hMul 2 n.cast) (instHMul.hMul (instHMul.hMul 6 N.cast) n.cast)))                             (And                               (∀ (Q : Prod Nat Nat),                                 Real.instLE.le                                   ((Finset.range W.len).sum fun s =>                                     instHMul.hMul (w Q s)                                       (W.pairing (fun x => 1) PseudolineNOver3LowerBou.WiringDiagram.slope s))                                   (instHDiv.hDiv (instHMul.hMul 30 (instHPow.hPow n.cast 2)) (instHPow.hPow N.cast 2)))                               (∀ {K : Nat} (φ : Fin K → Fin n → Real) {C η : Real},                                 Real.instLE.le 1 C →                                   Real.instLE.le 0 η →                                     (∀ (p : Fin K) (i : Fin n), Real.instLE.le (abs (φ p i)) 1) →                                       (∀ (p : Fin K) (i l : Fin n),                                           Real.instLE.le (abs (instHSub.hSub (φ p i) (φ p l)))                                             (instHMul.hMul C                                               (abs                                                 (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.slope i)                                                   (PseudolineNOver3LowerBou.WiringDiagram.slope l))))) →                                         ∀ (Q : Prod Nat Nat) (γ α β : Fin K → Real),                                           (∀ (p : Fin K), Real.instLE.le (abs (α p)) C) →                                             (∀ (p : Fin K), Real.instLE.le (abs (β p)) C) →                                               (∀ (c : Nat),                                                   instLENat.le c n →                                                     ∀ (s : Nat),                                                       instLENat.le s W.len →                                                         Real.instLE.le                                                             (abs                                                               (instHSub.hSub (instHDiv.hDiv c.cast n.cast)                                                                 (instHDiv.hDiv Q.fst.cast N.cast)))                                                             (instHDiv.hDiv 3 N.cast) →                                                           Real.instLE.le                                                               (abs                                                                 (instHSub.hSub                                                                   (instHDiv.hDiv                                                                     (W.below                                                                       PseudolineNOver3LowerBou.WiringDiagram.slope c s)                                                                     n.cast)                                                                   (instHDiv.hDiv Q.snd.cast N.cast)))                                                               (instHDiv.hDiv 3 N.cast) →                                                             ∀ (p : Fin K),                                                               Real.instLE.le                                                                 (abs                                                                   (instHSub.hSub (W.below (φ p) c s)                                                                     (instHAdd.hAdd                                                                       (instHAdd.hAdd (γ p) (instHMul.hMul (α p) c.cast))                                                                       (instHMul.hMul (β p)                                                                         (W.below                                                                           PseudolineNOver3LowerBou.WiringDiagram.slope c                                                                           s)))))                                                                 η) →                                                 ∀ (p q : Fin K),                                                   Real.instLE.le                                                     (abs                                                       (instHSub.hSub                                                         ((Finset.range W.len).sum fun s =>                                                           instHMul.hMul (w Q s) (W.pairing (φ p) (φ q) s))                                                         (instHMul.hMul                                                           (instHSub.hSub (instHMul.hMul (α p) (β q))                                                             (instHMul.hMul (β p) (α q)))                                                           ((Finset.range W.len).sum fun s =>                                                             instHMul.hMul (w Q s)                                                               (W.pairing (fun x => 1)                                                                 PseudolineNOver3LowerBou.WiringDiagram.slope s)))))                                                     (instHAdd.hAdd                                                       (instHMul.hMul (instHMul.hMul 3 (instHPow.hPow C 2)) (D Q))                                                       (instHMul.hMul (instHMul.hMul (instHMul.hMul 4 C) η)                                                         (R Q))))))))))",
+      "PseudolineNOver3LowerBou.WiringDiagram.hatWeight_nonneg": "∀ {n : Nat} (k : Nat) (p : Fin (instHAdd.hAdd k 1)) (i : Fin n),   Real.instLE.le 0 (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k p i)",
+      "PseudolineNOver3LowerBou.WiringDiagram.height_eq": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n) (x : Real),   Eq (W.height i x)     (PseudolineNOver3LowerBou.polyline (fun s => PseudolineNOver3LowerBou.level n (EquivLike.toFunLike.coe (W.pos s) i))       (instHDiv.hDiv (instHMul.hMul (instHAdd.hAdd x 1) W.len.cast) 2))",
+      "PseudolineNOver3LowerBou.WiringDiagram.height_neg_one": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n),   Eq (W.height i (-1)) (PseudolineNOver3LowerBou.level n i)",
+      "PseudolineNOver3LowerBou.WiringDiagram.height_one": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n),   Eq (W.height i 1) (Real.instNeg.neg (PseudolineNOver3LowerBou.level n i))",
+      "PseudolineNOver3LowerBou.WiringDiagram.hi_eq": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {s : Nat},   instLTNat.lt s W.len → Eq (instHAdd.hAdd (W.hi s).val 1) (instHAdd.hAdd (W.lo s).val (W.mult s))",
+      "PseudolineNOver3LowerBou.WiringDiagram.incidences_ne_zero": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n), instLENat.le 2 n → Ne W.incidences 0",
+      "PseudolineNOver3LowerBou.WiringDiagram.isSimpleClosedCurve_wire": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n),   PseudolineNOver3LowerBou.IsSimpleClosedCurve (W.wire i)",
+      "PseudolineNOver3LowerBou.WiringDiagram.kernel_sum_le": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {k : Nat} {κ : Real → Real},   (∀ (x : Real), Real.instLE.le (-1) x → Real.instLE.le x 1 → Real.instLE.le (abs (κ x)) 4) →     ∀ {w : Nat → Real},       (∀ (s : Nat), Real.instLE.le 0 (w s)) →         ∀ (θ : Fin (instHAdd.hAdd k 1) → Real) {ρ : Real},           Real.instLT.lt 0 ρ →             Real.instLE.le               (Finset.univ.sum fun p =>                 Finset.univ.sum fun q => instHMul.hMul (W.pairSum k w p q) (κ (Real.cos (instHSub.hSub (θ p) (θ q)))))               (instHAdd.hAdd                 (instHMul.hMul 4                   ((Finset.range W.len).sum fun s =>                     instHMul.hMul (w s)                       ((W.block s).offDiag.sum fun x =>                         ite                           (Real.instLT.lt                             (abs                               (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.slope x.fst)                                 (PseudolineNOver3LowerBou.WiringDiagram.slope x.snd)))                             ρ)                           1 0)))                 (instHMul.hMul (instHDiv.hDiv 8 ρ)                   ((Finset.range W.len).sum fun s =>                     instHMul.hMul (w s) (W.pairing (fun x => 1) PseudolineNOver3LowerBou.WiringDiagram.slope s))))",
+      "PseudolineNOver3LowerBou.WiringDiagram.le_sum_kernel": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {β : Real} {κ : Real → Real},   Real.instLT.lt 0 β →     (∀ (n : Nat) (B : Finset (Fin n)) (θ : Fin n → Real),         instLENat.le 2 B.card →           Real.instLE.le             (instHAdd.hAdd               (instHSub.hSub (ite (instLENat.le B.card 4) (instHMul.hMul (instHDiv.hDiv β 8) B.card.cast) 0)                 B.card.cast)               (instHMul.hMul (instHSub.hSub (1 / 3) (instHDiv.hDiv β 1000))                 (instHMul.hMul B.card.cast (instHSub.hSub B.card.cast 1))))             (B.offDiag.sum fun x => κ (Real.cos (instHSub.hSub (θ x.fst) (θ x.snd))))) →       ∀ {ι : Type u_1} (T : Finset ι) (w : ι → Nat → Real),         (∀ (Q : ι) (s : Nat), Real.instLE.le 0 (w Q s)) →           (∀ (s : Nat), Eq (T.sum fun Q => w Q s) 1) →             ∀ {k : Nat} (θ : ι → Fin (instHAdd.hAdd k 1) → Real),               Real.instLE.le                 (instHSub.hSub                   (instHMul.hMul (instHSub.hSub (instHSub.hSub (1 / 3) (instHDiv.hDiv β 1000)) (instHDiv.hDiv β 32))                     (instHMul.hMul n.cast (instHSub.hSub n.cast 1)))                   (instHMul.hMul (instHSub.hSub 1 (instHDiv.hDiv β 8)) W.incidences.cast))                 (T.sum fun Q =>                   Finset.univ.sum fun p =>                     Finset.univ.sum fun q =>                       instHMul.hMul (W.pairSum k (w Q) p q) (κ (Real.cos (instHSub.hSub (θ Q p) (θ Q q)))))",
+      "PseudolineNOver3LowerBou.WiringDiagram.len_ne_zero": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n), instLENat.le 2 n → Ne W.len 0",
+      "PseudolineNOver3LowerBou.WiringDiagram.lt_of_pos_lt": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {s : Nat},   instLTNat.lt s W.len →     ∀ {i l : Fin n},       SetLike.instMembership.mem (W.block s) i →         SetLike.instMembership.mem (W.block s) l →           instLTNat.lt (EquivLike.toFunLike.coe (W.pos s) i).val (EquivLike.toFunLike.coe (W.pos s) l).val →             instLTFin.lt i l",
+      "PseudolineNOver3LowerBou.WiringDiagram.order_step": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {s : Nat},   instLTNat.lt s W.len →     ∀ {i l : Fin n},       instLTFin.lt i l →         Eq           (instHSub.hSub             (ite (instLTNat.lt (EquivLike.toFunLike.coe (W.pos s) i).val (EquivLike.toFunLike.coe (W.pos s) l).val) 1 0)             (ite               (instLTNat.lt (EquivLike.toFunLike.coe (W.pos (instHAdd.hAdd s 1)) i).val                 (EquivLike.toFunLike.coe (W.pos (instHAdd.hAdd s 1)) l).val)               1 0))           (ite (And (SetLike.instMembership.mem (W.block s) i) (SetLike.instMembership.mem (W.block s) l)) 1 0)",
+      "PseudolineNOver3LowerBou.WiringDiagram.pairSum_nonneg": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {k : Nat} {w : Nat → Real},   (∀ (s : Nat), Real.instLE.le 0 (w s)) → ∀ (p q : Fin (instHAdd.hAdd k 1)), Real.instLE.le 0 (W.pairSum k w p q)",
+      "PseudolineNOver3LowerBou.WiringDiagram.pairing_slope": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (s : Nat),   Eq (instHMul.hMul 2 (W.pairing (fun x => 1) PseudolineNOver3LowerBou.WiringDiagram.slope s))     ((W.block s).offDiag.sum fun x =>       abs         (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.slope x.fst)           (PseudolineNOver3LowerBou.WiringDiagram.slope x.snd)))",
+      "PseudolineNOver3LowerBou.WiringDiagram.pairing_slope_nonneg": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (s : Nat),   Real.instLE.le 0 (W.pairing (fun x => 1) PseudolineNOver3LowerBou.WiringDiagram.slope s)",
+      "PseudolineNOver3LowerBou.WiringDiagram.pos_lt_of_mem": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {s : Nat},   instLTNat.lt s W.len →     ∀ {i l : Fin n},       SetLike.instMembership.mem (W.block s) i →         SetLike.instMembership.mem (W.block s) l →           instLTFin.lt i l →             instLTNat.lt (EquivLike.toFunLike.coe (W.pos s) i).val (EquivLike.toFunLike.coe (W.pos s) l).val",
+      "PseudolineNOver3LowerBou.WiringDiagram.pos_ne": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (s : Nat) {i l : Fin n},   Ne i l → Ne (EquivLike.toFunLike.coe (W.pos s) i).val (EquivLike.toFunLike.coe (W.pos s) l).val",
+      "PseudolineNOver3LowerBou.WiringDiagram.slope_le_one": "∀ {n : Nat} (i : Fin n), Real.instLE.le (PseudolineNOver3LowerBou.WiringDiagram.slope i) 1",
+      "PseudolineNOver3LowerBou.WiringDiagram.slope_mono": "∀ {n : Nat}, Monotone PseudolineNOver3LowerBou.WiringDiagram.slope",
+      "PseudolineNOver3LowerBou.WiringDiagram.slope_nonneg": "∀ {n : Nat} (i : Fin n), Real.instLE.le 0 (PseudolineNOver3LowerBou.WiringDiagram.slope i)",
+      "PseudolineNOver3LowerBou.WiringDiagram.square_eq": "∀ {x y x' y' : Real},   Real.instLE.le (Real.instMax.max (abs x) (abs y)) 1 →     Real.instLE.le (Real.instMax.max (abs x') (abs y')) 1 →       ∀ {p : PseudolineNOver3LowerBou.RP2},         PseudolineNOver3LowerBou.Represents             (Matrix.vecCons x               (Matrix.vecCons y (Matrix.vecCons (instHSub.hSub 1 (Real.instMax.max (abs x) (abs y))) Matrix.vecEmpty)))             p →           PseudolineNOver3LowerBou.Represents               (Matrix.vecCons x'                 (Matrix.vecCons y'                   (Matrix.vecCons (instHSub.hSub 1 (Real.instMax.max (abs x') (abs y'))) Matrix.vecEmpty)))               p →             Or (And (Eq x x') (Eq y y'))               (And (Eq x (Real.instNeg.neg x'))                 (And (Eq y (Real.instNeg.neg y')) (Eq (Real.instMax.max (abs x) (abs y)) 1)))",
+      "PseudolineNOver3LowerBou.WiringDiagram.square_ne": "∀ (x y : Real),   Ne     (Matrix.vecCons x       (Matrix.vecCons y (Matrix.vecCons (instHSub.hSub 1 (Real.instMax.max (abs x) (abs y))) Matrix.vecEmpty)))     0",
+      "PseudolineNOver3LowerBou.WiringDiagram.step": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {s : Nat},   instLTNat.lt s W.len →     ∀ (i : Fin n),       Or         (And (SetLike.instMembership.mem (W.block s) i)           (And (instLENat.le (W.lo s).val (EquivLike.toFunLike.coe (W.pos s) i).val)             (And (instLENat.le (EquivLike.toFunLike.coe (W.pos s) i).val (W.hi s).val)               (Eq                 (instHAdd.hAdd (EquivLike.toFunLike.coe (W.pos (instHAdd.hAdd s 1)) i).val                   (EquivLike.toFunLike.coe (W.pos s) i).val)                 (instHAdd.hAdd (W.lo s).val (W.hi s).val)))))         (And (Not (SetLike.instMembership.mem (W.block s) i))           (And             (Or (instLTNat.lt (EquivLike.toFunLike.coe (W.pos s) i).val (W.lo s).val)               (instLTNat.lt (W.hi s).val (EquivLike.toFunLike.coe (W.pos s) i).val))             (Eq (EquivLike.toFunLike.coe (W.pos (instHAdd.hAdd s 1)) i).val (EquivLike.toFunLike.coe (W.pos s) i).val)))",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_crossingsOn": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n), Eq (Finset.univ.sum fun i => W.crossingsOn i) W.incidences",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_defect_le": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {k : Nat},   instLTNat.lt 0 k →     ∀ {w : Nat → Real},       (∀ (s : Nat), Real.instLE.le 0 (w s)) →         ∀ (m : Nat),           Real.instLE.le             (Finset.univ.sum fun p =>               Finset.univ.sum fun q =>                 instHSub.hSub                   ((Finset.range m).sum fun s =>                     instHMul.hMul (w s)                       ((W.block s).offDiag.sum fun x =>                         instHMul.hMul (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k p x.fst)                           (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k q x.snd)))                   (abs                     ((Finset.range m).sum fun s =>                       instHMul.hMul (w s)                         (W.pairing (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k p)                           (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k q) s))))             (instHMul.hMul 2               ((Finset.range m).sum fun s =>                 instHMul.hMul (w s)                   ((W.block s).offDiag.sum fun x =>                     ite                       (Real.instLT.lt                         (abs                           (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.slope x.fst)                             (PseudolineNOver3LowerBou.WiringDiagram.slope x.snd)))                         (instHDiv.hDiv 2 k.cast))                       1 0)))",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_hatWeight": "∀ {n : Nat} (k : Nat) (i : Fin n),   Eq (Finset.univ.sum fun p => PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k p i) 1",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_ite_block": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {i l : Fin n},   Ne i l →     Eq       ((Finset.range W.len).sum fun s =>         ite (And (SetLike.instMembership.mem (W.block s) i) (SetLike.instMembership.mem (W.block s) l)) 1 0)       1",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_ite_block_of_lt": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {i l : Fin n},   instLTFin.lt i l →     Eq       ((Finset.range W.len).sum fun s =>         ite (And (SetLike.instMembership.mem (W.block s) i) (SetLike.instMembership.mem (W.block s) l)) 1 0)       1",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_mult_mul_pred": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n),   Eq ((Finset.range W.len).sum fun s => instHMul.hMul (W.mult s).cast (instHSub.hSub (W.mult s).cast 1))     (instHMul.hMul n.cast (instHSub.hSub n.cast 1))",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_near_le": "∀ {n : Nat} {ρ : Real},   Real.instLT.lt 0 ρ →     Real.instLE.le       (Finset.univ.offDiag.sum fun x =>         ite           (Real.instLT.lt             (abs               (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.slope x.fst)                 (PseudolineNOver3LowerBou.WiringDiagram.slope x.snd)))             ρ)           1 0)       (instHMul.hMul (instHMul.hMul 2 ρ) (instHPow.hPow n.cast 2))",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_offDiag_block": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (f : Prod (Fin n) (Fin n) → Real),   Eq ((Finset.range W.len).sum fun s => (W.block s).offDiag.sum fun x => f x) (Finset.univ.offDiag.sum fun x => f x)",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_one_le": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {ρ : Real},   Real.instLT.lt 0 ρ →     ∀ (s : Nat),       Real.instLE.le ((W.block s).offDiag.sum fun _x => 1)         (instHAdd.hAdd           ((W.block s).offDiag.sum fun x =>             ite               (Real.instLT.lt                 (abs                   (instHSub.hSub (PseudolineNOver3LowerBou.WiringDiagram.slope x.fst)                     (PseudolineNOver3LowerBou.WiringDiagram.slope x.snd)))                 ρ)               1 0)           (instHMul.hMul (instHDiv.hDiv 2 ρ) (W.pairing (fun x => 1) PseudolineNOver3LowerBou.WiringDiagram.slope s)))",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_pairSum": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (k : Nat) (w : Nat → Real),   Eq (Finset.univ.sum fun p => Finset.univ.sum fun q => W.pairSum k w p q)     ((Finset.range W.len).sum fun s => instHMul.hMul (w s) ((W.block s).offDiag.sum fun _x => 1))",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_pairSum_mul": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (k : Nat) (w : Nat → Real)   (g : Fin (instHAdd.hAdd k 1) → Fin (instHAdd.hAdd k 1) → Real),   Eq (Finset.univ.sum fun p => Finset.univ.sum fun q => instHMul.hMul (W.pairSum k w p q) (g p q))     ((Finset.range W.len).sum fun s =>       instHMul.hMul (w s)         ((W.block s).offDiag.sum fun x =>           Finset.univ.sum fun p =>             Finset.univ.sum fun q =>               instHMul.hMul                 (instHMul.hMul (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k p x.fst)                   (PseudolineNOver3LowerBou.WiringDiagram.hatWeight n k q x.snd))                 (g p q)))",
+      "PseudolineNOver3LowerBou.WiringDiagram.sum_quad": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (φ ψ : Fin n → Real) {s : Nat},   instLTNat.lt s W.len →     Eq ((Finset.range n).sum fun c => PseudolineNOver3LowerBou.quad (W.below φ) (W.below ψ) c s) (W.pairing φ ψ s)",
+      "PseudolineNOver3LowerBou.WiringDiagram.top_not_mem_wire": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n) {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) p →     Not (Set.instMembership.mem (W.wire i) p)",
+      "PseudolineNOver3LowerBou.WiringDiagram.two_le_mult": "∀ {n : Nat} (W : PseudolineNOver3LowerBou.WiringDiagram n) {s : Nat}, instLTNat.lt s W.len → instLENat.le 2 (W.mult s)",
+      "PseudolineNOver3LowerBou.abs_hat_sub_le": "∀ (p : Nat) (x y : Real),   Real.instLE.le (abs (instHSub.hSub (PseudolineNOver3LowerBou.hat p x) (PseudolineNOver3LowerBou.hat p y)))     (instHMul.hMul 2 (abs (instHSub.hSub x y)))",
+      "PseudolineNOver3LowerBou.abs_level_lt": "∀ {n : Nat} (k : Fin n), Real.instLT.lt (abs (PseudolineNOver3LowerBou.level n k)) 1",
+      "PseudolineNOver3LowerBou.abs_polyline_lt": "∀ (a : Nat → Real),   (∀ (s : Nat), Real.instLT.lt (abs (a s)) 1) →     ∀ {t : Real}, Real.instLE.le 0 t → Real.instLT.lt (abs (PseudolineNOver3LowerBou.polyline a t)) 1",
+      "PseudolineNOver3LowerBou.abs_quad_le": "∀ {E G : Nat → Nat → Real} {c s : Nat} {A a b : Real},   (∀ (t : Nat), Real.instLE.le (abs (instHSub.hSub (E (instHAdd.hAdd c 1) t) (E c t))) A) →     (∀ (t : Nat), Real.instLE.le (abs (instHSub.hSub (G (instHAdd.hAdd c 1) t) (G c t))) A) →       Real.instLE.le (abs (instHSub.hSub (E c (instHAdd.hAdd s 1)) (E c s))) (instHMul.hMul A a) →         Real.instLE.le (abs (instHSub.hSub (E (instHAdd.hAdd c 1) (instHAdd.hAdd s 1)) (E (instHAdd.hAdd c 1) s)))             (instHMul.hMul A b) →           Real.instLE.le (abs (instHSub.hSub (G c (instHAdd.hAdd s 1)) (G c s))) (instHMul.hMul A a) →             Real.instLE.le (abs (instHSub.hSub (G (instHAdd.hAdd c 1) (instHAdd.hAdd s 1)) (G (instHAdd.hAdd c 1) s)))                 (instHMul.hMul A b) →               Real.instLE.le (abs (PseudolineNOver3LowerBou.quad E G c s))                 (instHMul.hMul (instHPow.hPow A 2) (instHAdd.hAdd a b))",
+      "PseudolineNOver3LowerBou.abs_sub_lt_one_of_hat_ne_zero": "∀ {p : Nat} {x : Real}, Ne (PseudolineNOver3LowerBou.hat p x) 0 → Real.instLT.lt (abs (instHSub.hSub x p.cast)) 1",
+      "PseudolineNOver3LowerBou.abs_sub_lt_one_of_tent_ne_zero": "∀ {Q : Prod Nat Nat} {x y : Real},   Ne (PseudolineNOver3LowerBou.tent Q x y) 0 →     And (Real.instLT.lt (abs (instHSub.hSub x Q.fst.cast)) 1) (Real.instLT.lt (abs (instHSub.hSub y Q.snd.cast)) 1)",
+      "PseudolineNOver3LowerBou.abs_sum_cutoff_quad_le": "∀ (χ E G Y : Nat → Nat → Real) (n m : Nat) {η A : Real},   Real.instLE.le 0 η →     (∀ (c s : Nat), Real.instLE.le 0 (χ c s)) →       (∀ (c : Nat),           instLTNat.lt c n → ∀ (s : Nat), Real.instLE.le (abs (instHSub.hSub (G (instHAdd.hAdd c 1) s) (G c s))) A) →         (∀ (c : Nat),             instLENat.le c n →               ∀ (s : Nat),                 instLTNat.lt s m →                   Real.instLE.le (abs (instHSub.hSub (G c (instHAdd.hAdd s 1)) (G c s)))                     (instHMul.hMul A (instHSub.hSub (Y c (instHAdd.hAdd s 1)) (Y c s)))) →           (∀ (s : Nat), Eq (G 0 (instHAdd.hAdd s 1)) (G 0 s)) →             (∀ (s : Nat), instLTNat.lt s m → Eq (G n (instHAdd.hAdd s 1)) (G n s)) →               (∀ (c : Nat),                   instLTNat.lt c n →                     ∀ (s : Nat),                       instLENat.le s m →                         Ne (χ c s) 0 →                           And (Real.instLE.le (abs (E c s)) η) (Real.instLE.le (abs (E (instHAdd.hAdd c 1) s)) η)) →                 (∀ (c : Nat),                     instLTNat.lt c n →                       ∀ (s : Nat),                         instLTNat.lt s m →                           Ne (χ c s) 0 →                             And (Real.instLE.le (abs (E c (instHAdd.hAdd s 1))) η)                               (Real.instLE.le (abs (E (instHAdd.hAdd c 1) (instHAdd.hAdd s 1))) η)) →                   (∀ (c : Nat),                       instLTNat.lt c n →                         ∀ (s : Nat),                           instLTNat.lt s m →                             Ne (χ (instHAdd.hAdd c 1) s) 0 →                               And (Real.instLE.le (abs (E (instHAdd.hAdd c 1) s)) η)                                 (Real.instLE.le (abs (E (instHAdd.hAdd c 1) (instHAdd.hAdd s 1))) η)) →                     Real.instLE.le                       (abs                         ((Finset.range m).sum fun s =>                           (Finset.range n).sum fun c => instHMul.hMul (χ c s) (PseudolineNOver3LowerBou.quad E G c s)))                       (instHMul.hMul (instHMul.hMul η A)                         (instHAdd.hAdd                           (instHAdd.hAdd ((Finset.range n).sum fun c => instHAdd.hAdd (χ c 0) (χ c m))                             ((Finset.range m).sum fun s =>                               (Finset.range n).sum fun c => abs (instHSub.hSub (χ c (instHAdd.hAdd s 1)) (χ c s))))                           ((Finset.range m).sum fun s =>                             (Finset.range n).sum fun c =>                               instHMul.hMul (abs (instHSub.hSub (χ (instHAdd.hAdd c 1) s) (χ c s)))                                 (instHSub.hSub (Y (instHAdd.hAdd c 1) (instHAdd.hAdd s 1)) (Y (instHAdd.hAdd c 1) s)))))",
+      "PseudolineNOver3LowerBou.arrangement_ext": "∀ {n : Nat} {A B : PseudolineNOver3LowerBou.PseudolineArrangement n},   (∀ (i : Fin n), Eq (A.curve i) (B.curve i)) → Eq A B",
+      "PseudolineNOver3LowerBou.chartHomeo_apply": "∀ (a b : Fin 3 → Real) (hc : Ne (PseudolineNOver3LowerBou.cross a b) 0) (p : PseudolineNOver3LowerBou.RP2),   Eq ((PseudolineNOver3LowerBou.chartHomeo a b hc).toFun' p) (PseudolineNOver3LowerBou.chart a b p)",
+      "PseudolineNOver3LowerBou.chartHomeo_source": "∀ (a b : Fin 3 → Real) (hc : Ne (PseudolineNOver3LowerBou.cross a b) 0),   Eq (PseudolineNOver3LowerBou.chartHomeo a b hc).source     (Set.instCompl.compl (PseudolineNOver3LowerBou.line (PseudolineNOver3LowerBou.cross a b)))",
+      "PseudolineNOver3LowerBou.chart_eq": "∀ (a b : Fin 3 → Real) {v : Fin 3 → Real} {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents v p →     Eq (PseudolineNOver3LowerBou.chart a b p)       {         fst :=           instHDiv.hDiv (PseudolineNOver3LowerBou.dot a v)             (PseudolineNOver3LowerBou.dot (PseudolineNOver3LowerBou.cross a b) v),         snd :=           instHDiv.hDiv (PseudolineNOver3LowerBou.dot b v)             (PseudolineNOver3LowerBou.dot (PseudolineNOver3LowerBou.cross a b) v) }",
+      "PseudolineNOver3LowerBou.compl_on": "Eq (Set.instCompl.compl (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.On))   (Set.instUnion.union (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.Inside)     (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.Outside))",
+      "PseudolineNOver3LowerBou.continuousOn_polyline": "∀ (a : Nat → Real) (N : Nat), ContinuousOn (PseudolineNOver3LowerBou.polyline a) (Set.Icc 0 N.cast)",
+      "PseudolineNOver3LowerBou.continuous_dot": "∀ (a : Fin 3 → Real), Continuous (PseudolineNOver3LowerBou.dot a)",
+      "PseudolineNOver3LowerBou.continuous_point": "∀ {X : Type u_1} [inst : TopologicalSpace X] {f : X → Fin 3 → Real},   Continuous f → ∀ (h0 : ∀ (x : X), Ne (f x) 0), Continuous fun x => PseudolineNOver3LowerBou.pt (f x) ⋯",
+      "PseudolineNOver3LowerBou.cross_normal": "∀ {s t s' t' : Real},   Ne s s' →     Ne (PseudolineNOver3LowerBou.cross (PseudolineNOver3LowerBou.normal s t) (PseudolineNOver3LowerBou.normal s' t')) 0",
+      "PseudolineNOver3LowerBou.disjoint_inside_outside": "Disjoint (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.Inside)   (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.Outside)",
+      "PseudolineNOver3LowerBou.dot_cross_left": "∀ (a b : Fin 3 → Real), Eq (PseudolineNOver3LowerBou.dot a (PseudolineNOver3LowerBou.cross a b)) 0",
+      "PseudolineNOver3LowerBou.dot_cross_right": "∀ (a b : Fin 3 → Real), Eq (PseudolineNOver3LowerBou.dot b (PseudolineNOver3LowerBou.cross a b)) 0",
+      "PseudolineNOver3LowerBou.dot_normal": "∀ (s t : Real) (v : Fin 3 → Real),   Eq (PseudolineNOver3LowerBou.dot (PseudolineNOver3LowerBou.normal s t) v)     (instHAdd.hAdd (instHAdd.hAdd (v 0) (instHMul.hMul s (v 1))) (instHMul.hMul t (v 2)))",
+      "PseudolineNOver3LowerBou.dot_self_pos": "∀ {a : Fin 3 → Real}, Ne a 0 → Real.instLT.lt 0 (PseudolineNOver3LowerBou.dot a a)",
+      "PseudolineNOver3LowerBou.dot_smul": "∀ (a v : Fin 3 → Real) (c : Real),   Eq (PseudolineNOver3LowerBou.dot a (instHSMul.hSMul c v)) (instHMul.hMul c (PseudolineNOver3LowerBou.dot a v))",
+      "PseudolineNOver3LowerBou.dot_solve_cross": "∀ (a b : Fin 3 → Real) (x y z : Real),   Eq (PseudolineNOver3LowerBou.dot (PseudolineNOver3LowerBou.cross a b) (PseudolineNOver3LowerBou.solve a b x y z))     (instHMul.hMul z       (PseudolineNOver3LowerBou.dot (PseudolineNOver3LowerBou.cross a b) (PseudolineNOver3LowerBou.cross a b)))",
+      "PseudolineNOver3LowerBou.dot_solve_left": "∀ (a b : Fin 3 → Real) (x y z : Real),   Eq (PseudolineNOver3LowerBou.dot a (PseudolineNOver3LowerBou.solve a b x y z))     (instHMul.hMul x       (PseudolineNOver3LowerBou.dot (PseudolineNOver3LowerBou.cross a b) (PseudolineNOver3LowerBou.cross a b)))",
+      "PseudolineNOver3LowerBou.dot_solve_right": "∀ (a b : Fin 3 → Real) (x y z : Real),   Eq (PseudolineNOver3LowerBou.dot b (PseudolineNOver3LowerBou.solve a b x y z))     (instHMul.hMul y       (PseudolineNOver3LowerBou.dot (PseudolineNOver3LowerBou.cross a b) (PseudolineNOver3LowerBou.cross a b)))",
+      "PseudolineNOver3LowerBou.exists_affine_scale": "∀ (K : Nat) (C : NNReal) {ε : Real},   Real.instLT.lt 0 ε →     Exists fun N₀ =>       ∀ (F : Prod Real Real → Fin K → Real),         LipschitzWith C F →           Exists fun N =>             And (instLENat.le N N₀)               (And (instLTNat.lt 0 N)                 (Exists fun bad =>                   And                     (Finset.instPartialOrder.le bad                       (Finset.instSProd.sprod (Finset.range (instHAdd.hAdd N 1)) (Finset.range (instHAdd.hAdd N 1))))                     (And (Real.instLE.le bad.card.cast (instHMul.hMul ε (instHPow.hPow N.cast 2)))                       (∀ (Q : Prod Nat Nat),                         SetLike.instMembership.mem                             (Finset.instSProd.sprod (Finset.range (instHAdd.hAdd N 1))                               (Finset.range (instHAdd.hAdd N 1)))                             Q →                           Not (SetLike.instMembership.mem bad Q) →                             Exists fun γ =>                               Exists fun α =>                                 Exists fun β =>                                   And (∀ (p : Fin K), Real.instLE.le (abs (α p)) C.toReal)                                     (And (∀ (p : Fin K), Real.instLE.le (abs (β p)) C.toReal)                                       (∀ (x y : Real),                                         Real.instLE.le (abs (instHSub.hSub x (instHDiv.hDiv Q.fst.cast N.cast)))                                             (instHDiv.hDiv 3 N.cast) →                                           Real.instLE.le (abs (instHSub.hSub y (instHDiv.hDiv Q.snd.cast N.cast)))                                               (instHDiv.hDiv 3 N.cast) →                                             ∀ (p : Fin K),                                               Real.instLE.le                                                 (abs                                                   (instHSub.hSub (F { fst := x, snd := y } p)                                                     (instHAdd.hAdd (instHAdd.hAdd (γ p) (instHMul.hMul (α p) x))                                                       (instHMul.hMul (β p) y))))                                                 (instHDiv.hDiv ε N.cast)))))))",
+      "PseudolineNOver3LowerBou.exists_isotropic": "∀ {ι : Type u_1} [inst : Fintype ι] (x y : ι → Real),   Exists fun w =>     Exists fun θ =>       And (∀ (p : ι), Real.instLE.le 0 (w p))         (And           (∀ (p q : ι),             Eq (abs (instHSub.hSub (instHMul.hMul (x p) (y q)) (instHMul.hMul (x q) (y p))))               (instHMul.hMul (instHMul.hMul (w p) (w q))                 (abs (Real.sin (instHDiv.hDiv (instHSub.hSub (θ p) (θ q)) 2)))))           (And (Eq (Finset.univ.sum fun p => instHMul.hMul (w p) (Real.cos (θ p))) 0)             (Eq (Finset.univ.sum fun p => instHMul.hMul (w p) (Real.sin (θ p))) 0)))",
+      "PseudolineNOver3LowerBou.exists_kernel": "Exists fun β =>   Exists fun κ =>     And (Real.instLT.lt 0 β)       (And (Real.instLE.le β 1)         (And (∀ (x : Real), Real.instLE.le (-1) x → Real.instLE.le x 1 → Real.instLE.le (abs (κ x)) 4)           (And             (∀ (K : Nat) (w θ : Fin K → Real),               Eq (Finset.univ.sum fun p => instHMul.hMul (w p) (Real.cos (θ p))) 0 →                 Eq (Finset.univ.sum fun p => instHMul.hMul (w p) (Real.sin (θ p))) 0 →                   Real.instLE.le                     (Finset.univ.sum fun p =>                       Finset.univ.sum fun q =>                         instHMul.hMul                           (instHMul.hMul (instHMul.hMul (w p) (w q))                             (abs (Real.sin (instHDiv.hDiv (instHSub.hSub (θ p) (θ q)) 2))))                           (κ (Real.cos (instHSub.hSub (θ p) (θ q)))))                     0)             (∀ (n : Nat) (B : Finset (Fin n)) (θ : Fin n → Real),               instLENat.le 2 B.card →                 Real.instLE.le                   (instHAdd.hAdd                     (instHSub.hSub (ite (instLENat.le B.card 4) (instHMul.hMul (instHDiv.hDiv β 8) B.card.cast) 0)                       B.card.cast)                     (instHMul.hMul (instHSub.hSub (1 / 3) (instHDiv.hDiv β 1000))                       (instHMul.hMul B.card.cast (instHSub.hSub B.card.cast 1))))                   (B.offDiag.sum fun x => κ (Real.cos (instHSub.hSub (θ x.fst) (θ x.snd))))))))",
+      "PseudolineNOver3LowerBou.exists_represents": "∀ (p : PseudolineNOver3LowerBou.RP2), Exists fun v => PseudolineNOver3LowerBou.Represents v p",
+      "PseudolineNOver3LowerBou.exists_simple_wiring": "∀ {n : Nat}, instLTNat.lt 0 n → Exists fun W => ∀ (s : Nat), instLTNat.lt s W.len → Eq (W.mult s) 2",
+      "PseudolineNOver3LowerBou.exists_wiring": "PseudolineNOver3LowerBou.WiringTheorem →   ∀ {n : Nat} (A : PseudolineNOver3LowerBou.PseudolineArrangement n),     Not A.IsPencil →       Exists fun W =>         Exists fun σ =>           And (Eq A.incidences W.incidences)             (And (∀ (l : Fin n), Eq (A.vertsOn l) (W.crossingsOn (EquivLike.toFunLike.coe σ l)))               (∀ (s : Nat), instLTNat.lt s W.len → instLENat.le (W.mult s) A.maxMult))",
+      "PseudolineNOver3LowerBou.fin_cast_injective": "∀ (n : Nat), Function.Injective fun i => i.val.cast",
+      "PseudolineNOver3LowerBou.fin_cast_ne": "∀ {n : Nat} {i j : Fin n}, Ne i j → Ne i.val.cast j.val.cast",
+      "PseudolineNOver3LowerBou.genericLines_incidences": "∀ (n : Nat), Eq (PseudolineNOver3LowerBou.genericLines n).incidences (instHMul.hMul n (instHSub.hSub n 1))",
+      "PseudolineNOver3LowerBou.genericLines_maxMult_le": "∀ (n : Nat), instLENat.le (PseudolineNOver3LowerBou.genericLines n).maxMult 2",
+      "PseudolineNOver3LowerBou.genericLines_mult": "∀ {n : Nat} {p : PseudolineNOver3LowerBou.RP2},   Set.instMembership.mem (PseudolineNOver3LowerBou.genericLines n).vertices p →     Eq ((PseudolineNOver3LowerBou.genericLines n).mult p) 2",
+      "PseudolineNOver3LowerBou.genericLines_mult_le": "∀ (n : Nat) (p : PseudolineNOver3LowerBou.RP2), instLENat.le ((PseudolineNOver3LowerBou.genericLines n).mult p) 2",
+      "PseudolineNOver3LowerBou.genericLines_no_three": "∀ {n : Nat} {i j k : Fin n},   Ne i j →     Ne i k →       Ne j k →         ∀ {p : PseudolineNOver3LowerBou.RP2},           Set.instMembership.mem ((PseudolineNOver3LowerBou.genericLines n).curve i) p →             Set.instMembership.mem ((PseudolineNOver3LowerBou.genericLines n).curve j) p →               Set.instMembership.mem ((PseudolineNOver3LowerBou.genericLines n).curve k) p → False",
+      "PseudolineNOver3LowerBou.genericLines_not_pencil": "∀ {n : Nat}, instLENat.le 3 n → Not (PseudolineNOver3LowerBou.genericLines n).IsPencil",
+      "PseudolineNOver3LowerBou.genericLines_vertsOn": "∀ {n : Nat} (l : Fin n), Eq ((PseudolineNOver3LowerBou.genericLines n).vertsOn l) (instHSub.hSub n 1)",
+      "PseudolineNOver3LowerBou.hasSum_abs_sin_mul": "∀ (P : Polynomial Real),   And     (Exists fun C =>       And (Real.instLE.le 0 C)         (∀ (m : Int),           Real.instLE.le             (abs (PseudolineNOver3LowerBou.sinCoeff (fun u => Polynomial.eval (Real.cos (instHMul.hMul 2 u)) P) m))             (instHDiv.hDiv C (instHAdd.hAdd 1 (instHPow.hPow m.cast 2)))))     (∀ (u : Real),       HasSum         (fun m =>           instHMul.hMul             (PseudolineNOver3LowerBou.sinCoeff (fun u => Polynomial.eval (Real.cos (instHMul.hMul 2 u)) P) m)             (Real.cos (instHMul.hMul (instHMul.hMul 2 m.cast) u)))         (instHMul.hMul (abs (Real.sin u)) (Polynomial.eval (Real.cos (instHMul.hMul 2 u)) P)))",
+      "PseudolineNOver3LowerBou.hat_le_one": "∀ (p : Nat) (x : Real), Real.instLE.le (PseudolineNOver3LowerBou.hat p x) 1",
+      "PseudolineNOver3LowerBou.hat_nonneg": "∀ (p : Nat) (x : Real), Real.instLE.le 0 (PseudolineNOver3LowerBou.hat p x)",
+      "PseudolineNOver3LowerBou.inside_smul": "∀ (c : Real),   Ne c 0 →     ∀ (v : Fin 3 → Real), PseudolineNOver3LowerBou.Inside (instHSMul.hSMul c v) → PseudolineNOver3LowerBou.Inside v",
+      "PseudolineNOver3LowerBou.isConnected_compl_line": "∀ {a : Fin 3 → Real},   Real.instLT.lt 0 (PseudolineNOver3LowerBou.dot a a) →     IsConnected (Set.instCompl.compl (PseudolineNOver3LowerBou.line a))",
+      "PseudolineNOver3LowerBou.isOpen_compl_line": "∀ (a : Fin 3 → Real), IsOpen (Set.instCompl.compl (PseudolineNOver3LowerBou.line a))",
+      "PseudolineNOver3LowerBou.isOpen_cone": "∀ {G : (Fin 3 → Real) → Prop},   (∀ (c : Real), Ne c 0 → ∀ (v : Fin 3 → Real), G (instHSMul.hSMul c v) → G v) →     IsOpen (Set.ofPred fun v => G v) → IsOpen (PseudolineNOver3LowerBou.cone G)",
+      "PseudolineNOver3LowerBou.isOpen_inside": "IsOpen (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.Inside)",
+      "PseudolineNOver3LowerBou.isOpen_outside": "IsOpen (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.Outside)",
+      "PseudolineNOver3LowerBou.isPseudoline_line": "∀ (s t : Real),   PseudolineNOver3LowerBou.IsPseudoline (PseudolineNOver3LowerBou.line (PseudolineNOver3LowerBou.normal s t))",
+      "PseudolineNOver3LowerBou.isQuotientMap_mk": "Topology.IsQuotientMap fun v => PseudolineNOver3LowerBou.pt v.val ⋯",
+      "PseudolineNOver3LowerBou.isSimpleClosedCurve_conic": "PseudolineNOver3LowerBou.IsSimpleClosedCurve (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.On)",
+      "PseudolineNOver3LowerBou.isSimpleClosedCurve_line": "∀ (s t : Real),   PseudolineNOver3LowerBou.IsSimpleClosedCurve (PseudolineNOver3LowerBou.line (PseudolineNOver3LowerBou.normal s t))",
+      "PseudolineNOver3LowerBou.le_average": "∀ {ι : Type u_1} {κ : Type u_2} [DecidableEq ι] [inst : Fintype κ] {μ : ι → κ → Real},   (∀ (i : ι) (p : κ), Real.instLE.le 0 (μ i p)) →     (∀ (i : ι), Eq (Finset.univ.sum fun p => μ i p) 1) →       ∀ (f : κ → κ → Real) (B : Finset ι) {c : Real},         (∀ (P : ι → κ), Real.instLE.le c (B.offDiag.sum fun x => f (P x.fst) (P x.snd))) →           Real.instLE.le c             (B.offDiag.sum fun x =>               Finset.univ.sum fun p =>                 Finset.univ.sum fun q => instHMul.hMul (instHMul.hMul (μ x.fst p) (μ x.snd q)) (f p q))",
+      "PseudolineNOver3LowerBou.level_injective": "∀ (n : Nat), Function.Injective (PseudolineNOver3LowerBou.level n)",
+      "PseudolineNOver3LowerBou.level_rev": "∀ {n : Nat} (k : Fin n),   Eq (PseudolineNOver3LowerBou.level n k.rev) (Real.instNeg.neg (PseudolineNOver3LowerBou.level n k))",
+      "PseudolineNOver3LowerBou.line_normal_ne": "∀ {s t s' t' : Real},   Ne s s' →     Ne (PseudolineNOver3LowerBou.line (PseudolineNOver3LowerBou.normal s t))       (PseudolineNOver3LowerBou.line (PseudolineNOver3LowerBou.normal s' t'))",
+      "PseudolineNOver3LowerBou.lines_cross": "∀ {a b : Fin 3 → Real} (hc : Ne (PseudolineNOver3LowerBou.cross a b) 0),   PseudolineNOver3LowerBou.CrossesAt (PseudolineNOver3LowerBou.line a) (PseudolineNOver3LowerBou.line b)     (PseudolineNOver3LowerBou.pt (PseudolineNOver3LowerBou.cross a b) hc)",
+      "PseudolineNOver3LowerBou.lines_inter": "∀ {a b : Fin 3 → Real} (hc : Ne (PseudolineNOver3LowerBou.cross a b) 0),   Eq (Set.instInter.inter (PseudolineNOver3LowerBou.line a) (PseudolineNOver3LowerBou.line b))     (Set.instSingletonSet.singleton (PseudolineNOver3LowerBou.pt (PseudolineNOver3LowerBou.cross a b) hc))",
+      "PseudolineNOver3LowerBou.mem_cone": "∀ {G : (Fin 3 → Real) → Prop},   (∀ (c : Real), Ne c 0 → ∀ (v : Fin 3 → Real), G (instHSMul.hSMul c v) → G v) →     ∀ {v : Fin 3 → Real} {p : PseudolineNOver3LowerBou.RP2},       PseudolineNOver3LowerBou.Represents v p → Iff (Set.instMembership.mem (PseudolineNOver3LowerBou.cone G) p) (G v)",
+      "PseudolineNOver3LowerBou.mem_inside": "∀ {v : Fin 3 → Real} {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents v p →     Iff (Set.instMembership.mem (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.Inside) p)       (PseudolineNOver3LowerBou.Inside v)",
+      "PseudolineNOver3LowerBou.mem_line": "∀ {a v : Fin 3 → Real} {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents v p →     Iff (Set.instMembership.mem (PseudolineNOver3LowerBou.line a) p) (Eq (PseudolineNOver3LowerBou.dot a v) 0)",
+      "PseudolineNOver3LowerBou.mem_on": "∀ {v : Fin 3 → Real} {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents v p →     Iff (Set.instMembership.mem (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.On) p)       (PseudolineNOver3LowerBou.On v)",
+      "PseudolineNOver3LowerBou.mem_outside": "∀ {v : Fin 3 → Real} {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents v p →     Iff (Set.instMembership.mem (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.Outside) p)       (PseudolineNOver3LowerBou.Outside v)",
+      "PseudolineNOver3LowerBou.mult_eq_card": "∀ {n : Nat} (A : PseudolineNOver3LowerBou.PseudolineArrangement n) (p : PseudolineNOver3LowerBou.RP2),   Eq (A.mult p) (Finset.filter (fun i => Set.instMembership.mem (A.curve i) p) Finset.univ).card",
+      "PseudolineNOver3LowerBou.not_crossesAt_tangent": "∀ {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))) p →     Not       (PseudolineNOver3LowerBou.CrossesAt (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.On)         (PseudolineNOver3LowerBou.line (PseudolineNOver3LowerBou.normal 0 (-1))) p)",
+      "PseudolineNOver3LowerBou.not_isPseudoline_conic": "Not (PseudolineNOver3LowerBou.IsPseudoline (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.On))",
+      "PseudolineNOver3LowerBou.on_smul": "∀ (c : Real),   Ne c 0 → ∀ (v : Fin 3 → Real), PseudolineNOver3LowerBou.On (instHSMul.hSMul c v) → PseudolineNOver3LowerBou.On v",
+      "PseudolineNOver3LowerBou.oneCrossing_mult": "∀ (n : Nat), Eq ((PseudolineNOver3LowerBou.oneCrossing n).mult 0) (instHAdd.hAdd n 2)",
+      "PseudolineNOver3LowerBou.origin_mem_pencilLines": "∀ {n : Nat} (i : Fin n) {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))) p →     Set.instMembership.mem ((PseudolineNOver3LowerBou.pencilLines n).curve i) p",
+      "PseudolineNOver3LowerBou.outside_smul": "∀ (c : Real),   Ne c 0 →     ∀ (v : Fin 3 → Real), PseudolineNOver3LowerBou.Outside (instHSMul.hSMul c v) → PseudolineNOver3LowerBou.Outside v",
+      "PseudolineNOver3LowerBou.pencilLines_incidences": "∀ {n : Nat}, instLENat.le 2 n → Eq (PseudolineNOver3LowerBou.pencilLines n).incidences n",
+      "PseudolineNOver3LowerBou.pencilLines_isPencil": "∀ (n : Nat), (PseudolineNOver3LowerBou.pencilLines n).IsPencil",
+      "PseudolineNOver3LowerBou.pencilLines_maxMult": "∀ {n : Nat}, instLENat.le 2 n → Eq (PseudolineNOver3LowerBou.pencilLines n).maxMult n",
+      "PseudolineNOver3LowerBou.pencilLines_mult": "∀ {n : Nat} {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))) p →     Eq ((PseudolineNOver3LowerBou.pencilLines n).mult p) n",
+      "PseudolineNOver3LowerBou.pencilLines_vertices": "∀ {n : Nat},   instLENat.le 2 n →     ∀ {p : PseudolineNOver3LowerBou.RP2},       PseudolineNOver3LowerBou.Represents (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))) p →         Eq (PseudolineNOver3LowerBou.pencilLines n).vertices (Set.instSingletonSet.singleton p)",
+      "PseudolineNOver3LowerBou.polyline_eq": "∀ (a : Nat → Real) {s : Nat} {t : Real},   Real.instLE.le s.cast t →     Real.instLE.le t (instHAdd.hAdd s.cast 1) →       Eq (PseudolineNOver3LowerBou.polyline a t)         (instHAdd.hAdd (a s) (instHMul.hMul (instHSub.hSub t s.cast) (instHSub.hSub (a (instHAdd.hAdd s 1)) (a s))))",
+      "PseudolineNOver3LowerBou.polyline_nat": "∀ (a : Nat → Real) (s : Nat), Eq (PseudolineNOver3LowerBou.polyline a s.cast) (a s)",
+      "PseudolineNOver3LowerBou.represents_mk": "∀ (v : Fin 3 → Real) (hv : Ne v 0), PseudolineNOver3LowerBou.Represents v (PseudolineNOver3LowerBou.pt v hv)",
+      "PseudolineNOver3LowerBou.represents_rep": "∀ (p : PseudolineNOver3LowerBou.RP2), PseudolineNOver3LowerBou.Represents (PseudolineNOver3LowerBou.rep p) p",
+      "PseudolineNOver3LowerBou.sinCoeff_add": "∀ {g h : Real → Real},   Continuous g →     Continuous h →       ∀ (m : Int),         Eq (PseudolineNOver3LowerBou.sinCoeff (fun u => instHAdd.hAdd (g u) (h u)) m)           (instHAdd.hAdd (PseudolineNOver3LowerBou.sinCoeff g m) (PseudolineNOver3LowerBou.sinCoeff h m))",
+      "PseudolineNOver3LowerBou.sinCoeff_const_mul": "∀ (c : Real) (g : Real → Real) (m : Int),   Eq (PseudolineNOver3LowerBou.sinCoeff (fun u => instHMul.hMul c (g u)) m)     (instHMul.hMul c (PseudolineNOver3LowerBou.sinCoeff g m))",
+      "PseudolineNOver3LowerBou.sinCoeff_cos_add_third": "∀ (m : Int),   Eq (PseudolineNOver3LowerBou.sinCoeff (fun u => instHAdd.hAdd (Real.cos (instHMul.hMul 2 u)) (1 / 3)) m)     (instHAdd.hAdd       (instHMul.hMul (1 / 2)         (instHAdd.hAdd (PseudolineNOver3LowerBou.sinCoeff (fun x => 1) (instHAdd.hAdd m 1))           (PseudolineNOver3LowerBou.sinCoeff (fun x => 1) (instHSub.hSub m 1))))       (instHMul.hMul (1 / 3) (PseudolineNOver3LowerBou.sinCoeff (fun x => 1) m)))",
+      "PseudolineNOver3LowerBou.sinCoeff_one_eq": "∀ (m : Int),   Eq (PseudolineNOver3LowerBou.sinCoeff (fun x => 1) m)     (instHDiv.hDiv (Real.instNeg.neg (instHDiv.hDiv 2 Real.pi))       (instHSub.hSub (instHMul.hMul 4 (instHPow.hPow m.cast 2)) 1))",
+      "PseudolineNOver3LowerBou.solve_div": "∀ (a b : Fin 3 → Real) (x y : Real) {z : Real},   Ne z 0 →     Eq (PseudolineNOver3LowerBou.solve a b (instHDiv.hDiv x z) (instHDiv.hDiv y z) 1)       (instHSMul.hSMul (Real.instInv.inv z) (PseudolineNOver3LowerBou.solve a b x y z))",
+      "PseudolineNOver3LowerBou.solve_dot": "∀ (a b v : Fin 3 → Real),   Eq     (PseudolineNOver3LowerBou.solve a b (PseudolineNOver3LowerBou.dot a v) (PseudolineNOver3LowerBou.dot b v)       (PseudolineNOver3LowerBou.dot (PseudolineNOver3LowerBou.cross a b) v))     (instHSMul.hSMul       (PseudolineNOver3LowerBou.dot (PseudolineNOver3LowerBou.cross a b) (PseudolineNOver3LowerBou.cross a b)) v)",
+      "PseudolineNOver3LowerBou.solve_ne_zero": "∀ {a b : Fin 3 → Real},   Ne (PseudolineNOver3LowerBou.cross a b) 0 → ∀ (x y : Real), Ne (PseudolineNOver3LowerBou.solve a b x y 1) 0",
+      "PseudolineNOver3LowerBou.sum_abs_hat_sub_le": "∀ (K : Nat) (x y : Real),   Real.instLE.le     ((Finset.range K).sum fun p =>       abs (instHSub.hSub (PseudolineNOver3LowerBou.hat p x) (PseudolineNOver3LowerBou.hat p y)))     (instHMul.hMul 2 (abs (instHSub.hSub x y)))",
+      "PseudolineNOver3LowerBou.sum_abs_tent_sub_le": "∀ {N : Nat} {x y x' y' : Real},   Real.instLE.le 0 x' →     Real.instLE.le x' N.cast →       Real.instLE.le 0 y →         Real.instLE.le y N.cast →           Real.instLE.le             ((Finset.instSProd.sprod (Finset.range (instHAdd.hAdd N 1)) (Finset.range (instHAdd.hAdd N 1))).sum fun Q =>               abs (instHSub.hSub (PseudolineNOver3LowerBou.tent Q x y) (PseudolineNOver3LowerBou.tent Q x' y')))             (instHAdd.hAdd (instHMul.hMul 2 (abs (instHSub.hSub x x'))) (instHMul.hMul 2 (abs (instHSub.hSub y y'))))",
+      "PseudolineNOver3LowerBou.sum_hat": "∀ {k : Nat} {x : Real},   Real.instLE.le 0 x →     Real.instLE.le x k.cast → Eq ((Finset.range (instHAdd.hAdd k 1)).sum fun p => PseudolineNOver3LowerBou.hat p x) 1",
+      "PseudolineNOver3LowerBou.sum_tent": "∀ {N : Nat} {x y : Real},   Real.instLE.le 0 x →     Real.instLE.le x N.cast →       Real.instLE.le 0 y →         Real.instLE.le y N.cast →           Eq             ((Finset.instSProd.sprod (Finset.range (instHAdd.hAdd N 1)) (Finset.range (instHAdd.hAdd N 1))).sum fun Q =>               PseudolineNOver3LowerBou.tent Q x y)             1",
+      "PseudolineNOver3LowerBou.tent_le_one": "∀ (Q : Prod Nat Nat) (x y : Real), Real.instLE.le (PseudolineNOver3LowerBou.tent Q x y) 1",
+      "PseudolineNOver3LowerBou.tent_nonneg": "∀ (Q : Prod Nat Nat) (x y : Real), Real.instLE.le 0 (PseudolineNOver3LowerBou.tent Q x y)",
+      "PseudolineNOver3LowerBou.two_le_mult": "∀ {n : Nat} (A : PseudolineNOver3LowerBou.PseudolineArrangement n) {p : PseudolineNOver3LowerBou.RP2},   Set.instMembership.mem A.vertices p → instLENat.le 2 (A.mult p)",
+      "PseudolineNOver3LowerBou.HelperTests.pt_smul": "∀ {v : Fin 3 → Real} (hv : Ne v 0) (h : Ne (instHSMul.hSMul 2 v) 0),   Eq (PseudolineNOver3LowerBou.pt (instHSMul.hSMul 2 v) h) (PseudolineNOver3LowerBou.pt v hv)",
+      "PseudolineNOver3LowerBou.HelperTests.pt_ne": "∀ (h : Ne (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty))) 0)   (h' : Ne (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) 0),   Ne (PseudolineNOver3LowerBou.pt (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty))) h)     (PseudolineNOver3LowerBou.pt (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) h')",
+      "PseudolineNOver3LowerBou.HelperTests.dot_holds": "Eq   (PseudolineNOver3LowerBou.dot (Matrix.vecCons 1 (Matrix.vecCons 2 (Matrix.vecCons 3 Matrix.vecEmpty)))     (Matrix.vecCons 4 (Matrix.vecCons 5 (Matrix.vecCons 6 Matrix.vecEmpty))))   32",
+      "PseudolineNOver3LowerBou.HelperTests.dot_fails": "Ne   (PseudolineNOver3LowerBou.dot (Matrix.vecCons 1 (Matrix.vecCons 2 (Matrix.vecCons 3 Matrix.vecEmpty)))     (Matrix.vecCons 4 (Matrix.vecCons 5 (Matrix.vecCons 6 Matrix.vecEmpty))))   0",
+      "PseudolineNOver3LowerBou.HelperTests.line_holds": "∀ {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 1 (Matrix.vecCons (-1) (Matrix.vecCons 0 Matrix.vecEmpty))) p →     Set.instMembership.mem       (PseudolineNOver3LowerBou.line (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))) p",
+      "PseudolineNOver3LowerBou.HelperTests.line_fails": "∀ {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) p →     Not       (Set.instMembership.mem         (PseudolineNOver3LowerBou.line (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))) p)",
+      "PseudolineNOver3LowerBou.HelperTests.normal_holds": "Eq (PseudolineNOver3LowerBou.normal 2 3) (Matrix.vecCons 1 (Matrix.vecCons 2 (Matrix.vecCons 3 Matrix.vecEmpty)))",
+      "PseudolineNOver3LowerBou.HelperTests.normal_fails": "Ne (PseudolineNOver3LowerBou.normal 2 3) (Matrix.vecCons 1 (Matrix.vecCons 3 (Matrix.vecCons 2 Matrix.vecEmpty)))",
+      "PseudolineNOver3LowerBou.HelperTests.cross_holds": "Eq   (PseudolineNOver3LowerBou.cross (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))     (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))))   (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty)))",
+      "PseudolineNOver3LowerBou.HelperTests.cross_fails": "Ne   (PseudolineNOver3LowerBou.cross (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))     (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty))))   (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty)))",
+      "PseudolineNOver3LowerBou.HelperTests.solve_holds": "Eq   (PseudolineNOver3LowerBou.solve (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))     (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) 2 3 1)   (Matrix.vecCons 2 (Matrix.vecCons 3 (Matrix.vecCons 1 Matrix.vecEmpty)))",
+      "PseudolineNOver3LowerBou.HelperTests.solve_fails": "Ne   (PseudolineNOver3LowerBou.solve (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))     (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) 2 3 1)   (Matrix.vecCons 3 (Matrix.vecCons 2 (Matrix.vecCons 1 Matrix.vecEmpty)))",
+      "PseudolineNOver3LowerBou.HelperTests.rep_holds": "∀ (p : PseudolineNOver3LowerBou.RP2), PseudolineNOver3LowerBou.Represents (PseudolineNOver3LowerBou.rep p) p",
+      "PseudolineNOver3LowerBou.HelperTests.rep_fails": "∀ (p : PseudolineNOver3LowerBou.RP2), Ne (PseudolineNOver3LowerBou.rep p) 0",
+      "PseudolineNOver3LowerBou.HelperTests.chart_holds": "∀ {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 4 (Matrix.vecCons 6 (Matrix.vecCons 2 Matrix.vecEmpty))) p →     Eq       (PseudolineNOver3LowerBou.chart (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))         (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) p)       { fst := 2, snd := 3 }",
+      "PseudolineNOver3LowerBou.HelperTests.chart_fails": "∀ {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 4 (Matrix.vecCons 6 (Matrix.vecCons 2 Matrix.vecEmpty))) p →     Ne       (PseudolineNOver3LowerBou.chart (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))         (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) p)       { fst := 4, snd := 6 }",
+      "PseudolineNOver3LowerBou.HelperTests.chartHomeo_holds": "∀   (hc :     Ne       (PseudolineNOver3LowerBou.cross (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))         (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))))       0)   {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))) p →     Set.instMembership.mem       (PseudolineNOver3LowerBou.chartHomeo (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))           (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) hc).source       p",
+      "PseudolineNOver3LowerBou.HelperTests.chartHomeo_fails": "∀   (hc :     Ne       (PseudolineNOver3LowerBou.cross (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))         (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))))       0)   {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty))) p →     Not       (Set.instMembership.mem         (PseudolineNOver3LowerBou.chartHomeo (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty)))             (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) hc).source         p)",
+      "PseudolineNOver3LowerBou.HelperTests.linesOf_holds": "∀ {n : Nat} (s t : Fin n → Real) (hs : Function.Injective s) (i : Fin n),   Eq ((PseudolineNOver3LowerBou.linesOf s t hs).curve i)     (PseudolineNOver3LowerBou.line (Matrix.vecCons 1 (Matrix.vecCons (s i) (Matrix.vecCons (t i) Matrix.vecEmpty))))",
+      "PseudolineNOver3LowerBou.HelperTests.linesOf_fails": "∀ {n : Nat} (s t : Fin n → Real) (hs : Function.Injective s) (i : Fin n) {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty))) p →     Not (Set.instMembership.mem ((PseudolineNOver3LowerBou.linesOf s t hs).curve i) p)",
+      "PseudolineNOver3LowerBou.HelperTests.genericLines_holds": "Eq (PseudolineNOver3LowerBou.genericLines 4).incidences 12",
+      "PseudolineNOver3LowerBou.HelperTests.genericLines_fails": "Not (PseudolineNOver3LowerBou.genericLines 4).IsPencil",
+      "PseudolineNOver3LowerBou.HelperTests.pencilLines_holds": "(PseudolineNOver3LowerBou.pencilLines 4).IsPencil",
+      "PseudolineNOver3LowerBou.HelperTests.pencilLines_fails": "Ne (PseudolineNOver3LowerBou.pencilLines 4).incidences 12",
+      "PseudolineNOver3LowerBou.HelperTests.on_holds": "PseudolineNOver3LowerBou.On (Matrix.vecCons 3 (Matrix.vecCons 4 (Matrix.vecCons 5 Matrix.vecEmpty)))",
+      "PseudolineNOver3LowerBou.HelperTests.on_fails": "Not (PseudolineNOver3LowerBou.On (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))))",
+      "PseudolineNOver3LowerBou.HelperTests.inside_holds": "PseudolineNOver3LowerBou.Inside (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty)))",
+      "PseudolineNOver3LowerBou.HelperTests.inside_fails": "Not (PseudolineNOver3LowerBou.Inside (Matrix.vecCons 3 (Matrix.vecCons 4 (Matrix.vecCons 5 Matrix.vecEmpty))))",
+      "PseudolineNOver3LowerBou.HelperTests.outside_holds": "PseudolineNOver3LowerBou.Outside (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))",
+      "PseudolineNOver3LowerBou.HelperTests.outside_fails": "Not (PseudolineNOver3LowerBou.Outside (Matrix.vecCons 3 (Matrix.vecCons 4 (Matrix.vecCons 5 Matrix.vecEmpty))))",
+      "PseudolineNOver3LowerBou.HelperTests.cone_holds": "∀ {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 3 (Matrix.vecCons 4 (Matrix.vecCons 5 Matrix.vecEmpty))) p →     Set.instMembership.mem (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.On) p",
+      "PseudolineNOver3LowerBou.HelperTests.cone_fails": "∀ {p : PseudolineNOver3LowerBou.RP2},   PseudolineNOver3LowerBou.Represents (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))) p →     Not (Set.instMembership.mem (PseudolineNOver3LowerBou.cone PseudolineNOver3LowerBou.On) p)",
+      "PseudolineNOver3LowerBou.HelperTests.polyline_holds": "Eq (PseudolineNOver3LowerBou.polyline (fun s => instHPow.hPow s.cast 2) (1 / 2)) (1 / 2)",
+      "PseudolineNOver3LowerBou.HelperTests.polyline_fails": "Ne (PseudolineNOver3LowerBou.polyline (fun s => instHPow.hPow s.cast 2) (1 / 2)) (instHPow.hPow (1 / 2) 2)",
+      "PseudolineNOver3LowerBou.HelperTests.threeWires_holds": "And (Eq PseudolineNOver3LowerBou.threeWires.len 3) (Eq PseudolineNOver3LowerBou.threeWires.incidences 6)",
+      "PseudolineNOver3LowerBou.HelperTests.threeWires_fails": "Ne (PseudolineNOver3LowerBou.threeWires.pos 1) (PseudolineNOver3LowerBou.threeWires.pos 2)",
+      "PseudolineNOver3LowerBou.HelperTests.oneCrossing_holds": "Eq ((PseudolineNOver3LowerBou.oneCrossing 1).mult 0) 3",
+      "PseudolineNOver3LowerBou.HelperTests.oneCrossing_fails": "Ne (PseudolineNOver3LowerBou.oneCrossing 1).len 3",
+      "PseudolineNOver3LowerBou.HelperTests.block_holds": "Eq (PseudolineNOver3LowerBou.threeWires.block 0) (Finset.instInsert.insert 0 (Finset.instSingleton.singleton 1))",
+      "PseudolineNOver3LowerBou.HelperTests.block_fails": "Not (SetLike.instMembership.mem (PseudolineNOver3LowerBou.threeWires.block 0) 2)",
+      "PseudolineNOver3LowerBou.HelperTests.slope_holds": "Eq (PseudolineNOver3LowerBou.WiringDiagram.slope 1) (1 / 2)",
+      "PseudolineNOver3LowerBou.HelperTests.slope_fails": "Ne (PseudolineNOver3LowerBou.WiringDiagram.slope 0) (1 / 2)",
+      "PseudolineNOver3LowerBou.HelperTests.below_holds": "Eq (PseudolineNOver3LowerBou.threeWires.below (fun x => 1) 2 0) 2",
+      "PseudolineNOver3LowerBou.HelperTests.below_fails": "Ne (PseudolineNOver3LowerBou.threeWires.below (fun x => 1) 1 0) 2",
+      "PseudolineNOver3LowerBou.HelperTests.quad_holds": "∀ (c s : Nat), Eq (PseudolineNOver3LowerBou.quad (fun c x => c.cast) (fun x s => s.cast) c s) 1",
+      "PseudolineNOver3LowerBou.HelperTests.quad_fails": "∀ (c s : Nat), Ne (PseudolineNOver3LowerBou.quad (fun x s => s.cast) (fun c x => c.cast) c s) 1",
+      "PseudolineNOver3LowerBou.HelperTests.pairing_holds": "Eq ((PseudolineNOver3LowerBou.oneCrossing 0).pairing (fun x => 1) PseudolineNOver3LowerBou.WiringDiagram.slope 0)   (1 / 2)",
+      "PseudolineNOver3LowerBou.HelperTests.pairing_fails": "Ne ((PseudolineNOver3LowerBou.oneCrossing 0).pairing PseudolineNOver3LowerBou.WiringDiagram.slope (fun x => 1) 0)   (1 / 2)",
+      "PseudolineNOver3LowerBou.HelperTests.hat_holds": "Eq (PseudolineNOver3LowerBou.hat 2 (5 / 2)) (1 / 2)",
+      "PseudolineNOver3LowerBou.HelperTests.hat_fails": "Ne (PseudolineNOver3LowerBou.hat 2 (5 / 2)) (PseudolineNOver3LowerBou.hat 2 2)",
+      "PseudolineNOver3LowerBou.HelperTests.tent_holds": "Eq (PseudolineNOver3LowerBou.tent { fst := 1, snd := 2 } (1 / 2) (5 / 2)) (1 / 4)",
+      "PseudolineNOver3LowerBou.HelperTests.tent_fails": "Ne (PseudolineNOver3LowerBou.tent { fst := 1, snd := 2 } (1 / 2) (5 / 2))   (PseudolineNOver3LowerBou.tent { fst := 2, snd := 1 } (1 / 2) (5 / 2))",
+      "PseudolineNOver3LowerBou.HelperTests.hatWeight_holds": "Eq (PseudolineNOver3LowerBou.WiringDiagram.hatWeight 2 1 0 1) (1 / 2)",
+      "PseudolineNOver3LowerBou.HelperTests.hatWeight_fails": "Ne (PseudolineNOver3LowerBou.WiringDiagram.hatWeight 2 1 0 0) (PseudolineNOver3LowerBou.WiringDiagram.hatWeight 2 1 1 0)",
+      "PseudolineNOver3LowerBou.HelperTests.pairSum_holds": "Eq ((PseudolineNOver3LowerBou.oneCrossing 0).pairSum 0 (fun x => 1) 0 0) 2",
+      "PseudolineNOver3LowerBou.HelperTests.pairSum_fails": "Ne ((PseudolineNOver3LowerBou.oneCrossing 0).pairSum 0 (fun x => 0) 0 0) 2",
+      "PseudolineNOver3LowerBou.HelperTests.sinCoeff_holds": "Eq (PseudolineNOver3LowerBou.sinCoeff (fun x => 1) 0) (instHDiv.hDiv 2 Real.pi)",
+      "PseudolineNOver3LowerBou.HelperTests.sinCoeff_fails": "Ne (PseudolineNOver3LowerBou.sinCoeff (fun x => 0) 0) (instHDiv.hDiv 2 Real.pi)"
+    },
+    "verify_axiom_queries_count": 226,
+    "trusted_definition_surface": [
+      "PseudolineNOver3LowerBou.CrossesAt (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.Inside (PseudolineNOver3LowerBou.Conic)",
+      "PseudolineNOver3LowerBou.IsPseudoline (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.IsSimpleClosedCurve (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.On (PseudolineNOver3LowerBou.Conic)",
+      "PseudolineNOver3LowerBou.On._proof_1 (PseudolineNOver3LowerBou.Conic)",
+      "PseudolineNOver3LowerBou.Outside (PseudolineNOver3LowerBou.Conic)",
+      "PseudolineNOver3LowerBou.PseudolineArrangement (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.IsPencil (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.curve (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.incidences (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.mk (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.mult (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.vertices (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.RP2 (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.RP2.instTopologicalSpace (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.RP2.instTopologicalSpace._proof_1 (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.Represents (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.below (PseudolineNOver3LowerBou.Order)",
+      "PseudolineNOver3LowerBou.WiringDiagram.block (PseudolineNOver3LowerBou.Order)",
+      "PseudolineNOver3LowerBou.WiringDiagram.crossingsOn (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.hatWeight (PseudolineNOver3LowerBou.Pairs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.height (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.hi (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.incidences (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.len (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.lo (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.mk (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.mult (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.pairSum (PseudolineNOver3LowerBou.CellSum)",
+      "PseudolineNOver3LowerBou.WiringDiagram.pairing (PseudolineNOver3LowerBou.Green)",
+      "PseudolineNOver3LowerBou.WiringDiagram.pos (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringDiagram.slope (PseudolineNOver3LowerBou.Order)",
+      "PseudolineNOver3LowerBou.WiringDiagram.wire (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.WiringTheorem (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.chart (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.chartHomeo (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.chartHomeo._proof_1 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.chartHomeo._proof_2 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.chartHomeo._proof_3 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.chartHomeo._proof_4 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.chartHomeo._proof_5 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.chartHomeo._proof_6 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.chartHomeo._proof_7 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.chartHomeo._proof_8 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.chartHomeo._proof_9 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.cone (PseudolineNOver3LowerBou.Conic)",
+      "PseudolineNOver3LowerBou.cross (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.dot (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.dot._proof_1 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.genericLines (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.hat (PseudolineNOver3LowerBou.Hats)",
+      "PseudolineNOver3LowerBou.level (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.level._proof_1 (PseudolineNOver3LowerBou.Defs)",
+      "PseudolineNOver3LowerBou.line (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.linesOf (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.linesOf._proof_1 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.linesOf._proof_2 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.linesOf._proof_3 (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.normal (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.oneCrossing (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.oneCrossing._proof_3 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.oneCrossing._proof_4 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.oneCrossing._proof_6 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.oneCrossing._proof_7 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.oneCrossing._proof_8 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.oneCrossing._proof_9 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.pencilLines (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.polyline (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.pt (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.quad (PseudolineNOver3LowerBou.Green)",
+      "PseudolineNOver3LowerBou.quad._proof_1 (PseudolineNOver3LowerBou.Green)",
+      "PseudolineNOver3LowerBou.rep (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.sinCoeff (PseudolineNOver3LowerBou.Sine)",
+      "PseudolineNOver3LowerBou.sinCoeff._proof_1 (PseudolineNOver3LowerBou.Sine)",
+      "PseudolineNOver3LowerBou.solve (PseudolineNOver3LowerBou.Lines)",
+      "PseudolineNOver3LowerBou.tent (PseudolineNOver3LowerBou.Hats)",
+      "PseudolineNOver3LowerBou.threeWires (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.threeWires._proof_1 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.threeWires._proof_3 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.threeWires._proof_4 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.threeWires._proof_5 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.threeWires._proof_6 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.threeWires._proof_7 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.threeWires._proof_8 (PseudolineNOver3LowerBou.Wires)",
+      "PseudolineNOver3LowerBou.threeWires.match_1 (PseudolineNOver3LowerBou.Wires)"
+    ],
+    "custom_definition_count": 89,
+    "spec_comparator_checked": 35,
+    "spec_comparator_theorems_checked": 5,
+    "spec_comparator_definitions_checked": 30,
+    "spec_helpers_compared": [],
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "PseudolineNOver3LowerBou.small_mult": "PseudolineNOver3LowerBou.WiringTheorem → ∃ (δ : ℝ), 0 < δ ∧ δ < 1 ∧ ∀ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), 3 ≤ n → ¬A.IsPencil → ↑A.maxMult ≤ δ * ↑n → (1 / 3 + δ) * ↑n ^ 2 < ↑A.incidences ∧ ∃ (l : Fin n), (1 / 3 + δ) * ↑n < ↑(A.vertsOn l) ∧ ⌈↑n / 3⌉₊ + 1 ≤ A.vertsOn l",
+      "PseudolineNOver3LowerBou.small_mult_wiring": "∃ (δ : ℝ), 0 < δ ∧ δ < 1 ∧ ∀ (n : ℕ) (W : PseudolineNOver3LowerBou.WiringDiagram n), 3 ≤ n → (∀ s < W.len, ↑(W.mult s) ≤ δ * ↑n) → (1 / 3 + δ) * ↑n ^ 2 < ↑W.incidences ∧ ∃ (i : Fin n), (1 / 3 + δ) * ↑n < ↑(W.crossingsOn i) ∧ ⌈↑n / 3⌉₊ + 1 ≤ W.crossingsOn i",
+      "PseudolineNOver3LowerBou.vertices_finite": "∀ {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n), A.vertices.Finite",
+      "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn": "∀ {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n), A.incidences = ∑ l : Fin n, A.vertsOn l",
+      "PseudolineNOver3LowerBou.sum_mult_mul_pred": "∀ {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n), ∑ᶠ (p : PseudolineNOver3LowerBou.RP2) (_ : p ∈ A.vertices), A.mult p * (A.mult p - 1) = n * (n - 1)"
+    },
+    "statement_sha256": {
+      "PseudolineNOver3LowerBou.small_mult": "97466a61ac8fa8a22883fc7a334dfe448b43eaafeea5848d5b21cefbe8519a08",
+      "PseudolineNOver3LowerBou.small_mult_wiring": "a19da970d7b2c5b132e8692456e394e2f628ae8993707b3084199198a57a220c",
+      "PseudolineNOver3LowerBou.vertices_finite": "f7e6654778a889950e6296e1a5f60090340c08adb504a6eed7c62742b965d366",
+      "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn": "87458f58c2eaaeca3213773a6753eabf3e7dae3a8fac0b9776d6a6594147ce59",
+      "PseudolineNOver3LowerBou.sum_mult_mul_pred": "6052936e8eb129973c5d05d02b2e43ca1a5df5d1c30646e135ff459e4d5d13de"
+    },
+    "binders": {
+      "PseudolineNOver3LowerBou.small_mult": 0,
+      "PseudolineNOver3LowerBou.small_mult_wiring": 0,
+      "PseudolineNOver3LowerBou.vertices_finite": 2,
+      "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn": 2,
+      "PseudolineNOver3LowerBou.sum_mult_mul_pred": 2
+    },
+    "witness_coverage": {
+      "PseudolineNOver3LowerBou.small_mult": "inapplicable",
+      "PseudolineNOver3LowerBou.small_mult_wiring": "inapplicable",
+      "PseudolineNOver3LowerBou.vertices_finite": "required",
+      "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn": "required",
+      "PseudolineNOver3LowerBou.sum_mult_mul_pred": "required"
+    },
+    "nonvacuity": {
+      "PseudolineNOver3LowerBou.small_mult": "True",
+      "PseudolineNOver3LowerBou.small_mult_wiring": "True",
+      "PseudolineNOver3LowerBou.vertices_finite": "∃ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), True",
+      "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn": "∃ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), True",
+      "PseudolineNOver3LowerBou.sum_mult_mul_pred": "∃ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), True"
+    },
+    "witnesses": {
+      "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn": [
+        "PseudolineNOver3LowerBou.Sanity.incidences_eq_sum_vertsOn_nonvacuous",
+        "PseudolineNOver3LowerBou.Sanity.sum_mult_mul_pred_nonvacuous",
+        "PseudolineNOver3LowerBou.Sanity.vertices_finite_nonvacuous"
+      ],
+      "PseudolineNOver3LowerBou.small_mult": [],
+      "PseudolineNOver3LowerBou.small_mult_wiring": [],
+      "PseudolineNOver3LowerBou.sum_mult_mul_pred": [
+        "PseudolineNOver3LowerBou.Sanity.incidences_eq_sum_vertsOn_nonvacuous",
+        "PseudolineNOver3LowerBou.Sanity.sum_mult_mul_pred_nonvacuous",
+        "PseudolineNOver3LowerBou.Sanity.vertices_finite_nonvacuous"
+      ],
+      "PseudolineNOver3LowerBou.vertices_finite": [
+        "PseudolineNOver3LowerBou.Sanity.incidences_eq_sum_vertsOn_nonvacuous",
+        "PseudolineNOver3LowerBou.Sanity.sum_mult_mul_pred_nonvacuous",
+        "PseudolineNOver3LowerBou.Sanity.vertices_finite_nonvacuous"
+      ]
+    },
+    "surface": [
+      "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn",
+      "PseudolineNOver3LowerBou.PseudolineArrangement",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.mk",
+      "PseudolineNOver3LowerBou.CrossesAt",
+      "PseudolineNOver3LowerBou.RP2.instTopologicalSpace",
+      "PseudolineNOver3LowerBou.RP2",
+      "PseudolineNOver3LowerBou.IsPseudoline",
+      "PseudolineNOver3LowerBou.IsSimpleClosedCurve",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.vertices",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.incidences",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.mult",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.IsPencil",
+      "PseudolineNOver3LowerBou.WiringTheorem",
+      "PseudolineNOver3LowerBou.WiringDiagram.wire",
+      "PseudolineNOver3LowerBou.WiringDiagram.height",
+      "PseudolineNOver3LowerBou.WiringDiagram",
+      "PseudolineNOver3LowerBou.WiringDiagram.mk",
+      "PseudolineNOver3LowerBou.level",
+      "PseudolineNOver3LowerBou.Represents",
+      "PseudolineNOver3LowerBou.WiringDiagram.crossingsOn",
+      "PseudolineNOver3LowerBou.WiringDiagram.incidences",
+      "PseudolineNOver3LowerBou.WiringDiagram.mult"
+    ],
+    "domain_model_surface": [
+      "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn",
+      "PseudolineNOver3LowerBou.PseudolineArrangement",
+      "PseudolineNOver3LowerBou.CrossesAt",
+      "PseudolineNOver3LowerBou.RP2",
+      "PseudolineNOver3LowerBou.IsPseudoline",
+      "PseudolineNOver3LowerBou.IsSimpleClosedCurve",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.vertices",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.incidences",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.mult",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult",
+      "PseudolineNOver3LowerBou.PseudolineArrangement.IsPencil",
+      "PseudolineNOver3LowerBou.WiringTheorem",
+      "PseudolineNOver3LowerBou.WiringDiagram.wire",
+      "PseudolineNOver3LowerBou.WiringDiagram.height",
+      "PseudolineNOver3LowerBou.WiringDiagram",
+      "PseudolineNOver3LowerBou.level",
+      "PseudolineNOver3LowerBou.Represents",
+      "PseudolineNOver3LowerBou.WiringDiagram.crossingsOn",
+      "PseudolineNOver3LowerBou.WiringDiagram.incidences",
+      "PseudolineNOver3LowerBou.WiringDiagram.mult"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.mult",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PseudolineNOver3LowerBou.WiringDiagram.height",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PseudolineNOver3LowerBou.level",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PseudolineNOver3LowerBou.small_mult",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PseudolineNOver3LowerBou.small_mult_wiring",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PseudolineNOver3LowerBou.sum_mult_mul_pred",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.points_ne",
+        "statement": "∀ {p q : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents ![1, 0, 0] p → PseudolineNOver3LowerBou.Represents ![0, 1, 0] q → p ≠ q"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.curve"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.not_arrangement_with_repetition",
+        "statement": "∀ (n : ℕ), ¬∃ (A : PseudolineNOver3LowerBou.PseudolineArrangement n) (i : Fin n) (j : Fin n), i ≠ j ∧ A.curve i = A.curve j"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringDiagram",
+          "PseudolineNOver3LowerBou.WiringDiagram.len"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.not_wiring_without_crossing",
+        "statement": "∀ {n : ℕ}, 2 ≤ n → ¬∃ (W : PseudolineNOver3LowerBou.WiringDiagram n), W.len = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringTheorem"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.not_wiringTheorem_of_counterexample",
+        "statement": "∀ {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n), ¬A.IsPencil → (∀ (W : PseudolineNOver3LowerBou.WiringDiagram n) (σ : Equiv.Perm (Fin n)) (e : PseudolineNOver3LowerBou.RP2 ≃ₜ PseudolineNOver3LowerBou.RP2), ∃ (i : Fin n), ⇑e '' A.curve i ≠ W.wire (σ i)) → ¬PseudolineNOver3LowerBou.WiringTheorem"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.generic_vertsOn_ne",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + ↑↑i ^ 2 * v 2 = 0}) → ∀ (l : Fin n), A.vertsOn l ≠ n"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.vertices"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.pencil_vertices",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + 0 * v 2 = 0}) → 2 ≤ n → ∀ {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents ![0, 0, 1] p → A.vertices = {p}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.IsPencil",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.small_mult_hypotheses",
+        "statement": "∀ (δ : ℝ), 0 < δ → ∃ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), 3 ≤ n ∧ ¬A.IsPencil ∧ ↑A.maxMult ≤ δ * ↑n"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.IsPseudoline",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.conic_not_isPseudoline",
+        "statement": "¬PseudolineNOver3LowerBou.IsPseudoline {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 ^ 2 + v 1 ^ 2 = v 2 ^ 2}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringDiagram.incidences"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.wiring_incidences_ne_zero",
+        "statement": "∀ {n : ℕ}, 2 ≤ n → ∀ (W : PseudolineNOver3LowerBou.WiringDiagram n), W.incidences ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringDiagram.height"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.abs_height_lt_one",
+        "statement": "∀ {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n) {x : ℝ}, x ∈ Set.Icc (-1) 1 → |W.height i x| < 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringDiagram.mult"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.wiring_mult_ne_one",
+        "statement": "∀ {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) {s : ℕ}, s < W.len → W.mult s ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.IsSimpleClosedCurve",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.line_isSimpleClosedCurve",
+        "statement": "∀ (s t : ℝ), PseudolineNOver3LowerBou.IsSimpleClosedCurve {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + s * v 1 + t * v 2 = 0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.generic_maxMult_ne",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + ↑↑i ^ 2 * v 2 = 0}) → 3 ≤ n → A.maxMult ≠ n"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.not_subsingleton_rp2",
+        "statement": "¬Subsingleton PseudolineNOver3LowerBou.RP2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.generic_maxMult",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + ↑↑i ^ 2 * v 2 = 0}) → 2 ≤ n → A.maxMult = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.mult"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.generic_mult",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + ↑↑i ^ 2 * v 2 = 0}) → ∀ {p : PseudolineNOver3LowerBou.RP2}, p ∈ A.vertices → A.mult p = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.sum_mult_mul_pred_nonvacuous",
+        "statement": "∃ (n : ℕ) (_A : PseudolineNOver3LowerBou.PseudolineArrangement n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringDiagram.crossingsOn"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.wiring_crossingsOn_ne_zero",
+        "statement": "∀ {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) {i : Fin n}, i ≠ i.rev → W.crossingsOn i ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringDiagram.height"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.height_ne",
+        "statement": "∀ {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) {i j : Fin n}, i ≠ j → W.height i (-1) ≠ W.height j (-1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.represents_exists",
+        "statement": "∀ {v : Fin 3 → ℝ}, v ≠ 0 → ∃ (p : PseudolineNOver3LowerBou.RP2), PseudolineNOver3LowerBou.Represents v p"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PseudolineNOver3LowerBou.Sanity.represents_proportional",
+        "statement": "∀ {v w : Fin 3 → ℝ} {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents v p → PseudolineNOver3LowerBou.Represents w p → ∃ (c : ℝ), c ≠ 0 ∧ v = c • w"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.curve",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.pencil_arrangement_exists",
+        "statement": "∀ (n : ℕ), ∃ (A : PseudolineNOver3LowerBou.PseudolineArrangement n), ∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + 0 * v 2 = 0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.pencil_maxMult",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + 0 * v 2 = 0}) → 2 ≤ n → A.maxMult = n"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.mult"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.pencil_mult_ne",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + 0 * v 2 = 0}) → 3 ≤ n → ∀ {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents ![0, 0, 1] p → A.mult p ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringTheorem",
+          "PseudolineNOver3LowerBou.PseudolineArrangement",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.IsPencil",
+          "PseudolineNOver3LowerBou.WiringDiagram",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.RP2.instTopologicalSpace",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.curve",
+          "PseudolineNOver3LowerBou.WiringDiagram.wire"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.wiringTheorem_iff",
+        "statement": "PseudolineNOver3LowerBou.WiringTheorem ↔ ∀ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), ¬A.IsPencil → ∃ (W : PseudolineNOver3LowerBou.WiringDiagram n) (e : PseudolineNOver3LowerBou.RP2 ≃ₜ PseudolineNOver3LowerBou.RP2), (Set.range fun (i : Fin n) => ⇑e '' A.curve i) = Set.range W.wire"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringDiagram.height",
+          "PseudolineNOver3LowerBou.level"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.height_ends",
+        "statement": "∀ {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n), W.height i (-1) = PseudolineNOver3LowerBou.level n i ∧ W.height i 1 = -PseudolineNOver3LowerBou.level n i"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.IsSimpleClosedCurve",
+          "PseudolineNOver3LowerBou.WiringDiagram.wire"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.wire_isSimpleClosedCurve",
+        "statement": "∀ {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n), PseudolineNOver3LowerBou.IsSimpleClosedCurve (W.wire i)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.WiringDiagram.wire"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.top_not_mem_wire",
+        "statement": "∀ {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n) {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents ![0, 1, 0] p → p ∉ W.wire i"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.not_represents_zero",
+        "statement": "∀ (p : PseudolineNOver3LowerBou.RP2), ¬PseudolineNOver3LowerBou.Represents 0 p"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.level"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.level_ne",
+        "statement": "∀ {n : ℕ} {j k : Fin n}, j ≠ k → PseudolineNOver3LowerBou.level n j ≠ PseudolineNOver3LowerBou.level n k"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.RP2.instTopologicalSpace"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.topology_ne_top",
+        "statement": "PseudolineNOver3LowerBou.RP2.instTopologicalSpace ≠ ⊤"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.represents_smul",
+        "statement": "∀ {v : Fin 3 → ℝ} {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents v p → ∀ {c : ℝ}, c ≠ 0 → PseudolineNOver3LowerBou.Represents (c • v) p"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.vertices"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.generic_vertex",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + ↑↑i ^ 2 * v 2 = 0}) → 2 ≤ n → ∀ {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents ![0, 1, -1] p → p ∈ A.vertices"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.incidences"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.pencil_incidences",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + 0 * v 2 = 0}) → 2 ≤ n → A.incidences = n"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.incidences"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.generic_incidences",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + ↑↑i ^ 2 * v 2 = 0}) → A.incidences = n * (n - 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.IsPencil"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.generic_not_isPencil",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + ↑↑i ^ 2 * v 2 = 0}) → 3 ≤ n → ¬A.IsPencil"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.vertices"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.generic_not_vertex",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + ↑↑i ^ 2 * v 2 = 0}) → ∀ {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents ![1, 0, 0] p → p ∉ A.vertices"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.level"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.level_five",
+        "statement": "PseudolineNOver3LowerBou.level 5 0 = -4 / 5 ∧ PseudolineNOver3LowerBou.level 5 2 = 0 ∧ PseudolineNOver3LowerBou.level 5 4 = 4 / 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.IsSimpleClosedCurve",
+          "PseudolineNOver3LowerBou.RP2"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.not_isSimpleClosedCurve_singleton",
+        "statement": "∀ (p : PseudolineNOver3LowerBou.RP2), ¬PseudolineNOver3LowerBou.IsSimpleClosedCurve {p}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringDiagram",
+          "PseudolineNOver3LowerBou.WiringDiagram.len",
+          "PseudolineNOver3LowerBou.WiringDiagram.mult",
+          "PseudolineNOver3LowerBou.WiringDiagram.incidences"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.one_crossing_exists",
+        "statement": "∀ {n : ℕ}, 2 ≤ n → ∃ (W : PseudolineNOver3LowerBou.WiringDiagram n), W.len = 1 ∧ W.mult 0 = n ∧ W.incidences = n"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.vertices_finite_nonvacuous",
+        "statement": "∃ (n : ℕ) (_A : PseudolineNOver3LowerBou.PseudolineArrangement n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.curve",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.not_arrangement_with_conic",
+        "statement": "∀ (n : ℕ), ¬∃ (A : PseudolineNOver3LowerBou.PseudolineArrangement n) (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 ^ 2 + v 1 ^ 2 = v 2 ^ 2}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.generic_vertsOn",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + ↑↑i ^ 2 * v 2 = 0}) → ∀ (l : Fin n), A.vertsOn l = n - 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.rp2_nontrivial",
+        "statement": "∃ (p : PseudolineNOver3LowerBou.RP2) (q : PseudolineNOver3LowerBou.RP2), p ≠ q"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.represents_surjective",
+        "statement": "∀ (p : PseudolineNOver3LowerBou.RP2), ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.mult"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.pencil_mult",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + 0 * v 2 = 0}) → ∀ {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents ![0, 0, 1] p → A.mult p = n"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.incidences_eq_sum_vertsOn_nonvacuous",
+        "statement": "∃ (n : ℕ) (_A : PseudolineNOver3LowerBou.PseudolineArrangement n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.IsSimpleClosedCurve",
+          "PseudolineNOver3LowerBou.RP2"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.not_isSimpleClosedCurve_empty",
+        "statement": "¬PseudolineNOver3LowerBou.IsSimpleClosedCurve ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.CrossesAt",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.conic_not_crossesAt_tangent",
+        "statement": "∀ {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents ![1, 0, 1] p → ¬PseudolineNOver3LowerBou.CrossesAt {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 ^ 2 + v 1 ^ 2 = v 2 ^ 2} {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + 0 * v 1 + -1 * v 2 = 0} p"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.IsPencil"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.two_isPencil",
+        "statement": "∀ (A : PseudolineNOver3LowerBou.PseudolineArrangement 2), A.IsPencil"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.IsPseudoline",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.line_isPseudoline",
+        "statement": "∀ (s t : ℝ), PseudolineNOver3LowerBou.IsPseudoline {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + s * v 1 + t * v 2 = 0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringDiagram",
+          "PseudolineNOver3LowerBou.WiringDiagram.len",
+          "PseudolineNOver3LowerBou.WiringDiagram.mult",
+          "PseudolineNOver3LowerBou.WiringDiagram.incidences",
+          "PseudolineNOver3LowerBou.WiringDiagram.crossingsOn"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.three_wires_exist",
+        "statement": "∃ (W : PseudolineNOver3LowerBou.WiringDiagram 3), W.len = 3 ∧ (∀ s < 3, W.mult s = 2) ∧ W.incidences = 6 ∧ ∀ (i : Fin 3), W.crossingsOn i = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.WiringDiagram.wire"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.centre_mem_wire",
+        "statement": "∀ {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n), W.len = 1 → ∀ (i : Fin n) {p : PseudolineNOver3LowerBou.RP2}, PseudolineNOver3LowerBou.Represents ![0, 0, 1] p → p ∈ W.wire i"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.WiringDiagram",
+          "PseudolineNOver3LowerBou.WiringDiagram.len",
+          "PseudolineNOver3LowerBou.WiringDiagram.mult"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.small_mult_wiring_hypotheses",
+        "statement": "∀ (δ : ℝ), 0 < δ → ∃ (n : ℕ) (W : PseudolineNOver3LowerBou.WiringDiagram n), 3 ≤ n ∧ ∀ s < W.len, ↑(W.mult s) ≤ δ * ↑n"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.IsPencil"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.pencil_isPencil",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + 0 * v 2 = 0}) → A.IsPencil"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.PseudolineArrangement.curve",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.generic_arrangement_exists",
+        "statement": "∀ (n : ℕ), ∃ (A : PseudolineNOver3LowerBou.PseudolineArrangement n), ∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + ↑↑i ^ 2 * v 2 = 0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PseudolineNOver3LowerBou.PseudolineArrangement.incidences"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.pencil_incidences_ne",
+        "statement": "∀ {n : ℕ} {A : PseudolineNOver3LowerBou.PseudolineArrangement n}, (∀ (i : Fin n), A.curve i = {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + ↑↑i * v 1 + 0 * v 2 = 0}) → 3 ≤ n → A.incidences ≠ n * (n - 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.IsSimpleClosedCurve",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.conic_isSimpleClosedCurve",
+        "statement": "PseudolineNOver3LowerBou.IsSimpleClosedCurve {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 ^ 2 + v 1 ^ 2 = v 2 ^ 2}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.RP2.instTopologicalSpace",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.isOpen_iff_vectors",
+        "statement": "∀ (U : Set PseudolineNOver3LowerBou.RP2), IsOpen U ↔ IsOpen {v : { v : Fin 3 → ℝ // v ≠ 0 } | ∃ p ∈ U, PseudolineNOver3LowerBou.Represents (↑v) p}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PseudolineNOver3LowerBou.CrossesAt",
+          "PseudolineNOver3LowerBou.RP2",
+          "PseudolineNOver3LowerBou.Represents"
+        ],
+        "name": "PseudolineNOver3LowerBou.Sanity.lines_crossesAt",
+        "statement": "∀ {s t s' t' : ℝ}, s ≠ s' → ∀ {p : PseudolineNOver3LowerBou.RP2}, p ∈ {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + s * v 1 + t * v 2 = 0} → p ∈ {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + s' * v 1 + t' * v 2 = 0} → PseudolineNOver3LowerBou.CrossesAt {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + s * v 1 + t * v 2 = 0} {p : PseudolineNOver3LowerBou.RP2 | ∃ (v : Fin 3 → ℝ), PseudolineNOver3LowerBou.Represents v p ∧ v 0 + s' * v 1 + t' * v 2 = 0} p"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "PseudolineNOver3LowerBou.Sanity.abs_height_lt_one",
+        "PseudolineNOver3LowerBou.Sanity.centre_mem_wire",
+        "PseudolineNOver3LowerBou.Sanity.conic_isSimpleClosedCurve",
+        "PseudolineNOver3LowerBou.Sanity.generic_arrangement_exists",
+        "PseudolineNOver3LowerBou.Sanity.generic_incidences",
+        "PseudolineNOver3LowerBou.Sanity.generic_maxMult",
+        "PseudolineNOver3LowerBou.Sanity.generic_mult",
+        "PseudolineNOver3LowerBou.Sanity.generic_vertex",
+        "PseudolineNOver3LowerBou.Sanity.generic_vertsOn",
+        "PseudolineNOver3LowerBou.Sanity.height_ends",
+        "PseudolineNOver3LowerBou.Sanity.isOpen_iff_vectors",
+        "PseudolineNOver3LowerBou.Sanity.level_five",
+        "PseudolineNOver3LowerBou.Sanity.line_isPseudoline",
+        "PseudolineNOver3LowerBou.Sanity.line_isSimpleClosedCurve",
+        "PseudolineNOver3LowerBou.Sanity.lines_crossesAt",
+        "PseudolineNOver3LowerBou.Sanity.one_crossing_exists",
+        "PseudolineNOver3LowerBou.Sanity.pencil_arrangement_exists",
+        "PseudolineNOver3LowerBou.Sanity.pencil_incidences",
+        "PseudolineNOver3LowerBou.Sanity.pencil_isPencil",
+        "PseudolineNOver3LowerBou.Sanity.pencil_maxMult",
+        "PseudolineNOver3LowerBou.Sanity.pencil_mult",
+        "PseudolineNOver3LowerBou.Sanity.pencil_vertices",
+        "PseudolineNOver3LowerBou.Sanity.represents_exists",
+        "PseudolineNOver3LowerBou.Sanity.represents_smul",
+        "PseudolineNOver3LowerBou.Sanity.represents_surjective",
+        "PseudolineNOver3LowerBou.Sanity.small_mult_hypotheses",
+        "PseudolineNOver3LowerBou.Sanity.small_mult_wiring_hypotheses",
+        "PseudolineNOver3LowerBou.Sanity.three_wires_exist",
+        "PseudolineNOver3LowerBou.Sanity.two_isPencil",
+        "PseudolineNOver3LowerBou.Sanity.wire_isSimpleClosedCurve",
+        "PseudolineNOver3LowerBou.Sanity.wiringTheorem_iff"
+      ],
+      "negative": [
+        "PseudolineNOver3LowerBou.Sanity.conic_not_crossesAt_tangent",
+        "PseudolineNOver3LowerBou.Sanity.conic_not_isPseudoline",
+        "PseudolineNOver3LowerBou.Sanity.generic_maxMult_ne",
+        "PseudolineNOver3LowerBou.Sanity.generic_not_isPencil",
+        "PseudolineNOver3LowerBou.Sanity.generic_not_vertex",
+        "PseudolineNOver3LowerBou.Sanity.generic_vertsOn_ne",
+        "PseudolineNOver3LowerBou.Sanity.height_ne",
+        "PseudolineNOver3LowerBou.Sanity.level_ne",
+        "PseudolineNOver3LowerBou.Sanity.not_arrangement_with_conic",
+        "PseudolineNOver3LowerBou.Sanity.not_arrangement_with_repetition",
+        "PseudolineNOver3LowerBou.Sanity.not_isSimpleClosedCurve_empty",
+        "PseudolineNOver3LowerBou.Sanity.not_isSimpleClosedCurve_singleton",
+        "PseudolineNOver3LowerBou.Sanity.not_represents_zero",
+        "PseudolineNOver3LowerBou.Sanity.not_wiring_without_crossing",
+        "PseudolineNOver3LowerBou.Sanity.pencil_incidences_ne",
+        "PseudolineNOver3LowerBou.Sanity.pencil_mult_ne",
+        "PseudolineNOver3LowerBou.Sanity.top_not_mem_wire",
+        "PseudolineNOver3LowerBou.Sanity.wiring_crossingsOn_ne_zero",
+        "PseudolineNOver3LowerBou.Sanity.wiring_incidences_ne_zero",
+        "PseudolineNOver3LowerBou.Sanity.wiring_mult_ne_one"
+      ]
+    },
+    "cited_hypotheses": [
+      "PseudolineNOver3LowerBou.WiringTheorem"
+    ],
+    "cited_binders": {
+      "PseudolineNOver3LowerBou.small_mult": [
+        "h"
+      ]
+    }
+  },
+  "target": "PseudolineNOver3LowerBou",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "PseudolineNOver3LowerBou/Sanity.lean",
+  "source_files": 23,
+  "sources_sha256": "9beb407cff104e0c623a5d28161a980b85008804133c9ce7dae5d1be0157d333",
+  "per_file_sha256": {
+    "PseudolineNOver3LowerBou.lean": "b9e3f5fb24d258917f0269ef2364049179ad130aa824a85007664320e0f241a4",
+    "PseudolineNOver3LowerBou/Average.lean": "b570f46f20b43bd54077e397c3e90815bec728b6b935ea3390706c4f8771d6f6",
+    "PseudolineNOver3LowerBou/CellSum.lean": "c48053c2661061ec906055c70686663aa4c8e94b5c03b0d48ddf95b95af670ea",
+    "PseudolineNOver3LowerBou/Cells.lean": "2f8f4446e76419177c9d99cfa536454c62d300ad6f39e8aa794071c7806007bd",
+    "PseudolineNOver3LowerBou/Conic.lean": "3c0be49b7d8b7eeb534cc379fdebd872517ddbd412797df9f70043d1807dbaae",
+    "PseudolineNOver3LowerBou/Counting.lean": "631b200ac07c64bd3ad3773e3ea1754445f724b4f4a85e1cdae2893512499b08",
+    "PseudolineNOver3LowerBou/Defs.lean": "f213c48bcbcb0d01e640b5eb1c6ce067c4814a61e8f9e31ee81187652ead7dc0",
+    "PseudolineNOver3LowerBou/Green.lean": "742c8c4de43700920e636791a7a488de54427db40b40fbb9bd2898cdb5349e7c",
+    "PseudolineNOver3LowerBou/Hats.lean": "6925a7938cd2119a3018d4163a90ca0a6b0160bd5cd6c65ffea26bcf785f9817",
+    "PseudolineNOver3LowerBou/HelperTests.lean": "6c8802cb9f71e951379f689c60f86c1100e2e7cb67d3c6ca162ffeb43f34c4d7",
+    "PseudolineNOver3LowerBou/Isotropic.lean": "9624a8bebe14880925fdfd4a543e991afc294e3ce19a33a0151329dc001d940c",
+    "PseudolineNOver3LowerBou/Kernel.lean": "40e3d024cc45c1d1f3be03f383f02d1e4e4bfb3a7130cdce6df9d4a368918363",
+    "PseudolineNOver3LowerBou/Lines.lean": "45ed2ac21e33c78cd9e237c886dd991d59ba80da8f6d7793235ed8dd6c80f72c",
+    "PseudolineNOver3LowerBou/Mesh.lean": "a97930868c63da4bd35a013649683e629ab6136d04bf96bc72c8b8588951169f",
+    "PseudolineNOver3LowerBou/Order.lean": "1352727dd693117efaae61d9a8d5f6dff5f652fe7ea0e3a860904db1b7e9076c",
+    "PseudolineNOver3LowerBou/Pairs.lean": "e0621718c2856c08e7ccefe6cf5ac7ef8fc5796ad048fa6222943cf0ce9700a1",
+    "PseudolineNOver3LowerBou/Sanity.lean": "c8faffc84d7675f87451874222368599dfea46b8602014f4d303c53d14a2cb7d",
+    "PseudolineNOver3LowerBou/Scale.lean": "79c28b68319dfeeab3cbe32bce82598afed30c244170593089bf2a0e5dcaf1b3",
+    "PseudolineNOver3LowerBou/Sine.lean": "75ee577c1f26874575a66d6a9a6e8d37d7039286a3f2a53d517ae3cc6723d961",
+    "PseudolineNOver3LowerBou/Surplus.lean": "96525cf8c6796d35eeade6d712f418921de3470ea7b65b4ee8438d8efb3964e6",
+    "PseudolineNOver3LowerBou/Transfer.lean": "d4f0667f06982511c215d75b56203f6360a25dc4c114a08cf9e79bfac68c35bd",
+    "PseudolineNOver3LowerBou/Verify.lean": "93521241f9a5e6fc04f8d7b597d50e1f6e28e5458c9603e8398ae5adcd1b2782",
+    "PseudolineNOver3LowerBou/Wires.lean": "98866ec1f16b533b040aefbb55acd67f2bfd375a2453575bedd0f74751e1cb54"
+  },
+  "inputs_sha256": {
+    "PseudolineNOver3LowerBou/Verify.lean": "93521241f9a5e6fc04f8d7b597d50e1f6e28e5458c9603e8398ae5adcd1b2782",
+    "PseudolineNOver3LowerBou.lean": "b9e3f5fb24d258917f0269ef2364049179ad130aa824a85007664320e0f241a4",
+    "PseudolineNOver3LowerBou/Average.lean": "b570f46f20b43bd54077e397c3e90815bec728b6b935ea3390706c4f8771d6f6",
+    "PseudolineNOver3LowerBou/CellSum.lean": "c48053c2661061ec906055c70686663aa4c8e94b5c03b0d48ddf95b95af670ea",
+    "PseudolineNOver3LowerBou/Cells.lean": "2f8f4446e76419177c9d99cfa536454c62d300ad6f39e8aa794071c7806007bd",
+    "PseudolineNOver3LowerBou/Conic.lean": "3c0be49b7d8b7eeb534cc379fdebd872517ddbd412797df9f70043d1807dbaae",
+    "PseudolineNOver3LowerBou/Counting.lean": "631b200ac07c64bd3ad3773e3ea1754445f724b4f4a85e1cdae2893512499b08",
+    "PseudolineNOver3LowerBou/Defs.lean": "f213c48bcbcb0d01e640b5eb1c6ce067c4814a61e8f9e31ee81187652ead7dc0",
+    "PseudolineNOver3LowerBou/Green.lean": "742c8c4de43700920e636791a7a488de54427db40b40fbb9bd2898cdb5349e7c",
+    "PseudolineNOver3LowerBou/Hats.lean": "6925a7938cd2119a3018d4163a90ca0a6b0160bd5cd6c65ffea26bcf785f9817",
+    "PseudolineNOver3LowerBou/HelperTests.lean": "6c8802cb9f71e951379f689c60f86c1100e2e7cb67d3c6ca162ffeb43f34c4d7",
+    "PseudolineNOver3LowerBou/Isotropic.lean": "9624a8bebe14880925fdfd4a543e991afc294e3ce19a33a0151329dc001d940c",
+    "PseudolineNOver3LowerBou/Kernel.lean": "40e3d024cc45c1d1f3be03f383f02d1e4e4bfb3a7130cdce6df9d4a368918363",
+    "PseudolineNOver3LowerBou/Lines.lean": "45ed2ac21e33c78cd9e237c886dd991d59ba80da8f6d7793235ed8dd6c80f72c",
+    "PseudolineNOver3LowerBou/Mesh.lean": "a97930868c63da4bd35a013649683e629ab6136d04bf96bc72c8b8588951169f",
+    "PseudolineNOver3LowerBou/Order.lean": "1352727dd693117efaae61d9a8d5f6dff5f652fe7ea0e3a860904db1b7e9076c",
+    "PseudolineNOver3LowerBou/Pairs.lean": "e0621718c2856c08e7ccefe6cf5ac7ef8fc5796ad048fa6222943cf0ce9700a1",
+    "PseudolineNOver3LowerBou/Scale.lean": "79c28b68319dfeeab3cbe32bce82598afed30c244170593089bf2a0e5dcaf1b3",
+    "PseudolineNOver3LowerBou/Sine.lean": "75ee577c1f26874575a66d6a9a6e8d37d7039286a3f2a53d517ae3cc6723d961",
+    "PseudolineNOver3LowerBou/Surplus.lean": "96525cf8c6796d35eeade6d712f418921de3470ea7b65b4ee8438d8efb3964e6",
+    "PseudolineNOver3LowerBou/Transfer.lean": "d4f0667f06982511c215d75b56203f6360a25dc4c114a08cf9e79bfac68c35bd",
+    "PseudolineNOver3LowerBou/Wires.lean": "98866ec1f16b533b040aefbb55acd67f2bfd375a2453575bedd0f74751e1cb54",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a174b96df2526758bfd70f6a4d61538779555e563ae0ee050b62679ae80b3892"
+  },
+  "per_file_code_signatures": {
+    "PseudolineNOver3LowerBou.lean": {
+      "code_sha256": "cd847aa18c15ed9b0f175b4c1d71332193a9f722c756a6aa439cc6251d3e5ac1",
+      "code_lines": 21,
+      "doc_slots": [
+        [
+          21,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Average.lean": {
+      "code_sha256": "624f3047c90d0e4c4764ce4f0edb2c84178d399fe3ec25b8512192dee9ccf32f",
+      "code_lines": 103,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/CellSum.lean": {
+      "code_sha256": "99c9aeec0e32bc8e07014d17e55cf58a79b1de492b36cabea1f7b27b37160f87",
+      "code_lines": 167,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Cells.lean": {
+      "code_sha256": "23d127dda66803d07392933a2de6820d313d36bf0c0f80729841c8ae657fc574",
+      "code_lines": 532,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          69,
+          false,
+          "mod_doc"
+        ],
+        [
+          184,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "mod_doc"
+        ],
+        [
+          472,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Conic.lean": {
+      "code_sha256": "5cf80c3bc91719ebdfcc8ef07e9420346f08ef6b779f0d651b53fc4fd3190246",
+      "code_lines": 228,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          148,
+          false,
+          "mod_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Counting.lean": {
+      "code_sha256": "350754f26e61c0f5568b208184a4b0fdc3db5bccada23fd43b7f913f933caad1",
+      "code_lines": 78,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Defs.lean": {
+      "code_sha256": "ad49753c03c769ddc80ba38eed6a3fb7596582dfebc51a89efdecdc51ce3fd53",
+      "code_lines": 72,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "mod_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Green.lean": {
+      "code_sha256": "02c803b34671dce904bbaeda54c6fde1f5e96b41d3d2a3cdc095d09bad9bcb2b",
+      "code_lines": 217,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Hats.lean": {
+      "code_sha256": "ba39c1ebd530a19c221825e050ad65ce36c54f9a039eb987b1ba48c3263ba133",
+      "code_lines": 152,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/HelperTests.lean": {
+      "code_sha256": "b690164ff6eb8ea6ffa3d480634d480af2d43c99805c7fb7353249ebc51a7d1d",
+      "code_lines": 119,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Isotropic.lean": {
+      "code_sha256": "19a5eb228b476f8bd9d67f090101b8aaf057a68977b58c33337fa30dbfcc8b08",
+      "code_lines": 178,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Kernel.lean": {
+      "code_sha256": "9be5e856259c032bd4d239ac54ae14b2ceba55dd71dcac84d7f6bdd28a85e717",
+      "code_lines": 448,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ],
+        [
+          174,
+          false,
+          "mod_doc"
+        ],
+        [
+          367,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Lines.lean": {
+      "code_sha256": "684ac2b4ed30acf2eaa6404f05143b6c12678610801a560c058d5c36915570ca",
+      "code_lines": 497,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "mod_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          334,
+          false,
+          "mod_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ],
+        [
+          369,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          456,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Mesh.lean": {
+      "code_sha256": "f5daa38149de46fbbde0382801a36e84acdebbe14595fb7e4a50c541a4ab0179",
+      "code_lines": 123,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Order.lean": {
+      "code_sha256": "ad92c8c7333f0e12ccf8da155081f795cfd2a2a243218380021186d2be9d64f0",
+      "code_lines": 270,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "mod_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Pairs.lean": {
+      "code_sha256": "c6ba43e884af279580f837705cceddb9bfb00df953d6847f1dd930a7e4bbf3a6",
+      "code_lines": 193,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Sanity.lean": {
+      "code_sha256": "fa988bc359042c0966d1d2dc2aaa71006b5f775387d12540a3f0349c41b470ae",
+      "code_lines": 300,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "mod_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "mod_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          200,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "mod_doc"
+        ],
+        [
+          207,
+          false,
+          "decl_doc"
+        ],
+        [
+          209,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "mod_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "mod_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Scale.lean": {
+      "code_sha256": "ef7b2511ab83b0c19e82aed46985f40bf168dda06bb68dfbf127369181cf90c7",
+      "code_lines": 271,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Sine.lean": {
+      "code_sha256": "a9c139bcbf57b3eabe6fe57124deb60ec7e0c38c0b6fee8c1fea6a031ad198a0",
+      "code_lines": 301,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Surplus.lean": {
+      "code_sha256": "2f9858af3c63e5c38fed4b77ecf4efa76042951bd1f6166b2d315e6715788809",
+      "code_lines": 238,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Transfer.lean": {
+      "code_sha256": "54d068b60418164a345f697e9c8db78649307c0e1faa34ff65484bf08c33e9f6",
+      "code_lines": 164,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Verify.lean": {
+      "code_sha256": "55c75a8b7836dd2da7a076aa39cc7bb34ae4ea4f28aaf05b8e13632dadd90e11",
+      "code_lines": 228,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Wires.lean": {
+      "code_sha256": "50a75fb352ae1e8002c328545da497fad5798f6746e5d79ebe17d054163ccd4a",
+      "code_lines": 419,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "mod_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          205,
+          false,
+          "mod_doc"
+        ],
+        [
+          239,
+          false,
+          "mod_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          282,
+          false,
+          "mod_doc"
+        ],
+        [
+          282,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          395,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a174b96df2526758bfd70f6a4d61538779555e563ae0ee050b62679ae80b3892",
+    "lakefile.toml": "ec477092dfc75b0cdc292bb7e60a7dbe26f2629563af1df850fa9a5a429bb57a"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "PseudolineNOver3LowerBou.Sanity.points_ne",
+      "PseudolineNOver3LowerBou.Sanity.not_arrangement_with_repetition",
+      "PseudolineNOver3LowerBou.Sanity.not_wiring_without_crossing",
+      "PseudolineNOver3LowerBou.Sanity.not_wiringTheorem_of_counterexample",
+      "PseudolineNOver3LowerBou.Sanity.generic_vertsOn_ne",
+      "PseudolineNOver3LowerBou.Sanity.pencil_vertices",
+      "PseudolineNOver3LowerBou.Sanity.small_mult_hypotheses",
+      "PseudolineNOver3LowerBou.Sanity.conic_not_isPseudoline",
+      "PseudolineNOver3LowerBou.Sanity.wiring_incidences_ne_zero",
+      "PseudolineNOver3LowerBou.Sanity.abs_height_lt_one",
+      "PseudolineNOver3LowerBou.Sanity.wiring_mult_ne_one",
+      "PseudolineNOver3LowerBou.Sanity.line_isSimpleClosedCurve",
+      "PseudolineNOver3LowerBou.Sanity.generic_maxMult_ne",
+      "PseudolineNOver3LowerBou.Sanity.not_subsingleton_rp2",
+      "PseudolineNOver3LowerBou.Sanity.generic_maxMult",
+      "PseudolineNOver3LowerBou.Sanity.generic_mult",
+      "PseudolineNOver3LowerBou.Sanity.sum_mult_mul_pred_nonvacuous",
+      "PseudolineNOver3LowerBou.Sanity.wiring_crossingsOn_ne_zero",
+      "PseudolineNOver3LowerBou.Sanity.height_ne",
+      "PseudolineNOver3LowerBou.Sanity.represents_exists",
+      "PseudolineNOver3LowerBou.Sanity.represents_proportional",
+      "PseudolineNOver3LowerBou.Sanity.pencil_arrangement_exists",
+      "PseudolineNOver3LowerBou.Sanity.pencil_maxMult",
+      "PseudolineNOver3LowerBou.Sanity.pencil_mult_ne",
+      "PseudolineNOver3LowerBou.Sanity.wiringTheorem_iff",
+      "PseudolineNOver3LowerBou.Sanity.height_ends",
+      "PseudolineNOver3LowerBou.Sanity.wire_isSimpleClosedCurve",
+      "PseudolineNOver3LowerBou.Sanity.top_not_mem_wire",
+      "PseudolineNOver3LowerBou.Sanity.not_represents_zero",
+      "PseudolineNOver3LowerBou.Sanity.level_ne",
+      "PseudolineNOver3LowerBou.Sanity.topology_ne_top",
+      "PseudolineNOver3LowerBou.Sanity.represents_smul",
+      "PseudolineNOver3LowerBou.Sanity.generic_vertex",
+      "PseudolineNOver3LowerBou.Sanity.pencil_incidences",
+      "PseudolineNOver3LowerBou.Sanity.generic_incidences",
+      "PseudolineNOver3LowerBou.Sanity.generic_not_isPencil",
+      "PseudolineNOver3LowerBou.Sanity.generic_not_vertex",
+      "PseudolineNOver3LowerBou.Sanity.level_five",
+      "PseudolineNOver3LowerBou.Sanity.not_isSimpleClosedCurve_singleton",
+      "PseudolineNOver3LowerBou.Sanity.one_crossing_exists",
+      "PseudolineNOver3LowerBou.Sanity.vertices_finite_nonvacuous",
+      "PseudolineNOver3LowerBou.Sanity.not_arrangement_with_conic",
+      "PseudolineNOver3LowerBou.Sanity.generic_vertsOn",
+      "PseudolineNOver3LowerBou.Sanity.rp2_nontrivial",
+      "PseudolineNOver3LowerBou.Sanity.represents_surjective",
+      "PseudolineNOver3LowerBou.Sanity.pencil_mult",
+      "PseudolineNOver3LowerBou.Sanity.incidences_eq_sum_vertsOn_nonvacuous",
+      "PseudolineNOver3LowerBou.Sanity.not_isSimpleClosedCurve_empty",
+      "PseudolineNOver3LowerBou.Sanity.conic_not_crossesAt_tangent",
+      "PseudolineNOver3LowerBou.Sanity.two_isPencil",
+      "PseudolineNOver3LowerBou.Sanity.line_isPseudoline",
+      "PseudolineNOver3LowerBou.Sanity.three_wires_exist",
+      "PseudolineNOver3LowerBou.Sanity.centre_mem_wire",
+      "PseudolineNOver3LowerBou.Sanity.small_mult_wiring_hypotheses",
+      "PseudolineNOver3LowerBou.Sanity.pencil_isPencil",
+      "PseudolineNOver3LowerBou.Sanity.generic_arrangement_exists",
+      "PseudolineNOver3LowerBou.Sanity.pencil_incidences_ne",
+      "PseudolineNOver3LowerBou.Sanity.conic_isSimpleClosedCurve",
+      "PseudolineNOver3LowerBou.Sanity.isOpen_iff_vectors",
+      "PseudolineNOver3LowerBou.Sanity.lines_crossesAt"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 31,
+    "negative_tests": 20,
+    "errors": []
+  }
+}

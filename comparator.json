@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PseudolineNOver3LowerBou.small_mult",
+    "PseudolineNOver3LowerBou.small_mult_wiring",
+    "PseudolineNOver3LowerBou.vertices_finite",
+    "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn",
+    "PseudolineNOver3LowerBou.sum_mult_mul_pred"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

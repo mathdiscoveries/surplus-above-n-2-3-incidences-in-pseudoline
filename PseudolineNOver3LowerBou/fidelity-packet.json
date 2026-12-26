@@ -1,0 +1,444 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.CrossesAt",
+      "type": "Set PseudolineNOver3LowerBou.RP2 → Set PseudolineNOver3LowerBou.RP2 → PseudolineNOver3LowerBou.RP2 → Prop",
+      "value": "fun (K L : Set PseudolineNOver3LowerBou.RP2) (p : PseudolineNOver3LowerBou.RP2) =>\n  ∃ (e : OpenPartialHomeomorph PseudolineNOver3LowerBou.RP2 (ℝ × ℝ)),\n    p ∈ e.source ∧ ↑e p = (0, 0) ∧ ∀ q ∈ e.source, (q ∈ K ↔ (↑e q).1 = 0) ∧ (q ∈ L ↔ (↑e q).2 = 0)",
+      "value_typed": "fun (K L : Set PseudolineNOver3LowerBou.RP2) (p : PseudolineNOver3LowerBou.RP2) =>\n  ∃ (e : OpenPartialHomeomorph PseudolineNOver3LowerBou.RP2 (ℝ × ℝ)),\n    p ∈ e.source ∧\n      (↑e : PseudolineNOver3LowerBou.RP2 → ℝ × ℝ) p = (0, 0) ∧\n        ∀ q ∈ e.source,\n          (q ∈ K ↔ ((↑e : PseudolineNOver3LowerBou.RP2 → ℝ × ℝ) q).1 = 0) ∧\n            (q ∈ L ↔ ((↑e : PseudolineNOver3LowerBou.RP2 → ℝ × ℝ) q).2 = 0)"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.IsPseudoline",
+      "type": "Set PseudolineNOver3LowerBou.RP2 → Prop",
+      "value": "fun (L : Set PseudolineNOver3LowerBou.RP2) => PseudolineNOver3LowerBou.IsSimpleClosedCurve L ∧ IsConnected Lᶜ"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.IsSimpleClosedCurve",
+      "type": "Set PseudolineNOver3LowerBou.RP2 → Prop",
+      "value": "fun (L : Set PseudolineNOver3LowerBou.RP2) =>\n  ∃ (γ : ℝ → PseudolineNOver3LowerBou.RP2),\n    ContinuousOn γ (Set.Icc 0 1) ∧ γ 0 = γ 1 ∧ Set.InjOn γ (Set.Ico 0 1) ∧ γ '' Set.Icc 0 1 = L"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "curve",
+              "type": "Fin n → Set PseudolineNOver3LowerBou.RP2"
+            },
+            {
+              "binder": "explicit",
+              "name": "isPseudoline",
+              "type": "∀ (i : Fin n), PseudolineNOver3LowerBou.IsPseudoline (curve i)"
+            },
+            {
+              "binder": "explicit",
+              "name": "distinct",
+              "type": "Function.Injective curve"
+            },
+            {
+              "binder": "explicit",
+              "name": "crossing",
+              "type": "∀ (i j : Fin n), i ≠ j → ∃ (p : PseudolineNOver3LowerBou.RP2), curve i ∩ curve j = {p} ∧ PseudolineNOver3LowerBou.CrossesAt (curve i) (curve j) p"
+            }
+          ],
+          "name": "PseudolineNOver3LowerBou.PseudolineArrangement.mk",
+          "type": "{n : ℕ} →\n  (curve : Fin n → Set PseudolineNOver3LowerBou.RP2) →\n    (∀ (i : Fin n), PseudolineNOver3LowerBou.IsPseudoline (curve i)) →\n      Function.Injective curve →\n        (∀ (i j : Fin n),\n            i ≠ j →\n              ∃ (p : PseudolineNOver3LowerBou.RP2),\n                curve i ∩ curve j = {p} ∧ PseudolineNOver3LowerBou.CrossesAt (curve i) (curve j) p) →\n          PseudolineNOver3LowerBou.PseudolineArrangement n"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "curve",
+          "projection": "PseudolineNOver3LowerBou.PseudolineArrangement.curve",
+          "type": "Fin n → Set PseudolineNOver3LowerBou.RP2"
+        },
+        {
+          "binder": "explicit",
+          "name": "isPseudoline",
+          "projection": "PseudolineNOver3LowerBou.PseudolineArrangement.isPseudoline",
+          "type": "∀ (i : Fin n), PseudolineNOver3LowerBou.IsPseudoline (curve i)"
+        },
+        {
+          "binder": "explicit",
+          "name": "distinct",
+          "projection": "PseudolineNOver3LowerBou.PseudolineArrangement.distinct",
+          "type": "Function.Injective curve"
+        },
+        {
+          "binder": "explicit",
+          "name": "crossing",
+          "projection": "PseudolineNOver3LowerBou.PseudolineArrangement.crossing",
+          "type": "∀ (i j : Fin n), i ≠ j → ∃ (p : PseudolineNOver3LowerBou.RP2), curve i ∩ curve j = {p} ∧ PseudolineNOver3LowerBou.CrossesAt (curve i) (curve j) p"
+        }
+      ],
+      "kind": "structure",
+      "name": "PseudolineNOver3LowerBou.PseudolineArrangement",
+      "type": "ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.PseudolineArrangement.IsPencil",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.PseudolineArrangement n → Prop",
+      "value": "fun {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n) =>\n  ∃ (p : PseudolineNOver3LowerBou.RP2), ∀ (i : Fin n), p ∈ A.curve i"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.PseudolineArrangement.incidences",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.PseudolineArrangement n → ℕ",
+      "value": "fun {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n) =>\n  ∑ᶠ (p : PseudolineNOver3LowerBou.RP2) (_ : p ∈ A.vertices), A.mult p"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.PseudolineArrangement n → ℕ",
+      "value": "fun {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n) => sSup (A.mult '' A.vertices)"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.PseudolineArrangement.mult",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.PseudolineArrangement n → PseudolineNOver3LowerBou.RP2 → ℕ",
+      "value": "fun {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n) (p : PseudolineNOver3LowerBou.RP2) =>\n  {i : Fin n | p ∈ A.curve i}.ncard"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.PseudolineArrangement.vertices",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.PseudolineArrangement n → Set PseudolineNOver3LowerBou.RP2",
+      "value": "fun {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n) =>\n  {p : PseudolineNOver3LowerBou.RP2 | ∃ (i : Fin n) (j : Fin n), i ≠ j ∧ p ∈ A.curve i ∧ p ∈ A.curve j}"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.PseudolineArrangement n → Fin n → ℕ",
+      "value": "fun {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n) (l : Fin n) => (A.vertices ∩ A.curve l).ncard"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.RP2",
+      "type": "Type",
+      "value": "Projectivization ℝ (Fin 3 → ℝ)"
+    },
+    {
+      "equations": [
+        {
+          "name": "PseudolineNOver3LowerBou.RP2.instTopologicalSpace.eq_1",
+          "statement": "PseudolineNOver3LowerBou.RP2.instTopologicalSpace = TopologicalSpace.coinduced (fun (v : { v : Fin 3 → ℝ // v ≠ 0 }) => Projectivization.mk ℝ (↑v : Fin 3 → ℝ) ⋯) inferInstance"
+        }
+      ],
+      "kind": "instance",
+      "name": "PseudolineNOver3LowerBou.RP2.instTopologicalSpace",
+      "type": "TopologicalSpace PseudolineNOver3LowerBou.RP2",
+      "value": "TopologicalSpace.coinduced (fun (v : { v : Fin 3 → ℝ // v ≠ 0 }) => Projectivization.mk ℝ ↑v ⋯) inferInstance",
+      "value_typed": "TopologicalSpace.coinduced (fun (v : { v : Fin 3 → ℝ // v ≠ 0 }) => Projectivization.mk ℝ (↑v : Fin 3 → ℝ) ⋯)\n  inferInstance"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.Represents",
+      "type": "(Fin 3 → ℝ) → PseudolineNOver3LowerBou.RP2 → Prop",
+      "value": "fun (v : Fin 3 → ℝ) (p : PseudolineNOver3LowerBou.RP2) => ∃ (hv : v ≠ 0), Projectivization.mk ℝ v hv = p"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "len",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "pos",
+              "type": "ℕ → Equiv.Perm (Fin n)"
+            },
+            {
+              "binder": "explicit",
+              "name": "lo",
+              "type": "ℕ → Fin n"
+            },
+            {
+              "binder": "explicit",
+              "name": "hi",
+              "type": "ℕ → Fin n"
+            },
+            {
+              "binder": "explicit",
+              "name": "lo_lt_hi",
+              "type": "∀ s < len, lo s < hi s"
+            },
+            {
+              "binder": "explicit",
+              "name": "start",
+              "type": "∀ (i : Fin n), (pos 0) i = i",
+              "type_typed": "∀ (i : Fin n), (pos 0 : Fin n → Fin n) i = i"
+            },
+            {
+              "binder": "explicit",
+              "name": "finish",
+              "type": "∀ (i : Fin n), (pos len) i = i.rev",
+              "type_typed": "∀ (i : Fin n), (pos len : Fin n → Fin n) i = i.rev"
+            },
+            {
+              "binder": "explicit",
+              "name": "move",
+              "type": "∀ s < len, ∀ (i : Fin n), lo s ≤ (pos s) i → (pos s) i ≤ hi s → ↑((pos (s + 1)) i) + ↑((pos s) i) = ↑(lo s) + ↑(hi s)",
+              "type_typed": "∀ s < len, ∀ (i : Fin n), lo s ≤ (pos s : Fin n → Fin n) i → (pos s : Fin n → Fin n) i ≤ hi s → (↑((pos (s + 1) : Fin n → Fin n) i) : ℕ) + (↑((pos s : Fin n → Fin n) i) : ℕ) = (↑(lo s) : ℕ) + (↑(hi s) : ℕ)"
+            },
+            {
+              "binder": "explicit",
+              "name": "stay",
+              "type": "∀ s < len, ∀ (i : Fin n), (pos s) i < lo s ∨ hi s < (pos s) i → (pos (s + 1)) i = (pos s) i",
+              "type_typed": "∀ s < len, ∀ (i : Fin n), (pos s : Fin n → Fin n) i < lo s ∨ hi s < (pos s : Fin n → Fin n) i → (pos (s + 1) : Fin n → Fin n) i = (pos s : Fin n → Fin n) i"
+            },
+            {
+              "binder": "explicit",
+              "name": "increasing",
+              "type": "∀ s < len, ∀ (i j : Fin n), lo s ≤ (pos s) i → (pos s) i < (pos s) j → (pos s) j ≤ hi s → i < j",
+              "type_typed": "∀ s < len, ∀ (i j : Fin n), lo s ≤ (pos s : Fin n → Fin n) i → (pos s : Fin n → Fin n) i < (pos s : Fin n → Fin n) j → (pos s : Fin n → Fin n) j ≤ hi s → i < j"
+            }
+          ],
+          "name": "PseudolineNOver3LowerBou.WiringDiagram.mk",
+          "type": "{n : ℕ} →\n  (len : ℕ) →\n    (pos : ℕ → Equiv.Perm (Fin n)) →\n      (lo hi : ℕ → Fin n) →\n        (∀ s < len, lo s < hi s) →\n          (∀ (i : Fin n), (pos 0) i = i) →\n            (∀ (i : Fin n), (pos len) i = i.rev) →\n              (∀ s < len,\n                  ∀ (i : Fin n),\n                    lo s ≤ (pos s) i → (pos s) i ≤ hi s → ↑((pos (s + 1)) i) + ↑((pos s) i) = ↑(lo s) + ↑(hi s)) →\n                (∀ s < len, ∀ (i : Fin n), (pos s) i < lo s ∨ hi s < (pos s) i → (pos (s + 1)) i = (pos s) i) →\n                  (∀ s < len, ∀ (i j : Fin n), lo s ≤ (pos s) i → (pos s) i < (pos s) j → (pos s) j ≤ hi s → i < j) →\n                    PseudolineNOver3LowerBou.WiringDiagram n"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "len",
+          "projection": "PseudolineNOver3LowerBou.WiringDiagram.len",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "pos",
+          "projection": "PseudolineNOver3LowerBou.WiringDiagram.pos",
+          "type": "ℕ → Equiv.Perm (Fin n)"
+        },
+        {
+          "binder": "explicit",
+          "name": "lo",
+          "projection": "PseudolineNOver3LowerBou.WiringDiagram.lo",
+          "type": "ℕ → Fin n"
+        },
+        {
+          "binder": "explicit",
+          "name": "hi",
+          "projection": "PseudolineNOver3LowerBou.WiringDiagram.hi",
+          "type": "ℕ → Fin n"
+        },
+        {
+          "binder": "explicit",
+          "name": "lo_lt_hi",
+          "projection": "PseudolineNOver3LowerBou.WiringDiagram.lo_lt_hi",
+          "type": "∀ s < len, lo s < hi s"
+        },
+        {
+          "binder": "explicit",
+          "name": "start",
+          "projection": "PseudolineNOver3LowerBou.WiringDiagram.start",
+          "type": "∀ (i : Fin n), (pos 0) i = i",
+          "type_typed": "∀ (i : Fin n), (pos 0 : Fin n → Fin n) i = i"
+        },
+        {
+          "binder": "explicit",
+          "name": "finish",
+          "projection": "PseudolineNOver3LowerBou.WiringDiagram.finish",
+          "type": "∀ (i : Fin n), (pos len) i = i.rev",
+          "type_typed": "∀ (i : Fin n), (pos len : Fin n → Fin n) i = i.rev"
+        },
+        {
+          "binder": "explicit",
+          "name": "move",
+          "projection": "PseudolineNOver3LowerBou.WiringDiagram.move",
+          "type": "∀ s < len, ∀ (i : Fin n), lo s ≤ (pos s) i → (pos s) i ≤ hi s → ↑((pos (s + 1)) i) + ↑((pos s) i) = ↑(lo s) + ↑(hi s)",
+          "type_typed": "∀ s < len, ∀ (i : Fin n), lo s ≤ (pos s : Fin n → Fin n) i → (pos s : Fin n → Fin n) i ≤ hi s → (↑((pos (s + 1) : Fin n → Fin n) i) : ℕ) + (↑((pos s : Fin n → Fin n) i) : ℕ) = (↑(lo s) : ℕ) + (↑(hi s) : ℕ)"
+        },
+        {
+          "binder": "explicit",
+          "name": "stay",
+          "projection": "PseudolineNOver3LowerBou.WiringDiagram.stay",
+          "type": "∀ s < len, ∀ (i : Fin n), (pos s) i < lo s ∨ hi s < (pos s) i → (pos (s + 1)) i = (pos s) i",
+          "type_typed": "∀ s < len, ∀ (i : Fin n), (pos s : Fin n → Fin n) i < lo s ∨ hi s < (pos s : Fin n → Fin n) i → (pos (s + 1) : Fin n → Fin n) i = (pos s : Fin n → Fin n) i"
+        },
+        {
+          "binder": "explicit",
+          "name": "increasing",
+          "projection": "PseudolineNOver3LowerBou.WiringDiagram.increasing",
+          "type": "∀ s < len, ∀ (i j : Fin n), lo s ≤ (pos s) i → (pos s) i < (pos s) j → (pos s) j ≤ hi s → i < j",
+          "type_typed": "∀ s < len, ∀ (i j : Fin n), lo s ≤ (pos s : Fin n → Fin n) i → (pos s : Fin n → Fin n) i < (pos s : Fin n → Fin n) j → (pos s : Fin n → Fin n) j ≤ hi s → i < j"
+        }
+      ],
+      "kind": "structure",
+      "name": "PseudolineNOver3LowerBou.WiringDiagram",
+      "type": "ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.WiringDiagram.crossingsOn",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.WiringDiagram n → Fin n → ℕ",
+      "value": "fun {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n) =>\n  {s ∈ Finset.range W.len | W.lo s ≤ (W.pos s) i ∧ (W.pos s) i ≤ W.hi s}.card",
+      "value_typed": "fun {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n) =>\n  {s ∈ Finset.range W.len | W.lo s ≤ (W.pos s : Fin n → Fin n) i ∧ (W.pos s : Fin n → Fin n) i ≤ W.hi s}.card"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.WiringDiagram.height",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.WiringDiagram n → Fin n → ℝ → ℝ",
+      "value": "fun {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n) (x : ℝ) =>\n  have t := (x + 1) * ↑W.len / 2;\n  PseudolineNOver3LowerBou.level n ((W.pos ⌊t⌋₊) i) +\n    (t - ↑⌊t⌋₊) *\n      (PseudolineNOver3LowerBou.level n ((W.pos (⌊t⌋₊ + 1)) i) - PseudolineNOver3LowerBou.level n ((W.pos ⌊t⌋₊) i))",
+      "value_typed": "fun {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n) (x : ℝ) =>\n  have t := (x + 1) * (↑W.len : ℝ) / 2;\n  PseudolineNOver3LowerBou.level n ((W.pos ⌊t⌋₊ : Fin n → Fin n) i) +\n    (t - (↑⌊t⌋₊ : ℝ)) *\n      (PseudolineNOver3LowerBou.level n ((W.pos (⌊t⌋₊ + 1) : Fin n → Fin n) i) -\n        PseudolineNOver3LowerBou.level n ((W.pos ⌊t⌋₊ : Fin n → Fin n) i))"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.WiringDiagram.incidences",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.WiringDiagram n → ℕ",
+      "value": "fun {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) => ∑ s ∈ Finset.range W.len, W.mult s"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.WiringDiagram.mult",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.WiringDiagram n → ℕ → ℕ",
+      "value": "fun {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (s : ℕ) =>\n  {i : Fin n | W.lo s ≤ (W.pos s) i ∧ (W.pos s) i ≤ W.hi s}.card",
+      "value_typed": "fun {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (s : ℕ) =>\n  {i : Fin n | W.lo s ≤ (W.pos s : Fin n → Fin n) i ∧ (W.pos s : Fin n → Fin n) i ≤ W.hi s}.card"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.WiringDiagram.wire",
+      "type": "{n : ℕ} → PseudolineNOver3LowerBou.WiringDiagram n → Fin n → Set PseudolineNOver3LowerBou.RP2",
+      "value": "fun {n : ℕ} (W : PseudolineNOver3LowerBou.WiringDiagram n) (i : Fin n) =>\n  {p : PseudolineNOver3LowerBou.RP2 |\n    ∃ x ∈ Set.Icc (-1) 1, PseudolineNOver3LowerBou.Represents ![x, W.height i x, 1 - max |x| |W.height i x|] p}"
+    },
+    {
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.WiringTheorem",
+      "type": "Prop",
+      "value": "∀ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n),\n  ¬A.IsPencil →\n    ∃ (W : PseudolineNOver3LowerBou.WiringDiagram n) (σ : Equiv.Perm (Fin n)) (e :\n      PseudolineNOver3LowerBou.RP2 ≃ₜ PseudolineNOver3LowerBou.RP2), ∀ (i : Fin n), ⇑e '' A.curve i = W.wire (σ i)",
+      "value_typed": "∀ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n),\n  ¬A.IsPencil →\n    ∃ (W : PseudolineNOver3LowerBou.WiringDiagram n) (σ : Equiv.Perm (Fin n)) (e :\n      PseudolineNOver3LowerBou.RP2 ≃ₜ PseudolineNOver3LowerBou.RP2),\n      ∀ (i : Fin n),\n        (⇑e : PseudolineNOver3LowerBou.RP2 → PseudolineNOver3LowerBou.RP2) '' A.curve i = W.wire ((σ : Fin n → Fin n) i)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "PseudolineNOver3LowerBou.level.eq_1",
+          "statement": "∀ (n : ℕ) (k : Fin n), PseudolineNOver3LowerBou.level n k = (2 * (↑(↑k : ℕ) : ℝ) + 1) / (↑n : ℝ) - 1"
+        }
+      ],
+      "kind": "def",
+      "name": "PseudolineNOver3LowerBou.level",
+      "type": "(n : ℕ) → Fin n → ℝ",
+      "value": "fun (n : ℕ) (k : Fin n) => (2 * ↑↑k + 1) / ↑n - 1",
+      "value_typed": "fun (n : ℕ) (k : Fin n) => (2 * (↑(↑k : ℕ) : ℝ) + 1) / (↑n : ℝ) - 1"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.mult",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.WiringDiagram.height",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.level",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.small_mult",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.small_mult_wiring",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.sum_mult_mul_pred",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn",
+      "statement": "∀ {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n), A.incidences = ∑ l : Fin n, A.vertsOn l",
+      "statement_sha256": "87458f58c2eaaeca3213773a6753eabf3e7dae3a8fac0b9776d6a6594147ce59"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "PseudolineNOver3LowerBou.small_mult",
+      "statement": "PseudolineNOver3LowerBou.WiringTheorem → ∃ (δ : ℝ), 0 < δ ∧ δ < 1 ∧ ∀ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), 3 ≤ n → ¬A.IsPencil → ↑A.maxMult ≤ δ * ↑n → (1 / 3 + δ) * ↑n ^ 2 < ↑A.incidences ∧ ∃ (l : Fin n), (1 / 3 + δ) * ↑n < ↑(A.vertsOn l) ∧ ⌈↑n / 3⌉₊ + 1 ≤ A.vertsOn l",
+      "statement_sha256": "97466a61ac8fa8a22883fc7a334dfe448b43eaafeea5848d5b21cefbe8519a08",
+      "statement_typed": "PseudolineNOver3LowerBou.WiringTheorem → ∃ (δ : ℝ), 0 < δ ∧ δ < 1 ∧ ∀ (n : ℕ) (A : PseudolineNOver3LowerBou.PseudolineArrangement n), 3 ≤ n → ¬A.IsPencil → (↑A.maxMult : ℝ) ≤ δ * (↑n : ℝ) → (1 / 3 + δ) * (↑n : ℝ) ^ 2 < (↑A.incidences : ℝ) ∧ ∃ (l : Fin n), (1 / 3 + δ) * (↑n : ℝ) < (↑(A.vertsOn l) : ℝ) ∧ ⌈(↑n : ℚ) / 3⌉₊ + 1 ≤ A.vertsOn l"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "PseudolineNOver3LowerBou.small_mult_wiring",
+      "statement": "∃ (δ : ℝ), 0 < δ ∧ δ < 1 ∧ ∀ (n : ℕ) (W : PseudolineNOver3LowerBou.WiringDiagram n), 3 ≤ n → (∀ s < W.len, ↑(W.mult s) ≤ δ * ↑n) → (1 / 3 + δ) * ↑n ^ 2 < ↑W.incidences ∧ ∃ (i : Fin n), (1 / 3 + δ) * ↑n < ↑(W.crossingsOn i) ∧ ⌈↑n / 3⌉₊ + 1 ≤ W.crossingsOn i",
+      "statement_sha256": "a19da970d7b2c5b132e8692456e394e2f628ae8993707b3084199198a57a220c",
+      "statement_typed": "∃ (δ : ℝ), 0 < δ ∧ δ < 1 ∧ ∀ (n : ℕ) (W : PseudolineNOver3LowerBou.WiringDiagram n), 3 ≤ n → (∀ s < W.len, (↑(W.mult s) : ℝ) ≤ δ * (↑n : ℝ)) → (1 / 3 + δ) * (↑n : ℝ) ^ 2 < (↑W.incidences : ℝ) ∧ ∃ (i : Fin n), (1 / 3 + δ) * (↑n : ℝ) < (↑(W.crossingsOn i) : ℝ) ∧ ⌈(↑n : ℚ) / 3⌉₊ + 1 ≤ W.crossingsOn i"
+    },
+    {
+      "name": "PseudolineNOver3LowerBou.sum_mult_mul_pred",
+      "statement": "∀ {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n), ∑ᶠ (p : PseudolineNOver3LowerBou.RP2) (_ : p ∈ A.vertices), A.mult p * (A.mult p - 1) = n * (n - 1)",
+      "statement_sha256": "6052936e8eb129973c5d05d02b2e43ca1a5df5d1c30646e135ff459e4d5d13de"
+    },
+    {
+      "name": "PseudolineNOver3LowerBou.vertices_finite",
+      "statement": "∀ {n : ℕ} (A : PseudolineNOver3LowerBou.PseudolineArrangement n), A.vertices.Finite",
+      "statement_sha256": "f7e6654778a889950e6296e1a5f60090340c08adb504a6eed7c62742b965d366"
+    }
+  ]
+}

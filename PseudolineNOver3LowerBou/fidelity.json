@@ -1,0 +1,145 @@
+{
+  "schema_version": 2,
+  "target": "PseudolineNOver3LowerBou",
+  "discipline": "pure-math",
+  "sources_sha256": "9beb407cff104e0c623a5d28161a980b85008804133c9ce7dae5d1be0157d333",
+  "scope": {
+    "axiom_reports": 226,
+    "specification_definitions": 30,
+    "compared_theorems": 5,
+    "supporting": 221,
+    "note": "Verify.lean has 226 distinct #print axioms queries, covering the 5 compared theorems and 221 supporting declarations including 58 HelperTests. The comparator separately checked 30 specification definitions. Private helpers such as final_arith have no standalone query. Sanity.lean is checked separately."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "There is an absolute δ in (0, 1) such that n ≥ 3 pseudolines, not all through one point, with at most δn through each point have more than (1/3 + δ)n² incidences, and some pseudoline contains more than (1/3 + δ)n vertices and at least ⌈n/3⌉ + 1. It assumes that every arrangement of pseudolines, not all through one point, is isomorphic to a wiring diagram.",
+      "lean_theorem": "PseudolineNOver3LowerBou.small_mult",
+      "lean_statement_sha256": "97466a61ac8fa8a22883fc7a334dfe448b43eaafeea5848d5b21cefbe8519a08",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "C1 explicitly assumes WiringTheorem in its accompanying text. Given that premise, small_mult chooses one real δ before n and the arrangement. It preserves the inclusive cap, both strict inequalities and the ceiling bound on the same line. The proof transfers the constant from small_mult_wiring through exists_wiring."
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "is_main": false,
+      "informal_statement": "The number of incidences is the sum over the pseudolines of the number of vertices on each.",
+      "lean_theorem": "PseudolineNOver3LowerBou.incidences_eq_sum_vertsOn",
+      "lean_statement_sha256": "87458f58c2eaaeca3213773a6753eabf3e7dae3a8fac0b9776d6a6594147ce59",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The finite incidence sum is reordered over all labels. For the stated n ≥ 3, dividing this identity by n gives the arithmetic mean in the source. The theorem proves the identity for every n.",
+      "nonvacuous_witness": "PseudolineNOver3LowerBou.Sanity.incidences_eq_sum_vertsOn_nonvacuous"
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "is_main": false,
+      "informal_statement": "Since every pair of pseudolines meets exactly once, $$\\sum_v r_v(r_v - 1) = n(n - 1).$$",
+      "lean_theorem": "PseudolineNOver3LowerBou.sum_mult_mul_pred",
+      "lean_statement_sha256": "6052936e8eb129973c5d05d02b2e43ca1a5df5d1c30646e135ff459e4d5d13de",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The fibers of ordered distinct label pairs over their unique intersections have size r_v(r_v − 1). This counts each ordered pair once, including at multiple crossings.",
+      "nonvacuous_witness": "PseudolineNOver3LowerBou.Sanity.sum_mult_mul_pred_nonvacuous"
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "is_main": false,
+      "informal_statement": "An arrangement of pseudolines has finitely many vertices.",
+      "lean_theorem": "PseudolineNOver3LowerBou.vertices_finite",
+      "lean_statement_sha256": "f7e6654778a889950e6296e1a5f60090340c08adb504a6eed7c62742b965d366",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The vertices form a subset of a finite union of singleton pair intersections. Both maxMult and incidences range over this full vertex set. For n ≥ 3 any two distinct labels give a vertex, so the supremum is an attained maximum.",
+      "nonvacuous_witness": "PseudolineNOver3LowerBou.Sanity.vertices_finite_nonvacuous"
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "is_main": true,
+      "informal_statement": "There is an absolute `δ` in `(0, 1)` such that every wiring diagram with `n ≥ 3` wires in\n   which at most `δ n` wires take part in each crossing has more than `(1/3 + δ) n²` incidences,\n   and some wire takes part in more than `(1/3 + δ) n` crossings, hence in at least\n   `⌈n/3⌉ + 1`.",
+      "lean_theorem": "PseudolineNOver3LowerBou.small_mult_wiring",
+      "lean_statement_sha256": "a19da970d7b2c5b132e8692456e394e2f628ae8993707b3084199198a57a220c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "One δ in (0,1) works for all n ≥ 3 and diagrams satisfying the inclusive cap at each actual crossing. A single wire meets both the strict real and the integer bound. No representation hypothesis occurs."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult",
+      "kind": "junk_value_api",
+      "justification": "vertices_finite makes the image finite and bounded. For n ≥ 3 a pair of distinct labels gives a vertex. The natural supremum is then the maximum, and exists_wiring applies le_csSup to an actual image member."
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.mult",
+      "kind": "junk_value_api",
+      "justification": "The set of labels at any point is a subset of Fin n. mult_eq_card equates ncard with the cardinality of the finite filter."
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn",
+      "kind": "junk_value_api",
+      "justification": "The intersection lies in the finite set from vertices_finite. incidences_eq_sum_vertsOn identifies its ncard with the size of the filter of incident vertices."
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.WiringDiagram.height",
+      "kind": "division_operator",
+      "justification": "The interpolation parameter divides a real product by the nonzero real number 2. Even length zero would give parameter zero."
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.WiringDiagram.height",
+      "kind": "nat_truncating_sub",
+      "justification": "Both differences are real. The natural floor is coerced to a real before subtraction from t. Decreasing wire levels give negative increments, and at the final endpoint the interpolation coefficient vanishes."
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.WiringDiagram.wire",
+      "kind": "nat_truncating_sub",
+      "justification": "The third homogeneous coordinate is a real difference. On the square it vanishes at the boundary as intended. square_ne excludes the zero vector."
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.level",
+      "kind": "division_operator",
+      "justification": "The argument k : Fin n entails n > 0. The numerator and denominator are real, so division by n is defined with nonzero denominator and retains fractions."
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.level",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction of 1 takes place in ℝ. Negative levels are retained, as in Sanity.level_five."
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.small_mult",
+      "kind": "division_operator",
+      "justification": "Both occurrences of 1/3 use real division. The ceiling takes exact rational n/3 with positive denominator, then adds one in ℕ. For nonnegative n this agrees with the integer ceiling."
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.small_mult_wiring",
+      "kind": "division_operator",
+      "justification": "The incidence and wire thresholds use 1/3 in ℝ. The wire count is compared to the natural ceiling of n/3 in ℚ plus one. The denominator is 3 throughout."
+    },
+    {
+      "declaration": "PseudolineNOver3LowerBou.sum_mult_mul_pred",
+      "kind": "nat_truncating_sub",
+      "justification": "At every vertex at least two distinct labels are present. The target assumes n ≥ 3. In the general identity n = 0 or 1 gives no ordered distinct pairs and both sides are zero, consistent with natural subtraction."
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "external_hypotheses": [
+    {
+      "citation": "Theorem 5.1.4 in Felsner and Goodman (2017), Pseudoline arrangements, Chapter 5 of the Handbook of Discrete and Computational Geometry, 3rd edition, CRC Press, https://www.csun.edu/~ctoth/Handbook/chap5.pdf, where it is attributed to Goodman (1980), Proof of a conjecture of Burr, Grünbaum, and Sloane, Discrete Mathematics 32, 27–35",
+      "class": "external_literature_not_in_mathlib",
+      "name": "WiringTheorem"
+    }
+  ],
+  "open_problems": []
+}
