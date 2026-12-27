@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "PseudolineNOver3LowerBou/Verify.lean",
-  "declarations_verified": 226,
-  "axioms_stdout_sha256": "9d9a2f803370c8f0b4a91d4dee430145dade9090ba91e9d39c8bce798ad82d4f",
+  "print_axioms_statements": 226,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -180,6 +179,1453 @@
     },
     "errors": []
   },
+  "target": "PseudolineNOver3LowerBou",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "PseudolineNOver3LowerBou/Sanity.lean",
+  "source_files": 23,
+  "sources_sha256": "9beb407cff104e0c623a5d28161a980b85008804133c9ce7dae5d1be0157d333",
+  "per_file_sha256": {
+    "PseudolineNOver3LowerBou.lean": "b9e3f5fb24d258917f0269ef2364049179ad130aa824a85007664320e0f241a4",
+    "PseudolineNOver3LowerBou/Average.lean": "b570f46f20b43bd54077e397c3e90815bec728b6b935ea3390706c4f8771d6f6",
+    "PseudolineNOver3LowerBou/CellSum.lean": "c48053c2661061ec906055c70686663aa4c8e94b5c03b0d48ddf95b95af670ea",
+    "PseudolineNOver3LowerBou/Cells.lean": "2f8f4446e76419177c9d99cfa536454c62d300ad6f39e8aa794071c7806007bd",
+    "PseudolineNOver3LowerBou/Conic.lean": "3c0be49b7d8b7eeb534cc379fdebd872517ddbd412797df9f70043d1807dbaae",
+    "PseudolineNOver3LowerBou/Counting.lean": "631b200ac07c64bd3ad3773e3ea1754445f724b4f4a85e1cdae2893512499b08",
+    "PseudolineNOver3LowerBou/Defs.lean": "f213c48bcbcb0d01e640b5eb1c6ce067c4814a61e8f9e31ee81187652ead7dc0",
+    "PseudolineNOver3LowerBou/Green.lean": "742c8c4de43700920e636791a7a488de54427db40b40fbb9bd2898cdb5349e7c",
+    "PseudolineNOver3LowerBou/Hats.lean": "6925a7938cd2119a3018d4163a90ca0a6b0160bd5cd6c65ffea26bcf785f9817",
+    "PseudolineNOver3LowerBou/HelperTests.lean": "6c8802cb9f71e951379f689c60f86c1100e2e7cb67d3c6ca162ffeb43f34c4d7",
+    "PseudolineNOver3LowerBou/Isotropic.lean": "9624a8bebe14880925fdfd4a543e991afc294e3ce19a33a0151329dc001d940c",
+    "PseudolineNOver3LowerBou/Kernel.lean": "40e3d024cc45c1d1f3be03f383f02d1e4e4bfb3a7130cdce6df9d4a368918363",
+    "PseudolineNOver3LowerBou/Lines.lean": "45ed2ac21e33c78cd9e237c886dd991d59ba80da8f6d7793235ed8dd6c80f72c",
+    "PseudolineNOver3LowerBou/Mesh.lean": "a97930868c63da4bd35a013649683e629ab6136d04bf96bc72c8b8588951169f",
+    "PseudolineNOver3LowerBou/Order.lean": "1352727dd693117efaae61d9a8d5f6dff5f652fe7ea0e3a860904db1b7e9076c",
+    "PseudolineNOver3LowerBou/Pairs.lean": "e0621718c2856c08e7ccefe6cf5ac7ef8fc5796ad048fa6222943cf0ce9700a1",
+    "PseudolineNOver3LowerBou/Sanity.lean": "c8faffc84d7675f87451874222368599dfea46b8602014f4d303c53d14a2cb7d",
+    "PseudolineNOver3LowerBou/Scale.lean": "79c28b68319dfeeab3cbe32bce82598afed30c244170593089bf2a0e5dcaf1b3",
+    "PseudolineNOver3LowerBou/Sine.lean": "75ee577c1f26874575a66d6a9a6e8d37d7039286a3f2a53d517ae3cc6723d961",
+    "PseudolineNOver3LowerBou/Surplus.lean": "96525cf8c6796d35eeade6d712f418921de3470ea7b65b4ee8438d8efb3964e6",
+    "PseudolineNOver3LowerBou/Transfer.lean": "d4f0667f06982511c215d75b56203f6360a25dc4c114a08cf9e79bfac68c35bd",
+    "PseudolineNOver3LowerBou/Verify.lean": "93521241f9a5e6fc04f8d7b597d50e1f6e28e5458c9603e8398ae5adcd1b2782",
+    "PseudolineNOver3LowerBou/Wires.lean": "98866ec1f16b533b040aefbb55acd67f2bfd375a2453575bedd0f74751e1cb54"
+  },
+  "inputs_sha256": {
+    "PseudolineNOver3LowerBou/Verify.lean": "93521241f9a5e6fc04f8d7b597d50e1f6e28e5458c9603e8398ae5adcd1b2782",
+    "PseudolineNOver3LowerBou.lean": "b9e3f5fb24d258917f0269ef2364049179ad130aa824a85007664320e0f241a4",
+    "PseudolineNOver3LowerBou/Average.lean": "b570f46f20b43bd54077e397c3e90815bec728b6b935ea3390706c4f8771d6f6",
+    "PseudolineNOver3LowerBou/CellSum.lean": "c48053c2661061ec906055c70686663aa4c8e94b5c03b0d48ddf95b95af670ea",
+    "PseudolineNOver3LowerBou/Cells.lean": "2f8f4446e76419177c9d99cfa536454c62d300ad6f39e8aa794071c7806007bd",
+    "PseudolineNOver3LowerBou/Conic.lean": "3c0be49b7d8b7eeb534cc379fdebd872517ddbd412797df9f70043d1807dbaae",
+    "PseudolineNOver3LowerBou/Counting.lean": "631b200ac07c64bd3ad3773e3ea1754445f724b4f4a85e1cdae2893512499b08",
+    "PseudolineNOver3LowerBou/Defs.lean": "f213c48bcbcb0d01e640b5eb1c6ce067c4814a61e8f9e31ee81187652ead7dc0",
+    "PseudolineNOver3LowerBou/Green.lean": "742c8c4de43700920e636791a7a488de54427db40b40fbb9bd2898cdb5349e7c",
+    "PseudolineNOver3LowerBou/Hats.lean": "6925a7938cd2119a3018d4163a90ca0a6b0160bd5cd6c65ffea26bcf785f9817",
+    "PseudolineNOver3LowerBou/HelperTests.lean": "6c8802cb9f71e951379f689c60f86c1100e2e7cb67d3c6ca162ffeb43f34c4d7",
+    "PseudolineNOver3LowerBou/Isotropic.lean": "9624a8bebe14880925fdfd4a543e991afc294e3ce19a33a0151329dc001d940c",
+    "PseudolineNOver3LowerBou/Kernel.lean": "40e3d024cc45c1d1f3be03f383f02d1e4e4bfb3a7130cdce6df9d4a368918363",
+    "PseudolineNOver3LowerBou/Lines.lean": "45ed2ac21e33c78cd9e237c886dd991d59ba80da8f6d7793235ed8dd6c80f72c",
+    "PseudolineNOver3LowerBou/Mesh.lean": "a97930868c63da4bd35a013649683e629ab6136d04bf96bc72c8b8588951169f",
+    "PseudolineNOver3LowerBou/Order.lean": "1352727dd693117efaae61d9a8d5f6dff5f652fe7ea0e3a860904db1b7e9076c",
+    "PseudolineNOver3LowerBou/Pairs.lean": "e0621718c2856c08e7ccefe6cf5ac7ef8fc5796ad048fa6222943cf0ce9700a1",
+    "PseudolineNOver3LowerBou/Scale.lean": "79c28b68319dfeeab3cbe32bce82598afed30c244170593089bf2a0e5dcaf1b3",
+    "PseudolineNOver3LowerBou/Sine.lean": "75ee577c1f26874575a66d6a9a6e8d37d7039286a3f2a53d517ae3cc6723d961",
+    "PseudolineNOver3LowerBou/Surplus.lean": "96525cf8c6796d35eeade6d712f418921de3470ea7b65b4ee8438d8efb3964e6",
+    "PseudolineNOver3LowerBou/Transfer.lean": "d4f0667f06982511c215d75b56203f6360a25dc4c114a08cf9e79bfac68c35bd",
+    "PseudolineNOver3LowerBou/Wires.lean": "98866ec1f16b533b040aefbb55acd67f2bfd375a2453575bedd0f74751e1cb54",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a174b96df2526758bfd70f6a4d61538779555e563ae0ee050b62679ae80b3892"
+  },
+  "per_file_code_signatures": {
+    "PseudolineNOver3LowerBou.lean": {
+      "code_sha256": "cd847aa18c15ed9b0f175b4c1d71332193a9f722c756a6aa439cc6251d3e5ac1",
+      "code_lines": 21,
+      "doc_slots": [
+        [
+          21,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Average.lean": {
+      "code_sha256": "624f3047c90d0e4c4764ce4f0edb2c84178d399fe3ec25b8512192dee9ccf32f",
+      "code_lines": 103,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/CellSum.lean": {
+      "code_sha256": "99c9aeec0e32bc8e07014d17e55cf58a79b1de492b36cabea1f7b27b37160f87",
+      "code_lines": 167,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Cells.lean": {
+      "code_sha256": "23d127dda66803d07392933a2de6820d313d36bf0c0f80729841c8ae657fc574",
+      "code_lines": 532,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          69,
+          false,
+          "mod_doc"
+        ],
+        [
+          184,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "mod_doc"
+        ],
+        [
+          472,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Conic.lean": {
+      "code_sha256": "5cf80c3bc91719ebdfcc8ef07e9420346f08ef6b779f0d651b53fc4fd3190246",
+      "code_lines": 228,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          148,
+          false,
+          "mod_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Counting.lean": {
+      "code_sha256": "350754f26e61c0f5568b208184a4b0fdc3db5bccada23fd43b7f913f933caad1",
+      "code_lines": 78,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Defs.lean": {
+      "code_sha256": "ad49753c03c769ddc80ba38eed6a3fb7596582dfebc51a89efdecdc51ce3fd53",
+      "code_lines": 72,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "mod_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Green.lean": {
+      "code_sha256": "02c803b34671dce904bbaeda54c6fde1f5e96b41d3d2a3cdc095d09bad9bcb2b",
+      "code_lines": 217,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Hats.lean": {
+      "code_sha256": "ba39c1ebd530a19c221825e050ad65ce36c54f9a039eb987b1ba48c3263ba133",
+      "code_lines": 152,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/HelperTests.lean": {
+      "code_sha256": "b690164ff6eb8ea6ffa3d480634d480af2d43c99805c7fb7353249ebc51a7d1d",
+      "code_lines": 119,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Isotropic.lean": {
+      "code_sha256": "19a5eb228b476f8bd9d67f090101b8aaf057a68977b58c33337fa30dbfcc8b08",
+      "code_lines": 178,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Kernel.lean": {
+      "code_sha256": "9be5e856259c032bd4d239ac54ae14b2ceba55dd71dcac84d7f6bdd28a85e717",
+      "code_lines": 448,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ],
+        [
+          174,
+          false,
+          "mod_doc"
+        ],
+        [
+          367,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Lines.lean": {
+      "code_sha256": "684ac2b4ed30acf2eaa6404f05143b6c12678610801a560c058d5c36915570ca",
+      "code_lines": 497,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "mod_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          334,
+          false,
+          "mod_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ],
+        [
+          369,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          456,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Mesh.lean": {
+      "code_sha256": "f5daa38149de46fbbde0382801a36e84acdebbe14595fb7e4a50c541a4ab0179",
+      "code_lines": 123,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Order.lean": {
+      "code_sha256": "ad92c8c7333f0e12ccf8da155081f795cfd2a2a243218380021186d2be9d64f0",
+      "code_lines": 270,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "mod_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Pairs.lean": {
+      "code_sha256": "c6ba43e884af279580f837705cceddb9bfb00df953d6847f1dd930a7e4bbf3a6",
+      "code_lines": 193,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Sanity.lean": {
+      "code_sha256": "fa988bc359042c0966d1d2dc2aaa71006b5f775387d12540a3f0349c41b470ae",
+      "code_lines": 300,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "mod_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "mod_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          200,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "mod_doc"
+        ],
+        [
+          207,
+          false,
+          "decl_doc"
+        ],
+        [
+          209,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "mod_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "mod_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Scale.lean": {
+      "code_sha256": "ef7b2511ab83b0c19e82aed46985f40bf168dda06bb68dfbf127369181cf90c7",
+      "code_lines": 271,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Sine.lean": {
+      "code_sha256": "a9c139bcbf57b3eabe6fe57124deb60ec7e0c38c0b6fee8c1fea6a031ad198a0",
+      "code_lines": 301,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Surplus.lean": {
+      "code_sha256": "2f9858af3c63e5c38fed4b77ecf4efa76042951bd1f6166b2d315e6715788809",
+      "code_lines": 238,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Transfer.lean": {
+      "code_sha256": "54d068b60418164a345f697e9c8db78649307c0e1faa34ff65484bf08c33e9f6",
+      "code_lines": 164,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Verify.lean": {
+      "code_sha256": "55c75a8b7836dd2da7a076aa39cc7bb34ae4ea4f28aaf05b8e13632dadd90e11",
+      "code_lines": 228,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PseudolineNOver3LowerBou/Wires.lean": {
+      "code_sha256": "50a75fb352ae1e8002c328545da497fad5798f6746e5d79ebe17d054163ccd4a",
+      "code_lines": 419,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "mod_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          205,
+          false,
+          "mod_doc"
+        ],
+        [
+          239,
+          false,
+          "mod_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          282,
+          false,
+          "mod_doc"
+        ],
+        [
+          282,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          395,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a174b96df2526758bfd70f6a4d61538779555e563ae0ee050b62679ae80b3892",
+    "lakefile.toml": "ec477092dfc75b0cdc292bb7e60a7dbe26f2629563af1df850fa9a5a429bb57a"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "PseudolineNOver3LowerBou.Sanity.points_ne",
+      "PseudolineNOver3LowerBou.Sanity.not_arrangement_with_repetition",
+      "PseudolineNOver3LowerBou.Sanity.not_wiring_without_crossing",
+      "PseudolineNOver3LowerBou.Sanity.not_wiringTheorem_of_counterexample",
+      "PseudolineNOver3LowerBou.Sanity.generic_vertsOn_ne",
+      "PseudolineNOver3LowerBou.Sanity.pencil_vertices",
+      "PseudolineNOver3LowerBou.Sanity.small_mult_hypotheses",
+      "PseudolineNOver3LowerBou.Sanity.conic_not_isPseudoline",
+      "PseudolineNOver3LowerBou.Sanity.wiring_incidences_ne_zero",
+      "PseudolineNOver3LowerBou.Sanity.abs_height_lt_one",
+      "PseudolineNOver3LowerBou.Sanity.wiring_mult_ne_one",
+      "PseudolineNOver3LowerBou.Sanity.line_isSimpleClosedCurve",
+      "PseudolineNOver3LowerBou.Sanity.generic_maxMult_ne",
+      "PseudolineNOver3LowerBou.Sanity.not_subsingleton_rp2",
+      "PseudolineNOver3LowerBou.Sanity.generic_maxMult",
+      "PseudolineNOver3LowerBou.Sanity.generic_mult",
+      "PseudolineNOver3LowerBou.Sanity.sum_mult_mul_pred_nonvacuous",
+      "PseudolineNOver3LowerBou.Sanity.wiring_crossingsOn_ne_zero",
+      "PseudolineNOver3LowerBou.Sanity.height_ne",
+      "PseudolineNOver3LowerBou.Sanity.represents_exists",
+      "PseudolineNOver3LowerBou.Sanity.represents_proportional",
+      "PseudolineNOver3LowerBou.Sanity.pencil_arrangement_exists",
+      "PseudolineNOver3LowerBou.Sanity.pencil_maxMult",
+      "PseudolineNOver3LowerBou.Sanity.pencil_mult_ne",
+      "PseudolineNOver3LowerBou.Sanity.wiringTheorem_iff",
+      "PseudolineNOver3LowerBou.Sanity.height_ends",
+      "PseudolineNOver3LowerBou.Sanity.wire_isSimpleClosedCurve",
+      "PseudolineNOver3LowerBou.Sanity.top_not_mem_wire",
+      "PseudolineNOver3LowerBou.Sanity.not_represents_zero",
+      "PseudolineNOver3LowerBou.Sanity.level_ne",
+      "PseudolineNOver3LowerBou.Sanity.topology_ne_top",
+      "PseudolineNOver3LowerBou.Sanity.represents_smul",
+      "PseudolineNOver3LowerBou.Sanity.generic_vertex",
+      "PseudolineNOver3LowerBou.Sanity.pencil_incidences",
+      "PseudolineNOver3LowerBou.Sanity.generic_incidences",
+      "PseudolineNOver3LowerBou.Sanity.generic_not_isPencil",
+      "PseudolineNOver3LowerBou.Sanity.generic_not_vertex",
+      "PseudolineNOver3LowerBou.Sanity.level_five",
+      "PseudolineNOver3LowerBou.Sanity.not_isSimpleClosedCurve_singleton",
+      "PseudolineNOver3LowerBou.Sanity.one_crossing_exists",
+      "PseudolineNOver3LowerBou.Sanity.vertices_finite_nonvacuous",
+      "PseudolineNOver3LowerBou.Sanity.not_arrangement_with_conic",
+      "PseudolineNOver3LowerBou.Sanity.generic_vertsOn",
+      "PseudolineNOver3LowerBou.Sanity.rp2_nontrivial",
+      "PseudolineNOver3LowerBou.Sanity.represents_surjective",
+      "PseudolineNOver3LowerBou.Sanity.pencil_mult",
+      "PseudolineNOver3LowerBou.Sanity.incidences_eq_sum_vertsOn_nonvacuous",
+      "PseudolineNOver3LowerBou.Sanity.not_isSimpleClosedCurve_empty",
+      "PseudolineNOver3LowerBou.Sanity.conic_not_crossesAt_tangent",
+      "PseudolineNOver3LowerBou.Sanity.two_isPencil",
+      "PseudolineNOver3LowerBou.Sanity.line_isPseudoline",
+      "PseudolineNOver3LowerBou.Sanity.three_wires_exist",
+      "PseudolineNOver3LowerBou.Sanity.centre_mem_wire",
+      "PseudolineNOver3LowerBou.Sanity.small_mult_wiring_hypotheses",
+      "PseudolineNOver3LowerBou.Sanity.pencil_isPencil",
+      "PseudolineNOver3LowerBou.Sanity.generic_arrangement_exists",
+      "PseudolineNOver3LowerBou.Sanity.pencil_incidences_ne",
+      "PseudolineNOver3LowerBou.Sanity.conic_isSimpleClosedCurve",
+      "PseudolineNOver3LowerBou.Sanity.isOpen_iff_vectors",
+      "PseudolineNOver3LowerBou.Sanity.lines_crossesAt"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 31,
+    "negative_tests": 20,
+    "errors": []
+  },
+  "declarations_verified": 226,
+  "axioms_stdout_sha256": "9d9a2f803370c8f0b4a91d4dee430145dade9090ba91e9d39c8bce798ad82d4f",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1662,1450 +3108,5 @@
         "h"
       ]
     }
-  },
-  "target": "PseudolineNOver3LowerBou",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "PseudolineNOver3LowerBou/Sanity.lean",
-  "source_files": 23,
-  "sources_sha256": "9beb407cff104e0c623a5d28161a980b85008804133c9ce7dae5d1be0157d333",
-  "per_file_sha256": {
-    "PseudolineNOver3LowerBou.lean": "b9e3f5fb24d258917f0269ef2364049179ad130aa824a85007664320e0f241a4",
-    "PseudolineNOver3LowerBou/Average.lean": "b570f46f20b43bd54077e397c3e90815bec728b6b935ea3390706c4f8771d6f6",
-    "PseudolineNOver3LowerBou/CellSum.lean": "c48053c2661061ec906055c70686663aa4c8e94b5c03b0d48ddf95b95af670ea",
-    "PseudolineNOver3LowerBou/Cells.lean": "2f8f4446e76419177c9d99cfa536454c62d300ad6f39e8aa794071c7806007bd",
-    "PseudolineNOver3LowerBou/Conic.lean": "3c0be49b7d8b7eeb534cc379fdebd872517ddbd412797df9f70043d1807dbaae",
-    "PseudolineNOver3LowerBou/Counting.lean": "631b200ac07c64bd3ad3773e3ea1754445f724b4f4a85e1cdae2893512499b08",
-    "PseudolineNOver3LowerBou/Defs.lean": "f213c48bcbcb0d01e640b5eb1c6ce067c4814a61e8f9e31ee81187652ead7dc0",
-    "PseudolineNOver3LowerBou/Green.lean": "742c8c4de43700920e636791a7a488de54427db40b40fbb9bd2898cdb5349e7c",
-    "PseudolineNOver3LowerBou/Hats.lean": "6925a7938cd2119a3018d4163a90ca0a6b0160bd5cd6c65ffea26bcf785f9817",
-    "PseudolineNOver3LowerBou/HelperTests.lean": "6c8802cb9f71e951379f689c60f86c1100e2e7cb67d3c6ca162ffeb43f34c4d7",
-    "PseudolineNOver3LowerBou/Isotropic.lean": "9624a8bebe14880925fdfd4a543e991afc294e3ce19a33a0151329dc001d940c",
-    "PseudolineNOver3LowerBou/Kernel.lean": "40e3d024cc45c1d1f3be03f383f02d1e4e4bfb3a7130cdce6df9d4a368918363",
-    "PseudolineNOver3LowerBou/Lines.lean": "45ed2ac21e33c78cd9e237c886dd991d59ba80da8f6d7793235ed8dd6c80f72c",
-    "PseudolineNOver3LowerBou/Mesh.lean": "a97930868c63da4bd35a013649683e629ab6136d04bf96bc72c8b8588951169f",
-    "PseudolineNOver3LowerBou/Order.lean": "1352727dd693117efaae61d9a8d5f6dff5f652fe7ea0e3a860904db1b7e9076c",
-    "PseudolineNOver3LowerBou/Pairs.lean": "e0621718c2856c08e7ccefe6cf5ac7ef8fc5796ad048fa6222943cf0ce9700a1",
-    "PseudolineNOver3LowerBou/Sanity.lean": "c8faffc84d7675f87451874222368599dfea46b8602014f4d303c53d14a2cb7d",
-    "PseudolineNOver3LowerBou/Scale.lean": "79c28b68319dfeeab3cbe32bce82598afed30c244170593089bf2a0e5dcaf1b3",
-    "PseudolineNOver3LowerBou/Sine.lean": "75ee577c1f26874575a66d6a9a6e8d37d7039286a3f2a53d517ae3cc6723d961",
-    "PseudolineNOver3LowerBou/Surplus.lean": "96525cf8c6796d35eeade6d712f418921de3470ea7b65b4ee8438d8efb3964e6",
-    "PseudolineNOver3LowerBou/Transfer.lean": "d4f0667f06982511c215d75b56203f6360a25dc4c114a08cf9e79bfac68c35bd",
-    "PseudolineNOver3LowerBou/Verify.lean": "93521241f9a5e6fc04f8d7b597d50e1f6e28e5458c9603e8398ae5adcd1b2782",
-    "PseudolineNOver3LowerBou/Wires.lean": "98866ec1f16b533b040aefbb55acd67f2bfd375a2453575bedd0f74751e1cb54"
-  },
-  "inputs_sha256": {
-    "PseudolineNOver3LowerBou/Verify.lean": "93521241f9a5e6fc04f8d7b597d50e1f6e28e5458c9603e8398ae5adcd1b2782",
-    "PseudolineNOver3LowerBou.lean": "b9e3f5fb24d258917f0269ef2364049179ad130aa824a85007664320e0f241a4",
-    "PseudolineNOver3LowerBou/Average.lean": "b570f46f20b43bd54077e397c3e90815bec728b6b935ea3390706c4f8771d6f6",
-    "PseudolineNOver3LowerBou/CellSum.lean": "c48053c2661061ec906055c70686663aa4c8e94b5c03b0d48ddf95b95af670ea",
-    "PseudolineNOver3LowerBou/Cells.lean": "2f8f4446e76419177c9d99cfa536454c62d300ad6f39e8aa794071c7806007bd",
-    "PseudolineNOver3LowerBou/Conic.lean": "3c0be49b7d8b7eeb534cc379fdebd872517ddbd412797df9f70043d1807dbaae",
-    "PseudolineNOver3LowerBou/Counting.lean": "631b200ac07c64bd3ad3773e3ea1754445f724b4f4a85e1cdae2893512499b08",
-    "PseudolineNOver3LowerBou/Defs.lean": "f213c48bcbcb0d01e640b5eb1c6ce067c4814a61e8f9e31ee81187652ead7dc0",
-    "PseudolineNOver3LowerBou/Green.lean": "742c8c4de43700920e636791a7a488de54427db40b40fbb9bd2898cdb5349e7c",
-    "PseudolineNOver3LowerBou/Hats.lean": "6925a7938cd2119a3018d4163a90ca0a6b0160bd5cd6c65ffea26bcf785f9817",
-    "PseudolineNOver3LowerBou/HelperTests.lean": "6c8802cb9f71e951379f689c60f86c1100e2e7cb67d3c6ca162ffeb43f34c4d7",
-    "PseudolineNOver3LowerBou/Isotropic.lean": "9624a8bebe14880925fdfd4a543e991afc294e3ce19a33a0151329dc001d940c",
-    "PseudolineNOver3LowerBou/Kernel.lean": "40e3d024cc45c1d1f3be03f383f02d1e4e4bfb3a7130cdce6df9d4a368918363",
-    "PseudolineNOver3LowerBou/Lines.lean": "45ed2ac21e33c78cd9e237c886dd991d59ba80da8f6d7793235ed8dd6c80f72c",
-    "PseudolineNOver3LowerBou/Mesh.lean": "a97930868c63da4bd35a013649683e629ab6136d04bf96bc72c8b8588951169f",
-    "PseudolineNOver3LowerBou/Order.lean": "1352727dd693117efaae61d9a8d5f6dff5f652fe7ea0e3a860904db1b7e9076c",
-    "PseudolineNOver3LowerBou/Pairs.lean": "e0621718c2856c08e7ccefe6cf5ac7ef8fc5796ad048fa6222943cf0ce9700a1",
-    "PseudolineNOver3LowerBou/Scale.lean": "79c28b68319dfeeab3cbe32bce82598afed30c244170593089bf2a0e5dcaf1b3",
-    "PseudolineNOver3LowerBou/Sine.lean": "75ee577c1f26874575a66d6a9a6e8d37d7039286a3f2a53d517ae3cc6723d961",
-    "PseudolineNOver3LowerBou/Surplus.lean": "96525cf8c6796d35eeade6d712f418921de3470ea7b65b4ee8438d8efb3964e6",
-    "PseudolineNOver3LowerBou/Transfer.lean": "d4f0667f06982511c215d75b56203f6360a25dc4c114a08cf9e79bfac68c35bd",
-    "PseudolineNOver3LowerBou/Wires.lean": "98866ec1f16b533b040aefbb55acd67f2bfd375a2453575bedd0f74751e1cb54",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "a174b96df2526758bfd70f6a4d61538779555e563ae0ee050b62679ae80b3892"
-  },
-  "per_file_code_signatures": {
-    "PseudolineNOver3LowerBou.lean": {
-      "code_sha256": "cd847aa18c15ed9b0f175b4c1d71332193a9f722c756a6aa439cc6251d3e5ac1",
-      "code_lines": 21,
-      "doc_slots": [
-        [
-          21,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Average.lean": {
-      "code_sha256": "624f3047c90d0e4c4764ce4f0edb2c84178d399fe3ec25b8512192dee9ccf32f",
-      "code_lines": 103,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/CellSum.lean": {
-      "code_sha256": "99c9aeec0e32bc8e07014d17e55cf58a79b1de492b36cabea1f7b27b37160f87",
-      "code_lines": 167,
-      "doc_slots": [
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          96,
-          false,
-          "decl_doc"
-        ],
-        [
-          136,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Cells.lean": {
-      "code_sha256": "23d127dda66803d07392933a2de6820d313d36bf0c0f80729841c8ae657fc574",
-      "code_lines": 532,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "mod_doc"
-        ],
-        [
-          69,
-          false,
-          "mod_doc"
-        ],
-        [
-          184,
-          false,
-          "mod_doc"
-        ],
-        [
-          291,
-          false,
-          "mod_doc"
-        ],
-        [
-          472,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Conic.lean": {
-      "code_sha256": "5cf80c3bc91719ebdfcc8ef07e9420346f08ef6b779f0d651b53fc4fd3190246",
-      "code_lines": 228,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "mod_doc"
-        ],
-        [
-          148,
-          false,
-          "mod_doc"
-        ],
-        [
-          148,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Counting.lean": {
-      "code_sha256": "350754f26e61c0f5568b208184a4b0fdc3db5bccada23fd43b7f913f933caad1",
-      "code_lines": 78,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Defs.lean": {
-      "code_sha256": "ad49753c03c769ddc80ba38eed6a3fb7596582dfebc51a89efdecdc51ce3fd53",
-      "code_lines": 72,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "mod_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "mod_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Green.lean": {
-      "code_sha256": "02c803b34671dce904bbaeda54c6fde1f5e96b41d3d2a3cdc095d09bad9bcb2b",
-      "code_lines": 217,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          145,
-          false,
-          "decl_doc"
-        ],
-        [
-          168,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Hats.lean": {
-      "code_sha256": "ba39c1ebd530a19c221825e050ad65ce36c54f9a039eb987b1ba48c3263ba133",
-      "code_lines": 152,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          111,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/HelperTests.lean": {
-      "code_sha256": "b690164ff6eb8ea6ffa3d480634d480af2d43c99805c7fb7353249ebc51a7d1d",
-      "code_lines": 119,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "mod_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          89,
-          false,
-          "decl_doc"
-        ],
-        [
-          106,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Isotropic.lean": {
-      "code_sha256": "19a5eb228b476f8bd9d67f090101b8aaf057a68977b58c33337fa30dbfcc8b08",
-      "code_lines": 178,
-      "doc_slots": [
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          124,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Kernel.lean": {
-      "code_sha256": "9be5e856259c032bd4d239ac54ae14b2ceba55dd71dcac84d7f6bdd28a85e717",
-      "code_lines": 448,
-      "doc_slots": [
-        [
-          15,
-          false,
-          "mod_doc"
-        ],
-        [
-          18,
-          false,
-          "mod_doc"
-        ],
-        [
-          108,
-          false,
-          "mod_doc"
-        ],
-        [
-          174,
-          false,
-          "mod_doc"
-        ],
-        [
-          367,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Lines.lean": {
-      "code_sha256": "684ac2b4ed30acf2eaa6404f05143b6c12678610801a560c058d5c36915570ca",
-      "code_lines": 497,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "mod_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          192,
-          false,
-          "mod_doc"
-        ],
-        [
-          192,
-          false,
-          "decl_doc"
-        ],
-        [
-          206,
-          false,
-          "decl_doc"
-        ],
-        [
-          234,
-          false,
-          "decl_doc"
-        ],
-        [
-          236,
-          false,
-          "decl_doc"
-        ],
-        [
-          251,
-          false,
-          "decl_doc"
-        ],
-        [
-          334,
-          false,
-          "mod_doc"
-        ],
-        [
-          356,
-          false,
-          "decl_doc"
-        ],
-        [
-          369,
-          false,
-          "decl_doc"
-        ],
-        [
-          371,
-          false,
-          "decl_doc"
-        ],
-        [
-          373,
-          false,
-          "decl_doc"
-        ],
-        [
-          456,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Mesh.lean": {
-      "code_sha256": "f5daa38149de46fbbde0382801a36e84acdebbe14595fb7e4a50c541a4ab0179",
-      "code_lines": 123,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Order.lean": {
-      "code_sha256": "ad92c8c7333f0e12ccf8da155081f795cfd2a2a243218380021186d2be9d64f0",
-      "code_lines": 270,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          75,
-          false,
-          "decl_doc"
-        ],
-        [
-          104,
-          false,
-          "decl_doc"
-        ],
-        [
-          133,
-          false,
-          "mod_doc"
-        ],
-        [
-          133,
-          false,
-          "decl_doc"
-        ],
-        [
-          196,
-          false,
-          "decl_doc"
-        ],
-        [
-          239,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Pairs.lean": {
-      "code_sha256": "c6ba43e884af279580f837705cceddb9bfb00df953d6847f1dd930a7e4bbf3a6",
-      "code_lines": 193,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          86,
-          false,
-          "decl_doc"
-        ],
-        [
-          110,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Sanity.lean": {
-      "code_sha256": "fa988bc359042c0966d1d2dc2aaa71006b5f775387d12540a3f0349c41b470ae",
-      "code_lines": 300,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "mod_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ],
-        [
-          73,
-          false,
-          "decl_doc"
-        ],
-        [
-          76,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          93,
-          false,
-          "decl_doc"
-        ],
-        [
-          98,
-          false,
-          "mod_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ],
-        [
-          104,
-          false,
-          "decl_doc"
-        ],
-        [
-          108,
-          false,
-          "decl_doc"
-        ],
-        [
-          116,
-          false,
-          "decl_doc"
-        ],
-        [
-          120,
-          false,
-          "decl_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ],
-        [
-          132,
-          false,
-          "decl_doc"
-        ],
-        [
-          140,
-          false,
-          "decl_doc"
-        ],
-        [
-          149,
-          false,
-          "decl_doc"
-        ],
-        [
-          153,
-          false,
-          "decl_doc"
-        ],
-        [
-          157,
-          false,
-          "decl_doc"
-        ],
-        [
-          161,
-          false,
-          "decl_doc"
-        ],
-        [
-          171,
-          false,
-          "decl_doc"
-        ],
-        [
-          174,
-          false,
-          "decl_doc"
-        ],
-        [
-          178,
-          false,
-          "decl_doc"
-        ],
-        [
-          182,
-          false,
-          "decl_doc"
-        ],
-        [
-          186,
-          false,
-          "decl_doc"
-        ],
-        [
-          189,
-          false,
-          "decl_doc"
-        ],
-        [
-          192,
-          false,
-          "decl_doc"
-        ],
-        [
-          200,
-          false,
-          "decl_doc"
-        ],
-        [
-          207,
-          false,
-          "mod_doc"
-        ],
-        [
-          207,
-          false,
-          "decl_doc"
-        ],
-        [
-          209,
-          false,
-          "decl_doc"
-        ],
-        [
-          211,
-          false,
-          "decl_doc"
-        ],
-        [
-          214,
-          false,
-          "decl_doc"
-        ],
-        [
-          220,
-          false,
-          "decl_doc"
-        ],
-        [
-          223,
-          false,
-          "decl_doc"
-        ],
-        [
-          227,
-          false,
-          "decl_doc"
-        ],
-        [
-          229,
-          false,
-          "decl_doc"
-        ],
-        [
-          231,
-          false,
-          "decl_doc"
-        ],
-        [
-          234,
-          false,
-          "decl_doc"
-        ],
-        [
-          238,
-          false,
-          "decl_doc"
-        ],
-        [
-          240,
-          false,
-          "decl_doc"
-        ],
-        [
-          242,
-          false,
-          "decl_doc"
-        ],
-        [
-          244,
-          false,
-          "decl_doc"
-        ],
-        [
-          246,
-          false,
-          "mod_doc"
-        ],
-        [
-          246,
-          false,
-          "decl_doc"
-        ],
-        [
-          264,
-          false,
-          "decl_doc"
-        ],
-        [
-          272,
-          false,
-          "mod_doc"
-        ],
-        [
-          278,
-          false,
-          "decl_doc"
-        ],
-        [
-          283,
-          false,
-          "decl_doc"
-        ],
-        [
-          290,
-          false,
-          "decl_doc"
-        ],
-        [
-          293,
-          false,
-          "decl_doc"
-        ],
-        [
-          296,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Scale.lean": {
-      "code_sha256": "ef7b2511ab83b0c19e82aed46985f40bf168dda06bb68dfbf127369181cf90c7",
-      "code_lines": 271,
-      "doc_slots": [
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          240,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Sine.lean": {
-      "code_sha256": "a9c139bcbf57b3eabe6fe57124deb60ec7e0c38c0b6fee8c1fea6a031ad198a0",
-      "code_lines": 301,
-      "doc_slots": [
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          196,
-          false,
-          "decl_doc"
-        ],
-        [
-          293,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Surplus.lean": {
-      "code_sha256": "2f9858af3c63e5c38fed4b77ecf4efa76042951bd1f6166b2d315e6715788809",
-      "code_lines": 238,
-      "doc_slots": [
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          136,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Transfer.lean": {
-      "code_sha256": "54d068b60418164a345f697e9c8db78649307c0e1faa34ff65484bf08c33e9f6",
-      "code_lines": 164,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          150,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Verify.lean": {
-      "code_sha256": "55c75a8b7836dd2da7a076aa39cc7bb34ae4ea4f28aaf05b8e13632dadd90e11",
-      "code_lines": 228,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PseudolineNOver3LowerBou/Wires.lean": {
-      "code_sha256": "50a75fb352ae1e8002c328545da497fad5798f6746e5d79ebe17d054163ccd4a",
-      "code_lines": 419,
-      "doc_slots": [
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "mod_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          107,
-          false,
-          "mod_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ],
-        [
-          205,
-          false,
-          "mod_doc"
-        ],
-        [
-          239,
-          false,
-          "mod_doc"
-        ],
-        [
-          239,
-          false,
-          "decl_doc"
-        ],
-        [
-          254,
-          false,
-          "decl_doc"
-        ],
-        [
-          282,
-          false,
-          "mod_doc"
-        ],
-        [
-          282,
-          false,
-          "decl_doc"
-        ],
-        [
-          318,
-          false,
-          "decl_doc"
-        ],
-        [
-          395,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "a174b96df2526758bfd70f6a4d61538779555e563ae0ee050b62679ae80b3892",
-    "lakefile.toml": "ec477092dfc75b0cdc292bb7e60a7dbe26f2629563af1df850fa9a5a429bb57a"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "PseudolineNOver3LowerBou.Sanity.points_ne",
-      "PseudolineNOver3LowerBou.Sanity.not_arrangement_with_repetition",
-      "PseudolineNOver3LowerBou.Sanity.not_wiring_without_crossing",
-      "PseudolineNOver3LowerBou.Sanity.not_wiringTheorem_of_counterexample",
-      "PseudolineNOver3LowerBou.Sanity.generic_vertsOn_ne",
-      "PseudolineNOver3LowerBou.Sanity.pencil_vertices",
-      "PseudolineNOver3LowerBou.Sanity.small_mult_hypotheses",
-      "PseudolineNOver3LowerBou.Sanity.conic_not_isPseudoline",
-      "PseudolineNOver3LowerBou.Sanity.wiring_incidences_ne_zero",
-      "PseudolineNOver3LowerBou.Sanity.abs_height_lt_one",
-      "PseudolineNOver3LowerBou.Sanity.wiring_mult_ne_one",
-      "PseudolineNOver3LowerBou.Sanity.line_isSimpleClosedCurve",
-      "PseudolineNOver3LowerBou.Sanity.generic_maxMult_ne",
-      "PseudolineNOver3LowerBou.Sanity.not_subsingleton_rp2",
-      "PseudolineNOver3LowerBou.Sanity.generic_maxMult",
-      "PseudolineNOver3LowerBou.Sanity.generic_mult",
-      "PseudolineNOver3LowerBou.Sanity.sum_mult_mul_pred_nonvacuous",
-      "PseudolineNOver3LowerBou.Sanity.wiring_crossingsOn_ne_zero",
-      "PseudolineNOver3LowerBou.Sanity.height_ne",
-      "PseudolineNOver3LowerBou.Sanity.represents_exists",
-      "PseudolineNOver3LowerBou.Sanity.represents_proportional",
-      "PseudolineNOver3LowerBou.Sanity.pencil_arrangement_exists",
-      "PseudolineNOver3LowerBou.Sanity.pencil_maxMult",
-      "PseudolineNOver3LowerBou.Sanity.pencil_mult_ne",
-      "PseudolineNOver3LowerBou.Sanity.wiringTheorem_iff",
-      "PseudolineNOver3LowerBou.Sanity.height_ends",
-      "PseudolineNOver3LowerBou.Sanity.wire_isSimpleClosedCurve",
-      "PseudolineNOver3LowerBou.Sanity.top_not_mem_wire",
-      "PseudolineNOver3LowerBou.Sanity.not_represents_zero",
-      "PseudolineNOver3LowerBou.Sanity.level_ne",
-      "PseudolineNOver3LowerBou.Sanity.topology_ne_top",
-      "PseudolineNOver3LowerBou.Sanity.represents_smul",
-      "PseudolineNOver3LowerBou.Sanity.generic_vertex",
-      "PseudolineNOver3LowerBou.Sanity.pencil_incidences",
-      "PseudolineNOver3LowerBou.Sanity.generic_incidences",
-      "PseudolineNOver3LowerBou.Sanity.generic_not_isPencil",
-      "PseudolineNOver3LowerBou.Sanity.generic_not_vertex",
-      "PseudolineNOver3LowerBou.Sanity.level_five",
-      "PseudolineNOver3LowerBou.Sanity.not_isSimpleClosedCurve_singleton",
-      "PseudolineNOver3LowerBou.Sanity.one_crossing_exists",
-      "PseudolineNOver3LowerBou.Sanity.vertices_finite_nonvacuous",
-      "PseudolineNOver3LowerBou.Sanity.not_arrangement_with_conic",
-      "PseudolineNOver3LowerBou.Sanity.generic_vertsOn",
-      "PseudolineNOver3LowerBou.Sanity.rp2_nontrivial",
-      "PseudolineNOver3LowerBou.Sanity.represents_surjective",
-      "PseudolineNOver3LowerBou.Sanity.pencil_mult",
-      "PseudolineNOver3LowerBou.Sanity.incidences_eq_sum_vertsOn_nonvacuous",
-      "PseudolineNOver3LowerBou.Sanity.not_isSimpleClosedCurve_empty",
-      "PseudolineNOver3LowerBou.Sanity.conic_not_crossesAt_tangent",
-      "PseudolineNOver3LowerBou.Sanity.two_isPencil",
-      "PseudolineNOver3LowerBou.Sanity.line_isPseudoline",
-      "PseudolineNOver3LowerBou.Sanity.three_wires_exist",
-      "PseudolineNOver3LowerBou.Sanity.centre_mem_wire",
-      "PseudolineNOver3LowerBou.Sanity.small_mult_wiring_hypotheses",
-      "PseudolineNOver3LowerBou.Sanity.pencil_isPencil",
-      "PseudolineNOver3LowerBou.Sanity.generic_arrangement_exists",
-      "PseudolineNOver3LowerBou.Sanity.pencil_incidences_ne",
-      "PseudolineNOver3LowerBou.Sanity.conic_isSimpleClosedCurve",
-      "PseudolineNOver3LowerBou.Sanity.isOpen_iff_vectors",
-      "PseudolineNOver3LowerBou.Sanity.lines_crossesAt"
-    ],
-    "nonvacuous_witnesses": 3,
-    "positive_tests": 31,
-    "negative_tests": 20,
-    "errors": []
   }
 }

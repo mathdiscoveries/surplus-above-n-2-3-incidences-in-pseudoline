@@ -194,7 +194,7 @@ Since $0 \le |\hat\nu_m|^2 \le 1$ and $\sum_{m=2}^\infty \frac{1}{4m^2 - 1} = \f
 
 For (2), compute the cosine coefficients of $f(u) := |\sin u|(\cos(2u) + \frac{1}{3})$ on $[0, \pi]$:
 $$d_m := \int_0^\pi \sin u \left(\cos(2u) + \frac{1}{3}\right) \cos(2mu) \, du = \frac{1}{1 - 4(m+1)^2} + \frac{1}{1 - 4(m-1)^2} + \frac{2}{3(1 - 4m^2)}.$$
-At $m = 0$, $d_0 = -\frac{1}{3} - \frac{1}{3} + \frac{2}{3} = 0$. Hence
+At $m = 0$, $d_0 = -\frac{1}{3} - \frac{1}{3} + \frac{2}{3} = 0$, and $d_m = O(1/m^2)$ as $m \to \infty$. Hence
 $$|\sin u|\left(\cos(2u) + \frac{1}{3}\right) = \frac{2}{\pi} \sum_{m=1}^\infty d_m \cos(2mu).$$
 Integrating against $d\nu(a) d\nu(b)$, the $m = 1$ term vanishes because $\hat\nu_1 = 0$, leaving
 $$Z_\nu \eta_\nu = -\iint |\sin(a - b)|\left(\cos(2(a - b)) + \frac{1}{3}\right) d\nu(a) d\nu(b) = \frac{2}{\pi} \sum_{m=2}^\infty (-d_m) |\hat\nu_m|^2.$$
@@ -205,9 +205,9 @@ $$-d_m > \frac{8m^2}{16m^4} + \frac{2}{12m^2} = \frac{1}{2m^2} + \frac{1}{6m^2} 
 Combining this with $Z_\nu \le \frac{2}{\pi}$ yields
 $$\eta_\nu = \frac{2}{\pi Z_\nu} \sum_{m=2}^\infty (-d_m) |\hat\nu_m|^2 \ge \frac{2}{3} \sum_{m=2}^\infty \frac{|\hat\nu_m|^2}{m^2} \ge 0.$$
 
-For (3), let $T_{\varepsilon, c}(u) := 2\max(0, 1 - \mathrm{dist}_{\mathbb{R}/\pi\mathbb{Z}}(u, c)/(2\varepsilon))$ and $\Phi_\varepsilon := T_{\varepsilon, \pi/2} + T_{\varepsilon, \pi/3} + T_{\varepsilon, 2\pi/3}$, so $0 \le \psi_\varepsilon \le \Phi_\varepsilon$, and $\psi_\varepsilon(u) = 1$ whenever $\mathrm{dist}_{\mathbb{R}/\pi\mathbb{Z}}(u, \{\pi/2, \pi/3, 2\pi/3\}) \le \varepsilon$ (since $T_{\varepsilon, c}(u) \ge 1$ for $\mathrm{dist}(u, c) \le \varepsilon$). Because $2\varepsilon < \pi/12$, the triangle function $T_{\varepsilon, 0}$ has Fourier cosine series
-$$T_{\varepsilon, 0}(u) = \hat T_0 + 2 \sum_{m=1}^\infty \hat T_m \cos(2mu), \qquad \hat T_0 = \frac{4\varepsilon}{\pi}, \qquad \hat T_m = \frac{\sin^2(2m\varepsilon)}{\pi \varepsilon m^2} \le \frac{1}{\pi \varepsilon m^2}.$$
-Because $\pi/3 + 2\pi/3 = \pi$, the sum $\Phi_\varepsilon$ is even on $\mathbb{R}/\pi\mathbb{Z}$ with Fourier series
+For (3), let $T_{\varepsilon, c}(u) := 2\max(0, 1 - \mathrm{dist}_{\mathbb{R}/\pi\mathbb{Z}}(u, c)/(2\varepsilon))$ and $\Phi_\varepsilon := T_{\varepsilon, \pi/2} + T_{\varepsilon, \pi/3} + T_{\varepsilon, 2\pi/3}$, so $0 \le \psi_\varepsilon \le \Phi_\varepsilon$, and $\psi_\varepsilon(u) = 1$ whenever $\mathrm{dist}_{\mathbb{R}/\pi\mathbb{Z}}(u, \{\pi/2, \pi/3, 2\pi/3\}) \le \varepsilon$ (since $T_{\varepsilon, c}(u) \ge 1$ for $\mathrm{dist}(u, c) \le \varepsilon$). Because $2\varepsilon < \pi/12$, the even continuous triangle function $T_{\varepsilon, 0}$ has Fourier cosine coefficients $\hat T_0 = \frac{4\varepsilon}{\pi}$ and $\hat T_m = \frac{\sin^2(2m\varepsilon)}{\pi \varepsilon m^2} \le \frac{1}{\pi \varepsilon m^2}$ ($m \ge 1$), which are $O(1/m^2)$ and hence absolutely summable, yielding the uniformly and absolutely convergent series
+$$T_{\varepsilon, 0}(u) = \hat T_0 + 2 \sum_{m=1}^\infty \hat T_m \cos(2mu).$$
+Shifting $u$ by $c \in \{\pi/2, \pi/3, 2\pi/3\}$ gives $T_{\varepsilon, c}(u) = T_{\varepsilon, 0}(u - c) = \hat T_0 + 2 \sum_{m=1}^\infty \hat T_m \cos(2m(u - c))$. While $T_{\varepsilon, \pi/3}$ and $T_{\varepsilon, 2\pi/3}$ are not individually even, $\cos(2m(u - \pi/3)) + \cos(2m(u - 2\pi/3)) = 2\cos(\frac{2\pi m}{3})\cos(2mu)$ (as $2\pi/3 \equiv -\pi/3 \pmod \pi$) and $\cos(2m(u - \pi/2)) = (-1)^m \cos(2mu)$, so the even combination $\Phi_\varepsilon$ has the uniformly and absolutely convergent Fourier cosine series
 $$\Phi_\varepsilon(u) = 3 \hat T_0 + 2 \sum_{m=1}^\infty \hat T_m \left((-1)^m + 2\cos\frac{2\pi m}{3}\right) \cos(2mu).$$
 Since $|\sin(a - b)| \le 1$, $\hat\nu_1 = 0$, and $\left|(-1)^m + 2\cos(2\pi m/3)\right| \le 3$, integrating against $d\nu(a) d\nu(b)$ gives
 $$Z_\nu \, \mathbb{E}_{\mathbb{P}_\nu}[\psi_\varepsilon(a - b)] \le \iint \Phi_\varepsilon(a - b) \, d\nu(a) d\nu(b) \le \frac{12\varepsilon}{\pi} + 6 \sum_{m=2}^\infty \frac{|\hat\nu_m|^2}{\pi \varepsilon m^2} \le \frac{12\varepsilon}{\pi} + \frac{9}{\pi \varepsilon} \eta_\nu.$$

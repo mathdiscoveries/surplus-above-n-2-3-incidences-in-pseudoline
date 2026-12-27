@@ -23,7 +23,7 @@ sources:
     location: "https://mathdiscoveries.org/results/surplus-above-n-2-3-incidences-in-pseudoline"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The companion paper presents the lower bound for the incidences and the pseudoline with many vertices. `small_mult` formalizes its main theorem, assuming `WiringTheorem`. `small_mult_wiring` proves the same bound for wiring diagrams with no hypothesis from the literature. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "Pseudoline arrangements"
     authors:
       - "Stefan Felsner"
@@ -49,9 +49,9 @@ sources:
     id: "https://arxiv.org/abs/1701.06266"
     type: paper
     location: "Theorem 9"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "A point on at least ⌈n/3⌉ + 1 of the spanned lines, for n points that do not all lie on one line. By duality this is the integer consequence for straight lines."
+    note: "A point on at least ⌈n/3⌉ + 1 of the spanned lines, for n points that do not all lie on one line. By duality this is the integer bound for n straight lines that do not all pass through one point, with no cap on the multiplicities. `small_mult` extends the integer bound to n ≥ 3 pseudolines, not all through one point, but only with at most δn of them through each point, and it assumes `WiringTheorem`. Its proof averages the incidence surplus over the pseudolines and does not use Han’s argument. Published/alternate record: doi:10.37236/6688."
   - title: "Spanned lines and Langer's inequality"
     authors:
       - "Frank de Zeeuw"
@@ -78,7 +78,7 @@ sources:
     location: "Theorems 8, 9 and 10"
     relationship: background
     author_endorsement: n/a
-    note: "For pseudolines that do not all pass through one point, a pseudoline with at least n/845 vertices when n is large. Linearly many pseudolines with linearly many vertices each if every multiplicity is at most a fixed fraction of n below n. Arrangements with multiplicities at most 3 and at most n/2 + O(1) vertices on each line."
+    note: "For pseudolines that do not all pass through one point, a pseudoline with at least n/845 vertices when n is large. Linearly many pseudolines with linearly many vertices each if every multiplicity is at most a fixed fraction of n below n. Arrangements with multiplicities at most 3 and at most n/2 + O(1) vertices on each line. Published/alternate record: doi:10.1007/s00454-023-00487-z."
   - title: "A Pseudoline Counterexample to the Strong Dirac Conjecture"
     authors:
       - "Ben D. Lund"
@@ -89,7 +89,7 @@ sources:
     location: "Theorem 3"
     relationship: background
     author_endorsement: n/a
-    note: "Arrangements of 18j + 7 pseudolines with at most 8j + 2 vertices on each."
+    note: "Arrangements of 18j + 7 pseudolines with at most 8j + 2 vertices on each. Published/alternate record: doi:10.37236/4015."
   - title: "A t_k Inequality for Arrangements of Pseudolines"
     authors:
       - "I. N. Shnurnikov"
@@ -127,7 +127,7 @@ sources:
     location: "Theorem 4"
     relationship: background
     author_endorsement: n/a
-    note: "At least n²/37 incidences in the plane when at most n/37 points are collinear."
+    note: "At least n²/37 incidences in the plane when at most n/37 points are collinear. Published/alternate record: doi:10.37236/3722."
   - title: "Hirzebruch-type inequalities viewed as tools in combinatorics"
     authors:
       - "Piotr Pokora"
@@ -136,7 +136,7 @@ sources:
     location: "The Electronic Journal of Combinatorics 28 (2021), P1.9, Theorems 3 and 40"
     relationship: background
     author_endorsement: n/a
-    note: "A survey of linear inequalities between the numbers of vertices of each multiplicity."
+    note: "A survey of linear inequalities between the numbers of vertices of each multiplicity. Published/alternate record: arXiv:1808.09167."
   - title: "Ordinary lines, point degrees, and matroid density"
     authors:
       - "Matthew E. Kroeker"
@@ -164,9 +164,9 @@ sources:
     id: "https://zbmath.org/0025.09105"
     type: paper
     location: "Deutsche Mathematik 5 (1941), 461–475"
-    relationship: independently-proves
+    relationship: adapts
     author_endorsement: n/a
-    note: "The written proof in sources/proof.md proves this inequality again, for pseudolines and from Euler’s formula, in its lemma “Melchior’s inequality for pseudoline arrangements”. It uses the lemma to bound the incidences by the numbers of double and triple vertices. The Lean proof does not use it. Only the reviews of the article were read, because the full text was not available. Pokora’s survey, listed separately, states the inequality under Melchior’s name."
+    note: "Lemma 6.1 of the written proof in sources/proof.md derives Melchior’s inequality t₂ ≥ 3 + ∑_{r ≥ 4} (r − 3)tᵣ from Euler’s formula, for n ≥ 3 pseudolines that do not all pass through one point, where tᵣ is the number of vertices of multiplicity r. The written proof uses the lemma to bound the incidences by the numbers of double and triple vertices. The Lean proof does not prove or use the inequality. In its place, `block_bound` and `le_sum_kernel` in `CellSum.lean` use m ≤ m(m − 1)/4 for each crossing of m ≥ 5 wires. Only the reviews of the article were read, because the full text was not available. Pokora’s survey, listed separately, states the inequality under Melchior’s name."
   - title: "A Miyaoka–Yau inequality for hyperplane arrangements in CP^n"
     authors:
       - "Martin de Borbon"
@@ -364,7 +364,7 @@ automation:
       tool_setup: "Lean checks the proofs and reports the axioms of the compared statements."
       prompting_notes: "The model wrote the statements, the proofs and the tests from the written claim and proof."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "The main theorem explicitly assumes the published theorem that every arrangement of pseudolines, not all through one point, is isomorphic to a wiring diagram. An arrangement is a family of distinct curves labelled by Fin n instead of a set. The Lean proof chooses δ directly and estimates one wiring diagram at a time, whereas the written proof passes to a limit of counterexamples."
