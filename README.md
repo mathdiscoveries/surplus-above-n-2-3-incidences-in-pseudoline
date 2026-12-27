@@ -48,35 +48,53 @@ The theorems give no numerical value for `δ`.
   conditions. For `WiringTheorem` it has an equivalent statement and a condition that would refute it.
 - `HelperTests.lean`: positive and negative tests for the public definitions that only the proofs use.
 - `Verify.lean`: prints the axioms of the compared theorems and of the library.
+- `sources/proof.md`: the first written proof, by contradiction and a limit. Its last section lists
+  the corrections made to it.
+- `sources/verify.py`: the checks of finite ingredients that `sources/proof.md` describes in its
+  Section 7. It needs NumPy and runs in about ten seconds. No proof depends on it.
 - `BARRIERS.md`: the status of each theorem and of the one external hypothesis.
 
 ## Prior Work and Antecedents
 
 - Stefan Felsner, Jacob E. Goodman, *[Pseudoline arrangements](https://www.csun.edu/~ctoth/Handbook/chap5.pdf)*, Handbook of Discrete and Computational Geometry, 3rd edition (2017), Chapter 5, Theorem 5.1.4. Every arrangement of pseudolines is isomorphic to a wiring diagram. The hypothesis `WiringTheorem` is this theorem for arrangements whose pseudolines do not all pass through one point.
 - Jacob E. Goodman, *[Proof of a conjecture of Burr, Grünbaum, and Sloane](https://www.sciencedirect.com/science/article/pii/0012365X80900965)*, Discrete Mathematics 32 (1980), 27–35. A duality principle for arrangements of pseudolines. The handbook chapter attributes the wiring diagram theorem to this paper. Only the abstract was read.
-- Zeye Han, *[A Note on Weak Dirac Conjecture](https://arxiv.org/abs/1701.06266)*, Theorem 9. A point on at least ⌈n/3⌉ + 1 of the spanned lines. By duality this is the integer consequence for straight lines.
+- Zeye Han, *[A Note on the Weak Dirac Conjecture](https://arxiv.org/abs/1701.06266)*, Theorem 9. A point on at least ⌈n/3⌉ + 1 of the spanned lines, for n points that do not all lie on one line. By duality this is the integer consequence for straight lines.
 - Frank de Zeeuw, *[Spanned lines and Langer's inequality](https://arxiv.org/abs/1802.08015)*, Theorem 1.1. At least n(n + 3)/3 incidences over the complex numbers when at most 2n/3 points are collinear. It applies to straight lines.
 - Adrian Langer, *[Logarithmic orbifold Euler numbers of surfaces with applications](https://arxiv.org/abs/math/0012180)*, Proposition 11.3.1. The lower bound n²/3 + n for the incidences of n complex projective lines with no point on more than 2n/3 of them.
-- Adrian Dumitrescu, *[The Dirac–Goodman–Pollack Conjecture](https://arxiv.org/abs/2204.06101)*, Theorems 8 and 9. Linearly many pseudolines with linearly many vertices each, and the constant 1/845 for one pseudoline.
+- Adrian Dumitrescu, *[The Dirac–Goodman–Pollack Conjecture](https://arxiv.org/abs/2204.06101)*, Theorems 8, 9 and 10. For pseudolines that do not all pass through one point, a pseudoline with at least n/845 vertices when n is large. Linearly many pseudolines with linearly many vertices each if every multiplicity is at most a fixed fraction of n below n. Arrangements with multiplicities at most 3 and at most n/2 + O(1) vertices on each line.
 - Ben D. Lund, George B. Purdy, Justin W. Smith, *[A Pseudoline Counterexample to the Strong Dirac Conjecture](https://arxiv.org/abs/1202.3110)*, Theorem 3. Arrangements of 18j + 7 pseudolines with at most 8j + 2 vertices on each.
-- I. N. Shnurnikov, *[A t_k Inequality for Arrangements of Pseudolines](https://doi.org/10.1007/s00454-015-9744-4)*, Discrete & Computational Geometry 55 (2016), 284–295, arXiv:1203.1296. A linear inequality between the numbers of vertices of each multiplicity.
-- Hoang-Ha Pham, Tien-Cuong Phi, *[A new progress on Weak Dirac conjecture](https://arxiv.org/abs/1607.08398)*, Main theorem 1. A point on at least n/26 + 2 spanned lines.
+- I. N. Shnurnikov, *[A t_k Inequality for Arrangements of Pseudolines](https://doi.org/10.1007/s00454-015-9744-4)*, Discrete & Computational Geometry 55 (2016), 284–295. A linear inequality between the numbers of vertices of each multiplicity. Only the abstract was read.
+- I. N. Shnurnikov, *[On the number of regions and multiplicities of vertices in plane arrangements](https://arxiv.org/abs/1203.1296)*, Theorem 3. The same inequality with proof, in Russian.
+- Hoang-Ha Pham, Tien-Cuong Phi, *[A new progress on Weak Dirac conjecture](https://arxiv.org/abs/1607.08398)*. A point on at least n/26 + 2 spanned lines, for n ≥ 5 points that do not all lie on one line. The theorem is printed without n ≥ 5, which its proof uses. It fails for the three corners of a triangle, where every point lies on two spanned lines.
 - Michael S. Payne, David R. Wood, *[Progress on Dirac's conjecture](https://arxiv.org/abs/1207.3594)*, Theorem 4. At least n²/37 incidences in the plane when at most n/37 points are collinear.
-- Piotr Pokora, *[Hirzebruch-type inequalities viewed as tools in combinatorics](https://arxiv.org/abs/1808.09167)*, Theorems 1.3 and 5.6. A survey of linear inequalities between the numbers of vertices of each multiplicity.
+- Piotr Pokora, *[Hirzebruch-type inequalities viewed as tools in combinatorics](https://doi.org/10.37236/8335)*, Electronic Journal of Combinatorics 28(1) (2021), P1.9, Theorems 3 and 40. A survey of linear inequalities between the numbers of vertices of each multiplicity.
 - Matthew E. Kroeker, Ben Lund, *[Ordinary lines, point degrees, and matroid density](https://arxiv.org/abs/2610.21415)*, Theorem 1.3. One point of large degree for complex point sets.
 - Rutger Campbell, Matthew E. Kroeker, Ben Lund, *[Characterizing real-representable matroids with large average hyperplane-size](https://arxiv.org/abs/2410.05513)*, Theorem 1.3. Average sizes of hyperplanes in real-representable matroids.
-- Eberhard Melchior, *[Über Vielseite der projektiven Ebene](https://zbmath.org/0025.09105)*, Deutsche Mathematik 5 (1941), 461–475. The source of Melchior’s inequality, which the written proof uses and the Lean proof does not need. Only the reviews were read.
-- Jürgen Richter-Gebert, Günter M. Ziegler, *[Zonotopal tilings and the Bohne–Dress theorem](https://science-to-touch.com/Articles/jrg/13_BohneDress.pdf)*, Theorem 1.7. The correspondence between zonotopal tilings and liftings of oriented matroids.
-- Omer Angel, Alexander E. Holroyd, Dan Romik, Bálint Virág, *[Random sorting networks](https://arxiv.org/abs/math/0609538)*, Theorem 1. The limit shape of uniformly random networks of adjacent swaps.
-- Duncan Dauvergne, *[The Archimedean limit of random sorting networks](https://arxiv.org/abs/1802.08934)*, Theorem 1. Trajectories in uniformly random sorting networks follow sine curves.
-- József Beck, *[On the lattice property of the plane and some problems of Dirac, Motzkin and Erdős in combinatorial geometry](https://www.researchwithrutgers.org/en/publications/on-the-lattice-property-of-the-plane-and-some-problems-of-dirac-m/)*, Combinatorica 3 (1983), 281–297. A point on at least c n spanned lines. Only the abstract was read.
-- Endre Szemerédi, William T. Trotter, *[Extremal problems in discrete geometry](https://trotter.math.gatech.edu/papers/38.pdf)*, Theorem 3. A point on more than c n spanned lines, from an upper bound for incidences.
-- Sandip Das, Siddani Bhaskara Rao, Uma kant Sahoo, *[Pseudoline arrangement graphs: degree sequences and eccentricities](https://arxiv.org/abs/2103.02283)*, Theorem 1. Vertex counts of simple arrangements in wiring diagrams.
+- Eberhard Melchior, *[Über Vielseite der projektiven Ebene](https://zbmath.org/0025.09105)*, Deutsche Mathematik 5 (1941), 461–475. The written proof in [`sources/proof.md`](sources/proof.md) proves this inequality again, for pseudolines and from Euler’s formula, in its lemma “Melchior’s inequality for pseudoline arrangements”. It uses the lemma to bound the incidences by the numbers of double and triple vertices. The Lean proof does not use it. Only the reviews of the article were read, because the full text was not available. Pokora’s survey, listed separately, states the inequality under Melchior’s name.
+- Martin de Borbon, Dmitri Panov, *[A Miyaoka–Yau inequality for hyperplane arrangements in CP^n](https://arxiv.org/abs/2411.09573)*, Journal of the London Mathematical Society 113(4) (2026), e70525, Theorem 7.39 and Conjecture 7.42. An inequality for matroids that are representable over the complex numbers. The authors conjecture it for arrangements of pseudolines that do not all pass through one point.
+- Jürgen Richter-Gebert, Günter M. Ziegler, *[Zonotopal tilings and the Bohne–Dress theorem](https://doi.org/10.1090/conm/178/01902)*, Theorem 1.7. The correspondence between zonotopal tilings and liftings of oriented matroids.
+- Omer Angel, Alexander E. Holroyd, Dan Romik, Bálint Virág, *[Random sorting networks](https://arxiv.org/abs/math/0609538)*, Theorem 1. The sequence of swap positions in a uniformly random sorting network is stationary, and the rescaled position of the first swap converges in distribution to a semicircle law.
+- Duncan Dauvergne, *[The Archimedean limit of random sorting networks](https://arxiv.org/abs/1802.08934)*, Theorem 1. With probability tending to 1, all rescaled trajectories in a uniformly random sorting network are uniformly close to sine curves with random amplitudes and phases.
+- József Beck, *[On the lattice property of the plane and some problems of Dirac, Motzkin and Erdős in combinatorial geometry](https://www.researchwithrutgers.org/en/publications/on-the-lattice-property-of-the-plane-and-some-problems-of-dirac-m/)*, Combinatorica 3 (1983), 281–297. A point on at least c n spanned lines, for n points that do not all lie on one line. Only the abstract was read.
+- Endre Szemerédi, William T. Trotter, *[Extremal problems in discrete geometry](https://doi.org/10.1007/BF02579194)*, Theorem 3. A point on more than c n spanned lines, for n points that do not all lie on one line, from an upper bound for incidences.
+- Sandip Das, Siddani Bhaskara Rao, Uma kant Sahoo, *[Pseudoline arrangement graphs: degree sequences and eccentricities](https://arxiv.org/abs/2103.02283)*, Theorem 1. The degree sequences of the plane graphs of simple arrangements, in which all vertices are double points.
 - Ben Green, Terence Tao, *[On sets defining few ordinary lines](https://arxiv.org/abs/1208.4714)*, Theorem 1.3. The orchard problem for large sets of real points.
-- Jonathan Lenchner, Rik Sengupta, *[In Search of Melchior's Ordinary Points](https://arxiv.org/abs/2608.24656)*, Theorem 5.4. At least three double points, also for pseudolines.
+- Jonathan Lenchner, Rik Sengupta, *[In Search of Melchior's Ordinary Points](https://arxiv.org/abs/2608.24656)*, Theorem 5.4. At least three double points for lines that do not all pass through one point, also for pseudolines.
 - Jürgen Bokowski, Piotr Pokora, *[On the Sylvester-Gallai and the orchard problem for pseudoline arrangements](https://arxiv.org/abs/1607.05864)*, Section 3 and Proposition 1.9. Small arrangements of pseudolines with many triple points.
 - Michel Hua, *[A bigon-free dichotomy for pseudoline arrangements, after a note of Grothendieck](https://hexagonmath.org/2611.00188v2)*, Abstract. Arrangements in which no two pseudolines bound a bigon. Only the abstract was read.
 - David Geis, *[Combinatorics of free and simplicial line arrangements](https://arxiv.org/abs/1809.09362)*, Page 12. Double points of pseudoline arrangements whose characteristic polynomials have only real roots.
+- Dickson Y. B. Annor, Michael S. Payne, *[A Note on the Number of Regions in a Line Arrangement](https://arxiv.org/abs/2205.09304)*, Abstract. At least n²/6 regions for n straight lines with at most 2n/3 through each point. No bound for the incidences. Only the abstract was read.
+- Martin de Borbon, *[Point-balanced arrangements in the real projective plane and the Hirzebruch property](https://arxiv.org/abs/2610.09826)*, Abstract. Arrangements of 3k straight lines with exactly k + 1 vertices on each line. No bound for other arrangements in the abstract. Only the abstract was read.
+- Ben Lund, *[Piercing spanned lines and hyperplanes](https://arxiv.org/abs/2610.25828)*, Abstract. A bound for the number of points whose spanned lines are all met by t other points. Only the abstract was read.
+- Rutger Campbell, Jim Geelen, Matthew E. Kroeker, *[Average plane-size in complex-representable matroids](https://doi.org/10.1007/s00493-025-00181-z)*, Combinatorica 45 (2025), article 53, Abstract. Upper bounds for average sizes of flats. The abstract gives no lower bound for incidences. Only the abstract was read.
+
+## Correction to the Search Log
+
+The search log [`sources/litsearch.md`](sources/litsearch.md) is kept as it was written. Row C6 quotes
+Main theorem 1 of Pham and Phi as printed, for all sets of n points that do not all lie on one line.
+The proof there uses n ≥ 5, and for n = 3 the bound fails. The three corners of a triangle lie on two
+spanned lines each, and 2 is less than 3/26 + 2. For n ≥ 4 the bound holds, because the theorem of
+Han listed above gives ⌈n/3⌉ + 1, which is then at least n/26 + 2.
 
 ## Verification
 
@@ -88,4 +106,4 @@ lake env lean PseudolineNOver3LowerBou/Verify.lean
 Companion archive page:
 https://mathdiscoveries.org/results/surplus-above-n-2-3-incidences-in-pseudoline
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.

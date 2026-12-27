@@ -43,7 +43,7 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "A duality principle for arrangements of pseudolines. The handbook chapter attributes the wiring diagram theorem to this paper. Only the abstract was read."
-  - title: "A Note on Weak Dirac Conjecture"
+  - title: "A Note on the Weak Dirac Conjecture"
     authors:
       - "Zeye Han"
     id: "https://arxiv.org/abs/1701.06266"
@@ -51,7 +51,7 @@ sources:
     location: "Theorem 9"
     relationship: background
     author_endorsement: n/a
-    note: "A point on at least ⌈n/3⌉ + 1 of the spanned lines. By duality this is the integer consequence for straight lines."
+    note: "A point on at least ⌈n/3⌉ + 1 of the spanned lines, for n points that do not all lie on one line. By duality this is the integer consequence for straight lines."
   - title: "Spanned lines and Langer's inequality"
     authors:
       - "Frank de Zeeuw"
@@ -75,10 +75,10 @@ sources:
       - "Adrian Dumitrescu"
     id: "https://arxiv.org/abs/2204.06101"
     type: paper
-    location: "Theorems 8 and 9"
+    location: "Theorems 8, 9 and 10"
     relationship: background
     author_endorsement: n/a
-    note: "Linearly many pseudolines with linearly many vertices each, and the constant 1/845 for one pseudoline."
+    note: "For pseudolines that do not all pass through one point, a pseudoline with at least n/845 vertices when n is large. Linearly many pseudolines with linearly many vertices each if every multiplicity is at most a fixed fraction of n below n. Arrangements with multiplicities at most 3 and at most n/2 + O(1) vertices on each line."
   - title: "A Pseudoline Counterexample to the Strong Dirac Conjecture"
     authors:
       - "Ben D. Lund"
@@ -95,20 +95,29 @@ sources:
       - "I. N. Shnurnikov"
     id: "https://doi.org/10.1007/s00454-015-9744-4"
     type: paper
-    location: "Discrete & Computational Geometry 55 (2016), 284–295, arXiv:1203.1296"
+    location: "Discrete & Computational Geometry 55 (2016), 284–295"
     relationship: background
     author_endorsement: n/a
-    note: "A linear inequality between the numbers of vertices of each multiplicity."
+    note: "A linear inequality between the numbers of vertices of each multiplicity. Only the abstract was read."
+  - title: "On the number of regions and multiplicities of vertices in plane arrangements"
+    authors:
+      - "I. N. Shnurnikov"
+    id: "https://arxiv.org/abs/1203.1296"
+    type: paper
+    location: "Theorem 3"
+    relationship: background
+    author_endorsement: n/a
+    note: "The same inequality with proof, in Russian."
   - title: "A new progress on Weak Dirac conjecture"
     authors:
       - "Hoang-Ha Pham"
       - "Tien-Cuong Phi"
     id: "https://arxiv.org/abs/1607.08398"
     type: paper
-    location: "Main theorem 1"
+    location: "arXiv:1607.08398"
     relationship: background
     author_endorsement: n/a
-    note: "A point on at least n/26 + 2 spanned lines."
+    note: "A point on at least n/26 + 2 spanned lines, for n ≥ 5 points that do not all lie on one line. The theorem is printed without n ≥ 5, which its proof uses. It fails for the three corners of a triangle, where every point lies on two spanned lines."
   - title: "Progress on Dirac's conjecture"
     authors:
       - "Michael S. Payne"
@@ -122,9 +131,9 @@ sources:
   - title: "Hirzebruch-type inequalities viewed as tools in combinatorics"
     authors:
       - "Piotr Pokora"
-    id: "https://arxiv.org/abs/1808.09167"
+    id: "https://doi.org/10.37236/8335"
     type: paper
-    location: "Theorems 1.3 and 5.6"
+    location: "The Electronic Journal of Combinatorics 28 (2021), P1.9, Theorems 3 and 40"
     relationship: background
     author_endorsement: n/a
     note: "A survey of linear inequalities between the numbers of vertices of each multiplicity."
@@ -155,16 +164,26 @@ sources:
     id: "https://zbmath.org/0025.09105"
     type: paper
     location: "Deutsche Mathematik 5 (1941), 461–475"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "The written proof in sources/proof.md proves this inequality again, for pseudolines and from Euler’s formula, in its lemma “Melchior’s inequality for pseudoline arrangements”. It uses the lemma to bound the incidences by the numbers of double and triple vertices. The Lean proof does not use it. Only the reviews of the article were read, because the full text was not available. Pokora’s survey, listed separately, states the inequality under Melchior’s name."
+  - title: "A Miyaoka–Yau inequality for hyperplane arrangements in CP^n"
+    authors:
+      - "Martin de Borbon"
+      - "Dmitri Panov"
+    id: "https://arxiv.org/abs/2411.09573"
+    type: paper
+    location: "Journal of the London Mathematical Society 113(4) (2026), e70525, Theorem 7.39 and Conjecture 7.42"
     relationship: background
     author_endorsement: n/a
-    note: "The source of Melchior’s inequality, which the written proof uses and the Lean proof does not need. Only the reviews were read."
+    note: "An inequality for matroids that are representable over the complex numbers. The authors conjecture it for arrangements of pseudolines that do not all pass through one point."
   - title: "Zonotopal tilings and the Bohne–Dress theorem"
     authors:
       - "Jürgen Richter-Gebert"
       - "Günter M. Ziegler"
-    id: "https://science-to-touch.com/Articles/jrg/13_BohneDress.pdf"
+    id: "https://doi.org/10.1090/conm/178/01902"
     type: paper
-    location: "Theorem 1.7"
+    location: "Contemporary Mathematics 178 (1994), 211–232, Theorem 1.7"
     relationship: background
     author_endorsement: n/a
     note: "The correspondence between zonotopal tilings and liftings of oriented matroids."
@@ -179,7 +198,7 @@ sources:
     location: "Theorem 1"
     relationship: background
     author_endorsement: n/a
-    note: "The limit shape of uniformly random networks of adjacent swaps."
+    note: "The sequence of swap positions in a uniformly random sorting network is stationary, and the rescaled position of the first swap converges in distribution to a semicircle law."
   - title: "The Archimedean limit of random sorting networks"
     authors:
       - "Duncan Dauvergne"
@@ -188,7 +207,7 @@ sources:
     location: "Theorem 1"
     relationship: background
     author_endorsement: n/a
-    note: "Trajectories in uniformly random sorting networks follow sine curves."
+    note: "With probability tending to 1, all rescaled trajectories in a uniformly random sorting network are uniformly close to sine curves with random amplitudes and phases."
   - title: "On the lattice property of the plane and some problems of Dirac, Motzkin and Erdős in combinatorial geometry"
     authors:
       - "József Beck"
@@ -197,17 +216,17 @@ sources:
     location: "Combinatorica 3 (1983), 281–297"
     relationship: background
     author_endorsement: n/a
-    note: "A point on at least c n spanned lines. Only the abstract was read."
+    note: "A point on at least c n spanned lines, for n points that do not all lie on one line. Only the abstract was read."
   - title: "Extremal problems in discrete geometry"
     authors:
       - "Endre Szemerédi"
       - "William T. Trotter"
-    id: "https://trotter.math.gatech.edu/papers/38.pdf"
+    id: "https://doi.org/10.1007/BF02579194"
     type: paper
-    location: "Theorem 3"
+    location: "Combinatorica 3 (1983), 381–392, Theorem 3"
     relationship: background
     author_endorsement: n/a
-    note: "A point on more than c n spanned lines, from an upper bound for incidences."
+    note: "A point on more than c n spanned lines, for n points that do not all lie on one line, from an upper bound for incidences."
   - title: "Pseudoline arrangement graphs: degree sequences and eccentricities"
     authors:
       - "Sandip Das"
@@ -218,7 +237,7 @@ sources:
     location: "Theorem 1"
     relationship: background
     author_endorsement: n/a
-    note: "Vertex counts of simple arrangements in wiring diagrams."
+    note: "The degree sequences of the plane graphs of simple arrangements, in which all vertices are double points."
   - title: "On sets defining few ordinary lines"
     authors:
       - "Ben Green"
@@ -238,7 +257,7 @@ sources:
     location: "Theorem 5.4"
     relationship: background
     author_endorsement: n/a
-    note: "At least three double points, also for pseudolines."
+    note: "At least three double points for lines that do not all pass through one point, also for pseudolines."
   - title: "On the Sylvester-Gallai and the orchard problem for pseudoline arrangements"
     authors:
       - "Jürgen Bokowski"
@@ -254,7 +273,7 @@ sources:
       - "Michel Hua"
     id: "https://hexagonmath.org/2611.00188v2"
     type: paper
-    location: "Abstract"
+    location: "Hexagon 2611.00188, version 2 (2026), Abstract"
     relationship: background
     author_endorsement: n/a
     note: "Arrangements in which no two pseudolines bound a bigon. Only the abstract was read."
@@ -267,6 +286,45 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Double points of pseudoline arrangements whose characteristic polynomials have only real roots."
+  - title: "A Note on the Number of Regions in a Line Arrangement"
+    authors:
+      - "Dickson Y. B. Annor"
+      - "Michael S. Payne"
+    id: "https://arxiv.org/abs/2205.09304"
+    type: paper
+    location: "Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "At least n²/6 regions for n straight lines with at most 2n/3 through each point. No bound for the incidences in the abstract. Only the abstract was read."
+  - title: "Point-balanced arrangements in the real projective plane and the Hirzebruch property"
+    authors:
+      - "Martin de Borbon"
+    id: "https://arxiv.org/abs/2610.09826"
+    type: paper
+    location: "Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "Arrangements of 3k straight lines with exactly k + 1 vertices on each line. No bound for other arrangements in the abstract. Only the abstract was read."
+  - title: "Piercing spanned lines and hyperplanes"
+    authors:
+      - "Ben Lund"
+    id: "https://arxiv.org/abs/2610.25828"
+    type: paper
+    location: "Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "A bound for the number of points whose spanned lines are all met by t other points. Only the abstract was read."
+  - title: "Average plane-size in complex-representable matroids"
+    authors:
+      - "Rutger Campbell"
+      - "Jim Geelen"
+      - "Matthew E. Kroeker"
+    id: "https://doi.org/10.1007/s00493-025-00181-z"
+    type: paper
+    location: "Combinatorica 45 (2025), article 53, Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "Upper bounds for average sizes of flats. The abstract gives no lower bound for incidences. Only the abstract was read."
 
 lean:
   version: "leanprover/lean4:v4.35.0"
