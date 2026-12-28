@@ -9,19 +9,21 @@ public import PseudolineNOver3LowerBou.Order
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Order.Interval.Finset.Fin
 
-/-! # Consistent orders of the vertices along the lines come from a wiring diagram
+/-! # Consistent orders of the vertices along `n > 0` lines come from a wiring diagram
 
 This file is the combinatorial half of `WiringIncidence` and uses no topology. Its input,
 `LocalSequences`, is finite data: vertices, the lines through each vertex, and for each line
 the order in which it meets its vertices. Every two lines share exactly one vertex, and the
-orders satisfy the three-line consistency condition. `LocalSequences.exists_wiringDiagram`
-builds a `WiringDiagram` whose crossings are the vertices, one crossing per vertex, with the
-same lines through each. The proof is a greedy sweep: repeatedly take a vertex that comes
+orders satisfy the three-line consistency condition. For a positive number of lines,
+`LocalSequences.exists_wiringDiagram` builds a `WiringDiagram` whose crossings are the
+vertices, one crossing per vertex, with the same lines through each. The proof is a greedy
+sweep: repeatedly take a vertex that comes
 first on every one of its lines among the vertices not yet swept, check that its lines run
 at consecutive heights, and reverse that block.
 
-`wiringIncidence_of_localSequences` then gives the statement inside `WiringIncidence` for an
-arrangement, as soon as the arrangement's vertices and curves are described by such data. -/
+`wiringIncidence_of_localSequences` then gives the statement inside `WiringIncidence` for a
+nonempty arrangement, as soon as the arrangement's vertices and curves are described by such
+data. -/
 
 public section
 
@@ -49,9 +51,10 @@ at least two curves by definition; two curves meet in exactly one point (`crossi
 curve that meets every pseudoline once and avoids every vertex (the line at infinity)
 cuts each pseudoline into an arc, and the order of the vertices along that arc, read from
 the end where the pseudolines are numbered, gives `rank`. Numbering the pseudolines by
-the order in which they leave that end gives the labels. The consistency condition is
-the statement about three curves proved there with Jordan and crosscut arguments. Nothing
-else is asked: no global order of the vertices, and no planarity of the data itself. -/
+the order in which they leave that end gives the labels. The three-line consistency
+condition follows in `Sequences.lean` from separation by the lifted curves, using
+`IsHemiArc.lt_iff` and `IsSymLoop.side_iff`. Nothing else is asked: no global order of the
+vertices, and no planarity of the data itself. -/
 structure LocalSequences (n : ℕ) where
   /-- The number of vertices. -/
   m : ℕ
@@ -929,9 +932,9 @@ private theorem vtx_injective : Function.Injective L.vtx := by
   · exact hst
   · exact absurd h.symm (key t s hst)
 
-/-- Consistent orders of the vertices along the lines come from a wiring diagram: there is a
-wiring diagram whose crossings correspond one to one to the vertices, each crossing taking
-the wires numbered by the lines of its vertex. -/
+/-- For `0 < n`, consistent orders of the vertices along the lines come from a wiring diagram:
+there is a wiring diagram whose crossings correspond one to one to the vertices, each crossing
+taking the wires numbered by the lines of its vertex. -/
 theorem exists_wiringDiagram (hn : 0 < n) :
     ∃ (W : WiringDiagram n) (f : Fin W.len ≃ Fin L.m),
       ∀ (s : Fin W.len) (i : Fin n), i ∈ W.block s ↔ i ∈ L.lines (f s) :=
@@ -940,9 +943,10 @@ theorem exists_wiringDiagram (hn : 0 < n) :
 
 end LocalSequences
 
-/-- The combinatorial side of `WiringIncidence` for one arrangement: if the curves of `A` and
-some injectively placed points are described by consistent orders `L`, with pseudoline `i`
-numbered `σ i` in `L`, then `A` satisfies the statement inside `WiringIncidence`. -/
+/-- The combinatorial side of `WiringIncidence` for one arrangement: if `0 < n` and the
+curves of `A` and some injectively placed points are described by consistent orders `L`, with
+pseudoline `i` numbered `σ i` in `L`, then `A` satisfies the statement inside
+`WiringIncidence`. -/
 theorem wiringIncidence_of_localSequences {n : ℕ} (hn : 0 < n) (A : PseudolineArrangement n)
     (L : LocalSequences n) (σ : Equiv.Perm (Fin n)) (pt : Fin L.m → RP2)
     (hpt : Function.Injective pt) (hon : ∀ u i, σ i ∈ L.lines u → pt u ∈ A.curve i) :

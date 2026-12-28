@@ -145,8 +145,9 @@ def incidences : ℕ := ∑ s ∈ Finset.range W.len, W.mult s
 def crossingsOn (i : Fin n) : ℕ :=
   ((Finset.range W.len).filter fun s => W.lo s ≤ W.pos s i ∧ W.pos s i ≤ W.hi s).card
 
-/-- The drawing of wire `i` over `-1 ≤ x ≤ 1`. The interval is cut into `len` equal
-parts, one for each crossing, and the wire is linear on each part. It is horizontal
+/-- The drawing of wire `i` over `-1 ≤ x ≤ 1`. For `len = 0` the wire is
+horizontal throughout. Otherwise the interval is cut into `len` equal parts, one for
+each crossing, and the wire is linear on each part. It is horizontal
 there unless it takes part in the crossing, and the wires taking part all pass
 through the middle of the reversed block. -/
 noncomputable def height (i : Fin n) (x : ℝ) : ℝ :=

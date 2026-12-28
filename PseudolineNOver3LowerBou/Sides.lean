@@ -20,8 +20,8 @@ the first is everything and the second is empty.
 So every connected set off `C` lies on one side of it. That is all the topology that step 5
 needs:
 
-* a half-turn of a symmetric loop that meets `C` only at its two ends stays on one side of `C`
-  (`IsSymLoop.side_iff`);
+* the interior of a half-turn of a symmetric loop meeting `C` only at its two ends stays on one
+  side of `C` (`IsSymLoop.side_iff`);
 * the half of the lift of another pseudoline that lies in a hemisphere `H` of a line at
   infinity is an arc `h` from a point `a` to `-a` (`IsSymLoop.exists_isHemiArc`), and when it
   meets `C` once, at `x`, its points before `x` are on the side of `a` and its points after
@@ -254,8 +254,7 @@ theorem exists_half_param (hf : IsSymLoop f) {v : S2} (hv : v ∈ f '' Icc 0 1) 
       rw [sub_add_cancel] at this
       rw [this, proj_neg]
 
-/-- A half-turn of the loop that starts at a parameter `tk` where it meets `C` misses `C`
-when the loop meets `C` only at `f tk` and `-f tk`. -/
+/-- The loop misses `C` for `tk < t < tk + 1/2` if it meets `C` only at `f tk` and `-f tk`. -/
 theorem notMem_of_meet (hf : IsSymLoop f) {C : Set S2} {tk : ℝ}
     (htk : tk ∈ Ico (0 : ℝ) (1 / 2))
     (hmeet : ∀ t ∈ Ico (0 : ℝ) 1, f t ∈ C → f t = f tk ∨ f t = -f tk)
@@ -269,7 +268,8 @@ theorem notMem_of_meet (hf : IsSymLoop f) {C : Set S2} {tk : ℝ}
     have := hf.injOn ht1 ⟨by linarith [htk.1], by linarith [htk.2]⟩ h
     linarith [ht.2]
 
-/-- Such a half-turn stays on one side of `C`. -/
+/-- If the loop meets `C` only at `f tk` and `-f tk`, the open half-turn `tk < t < tk + 1/2`
+stays on one side of `C`. -/
 theorem side_iff (hf : IsSymLoop f) {C P : Set S2} (hs : IsSides C P) {tk : ℝ}
     (htk : tk ∈ Ico (0 : ℝ) (1 / 2))
     (hmeet : ∀ t ∈ Ico (0 : ℝ) 1, f t ∈ C → f t = f tk ∨ f t = -f tk)

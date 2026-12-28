@@ -132,7 +132,8 @@ theorem block_unique {i l : Fin n} (h : i ≠ l) {s t : ℕ} (hs : s < W.len) (h
   simp only [h1, h2, h3, h4, and_self, ite_true] at h6
   norm_num at h6
 
-/-- Summing over the ordered pairs of wires at every crossing gives every ordered pair once. -/
+/-- Summing over ordered pairs of distinct wires at each crossing counts every ordered pair of
+distinct wires once. -/
 theorem sum_offDiag_block (f : Fin n × Fin n → ℝ) :
     ∑ s ∈ Finset.range W.len, ∑ x ∈ (W.block s).offDiag, f x
       = ∑ x ∈ (Finset.univ : Finset (Fin n)).offDiag, f x := by

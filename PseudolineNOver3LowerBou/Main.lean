@@ -15,7 +15,7 @@ public import PseudolineNOver3LowerBou.OneStep
 The compared theorem `small_mult` lives here rather than in `Transfer.lean`, because its proof
 without `WiringTheorem` uses this library, which itself imports `Transfer.lean`.
 
-The route: a line at infinity for every arrangement (`LineAtInfinityExists`) gives
+The route: a line at infinity for every nonempty arrangement (`LineAtInfinityExists`) gives
 `WiringIncidence` (`wiringIncidence_of_lineAtInfinity`, `Sequences.lean`), and `WiringIncidence`
 gives the bound (`small_mult_of_incidence`, `Transfer.lean`). `LineAtInfinityExists` is
 `lineAtInfinityTheorem` (`OneStep.lean`) restated, so `small_mult_unconditional` needs no
@@ -36,7 +36,7 @@ theorem lineAtInfinityExists : LineAtInfinityExists := by
   exact ⟨⟨L, hL, hv, hm⟩⟩
 
 /-- The surplus above `n ^ 2 / 3` for pseudoline arrangements of small multiplicity, assuming
-only that every arrangement has a line at infinity. -/
+only that every nonempty arrangement has a line at infinity. -/
 theorem small_mult_of_lineAtInfinity (h : LineAtInfinityExists) :
     ∃ δ : ℝ, 0 < δ ∧ δ < 1 ∧ ∀ (n : ℕ) (A : PseudolineArrangement n),
       3 ≤ n → ¬ A.IsPencil → (A.maxMult : ℝ) ≤ δ * n →
