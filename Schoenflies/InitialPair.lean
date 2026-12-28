@@ -84,7 +84,8 @@ restatement of anything proved here.
 * `Schoenflies.InitialData.isCrosscut`, `.isCutPair`, `.source_cells_cover`,
   `.source_cell_isComponent`, `.source_closure_cell_inter` and their target counterparts —
   `thm:general-crosscut` applied on each side: the two abstract 2-cells are realized by the two
-  sides of the crosscut, labelled by which arc of the outer cycle their closure meets.
+  sides of the crosscut, each labelled by the arc equal to the intersection of its closure
+  with the outer cycle.
 * `Schoenflies.InitialData.exists_initialData`, `Schoenflies.initial_pair` —
   `prop:initial-pair`.
 -/

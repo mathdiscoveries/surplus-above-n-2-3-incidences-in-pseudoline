@@ -42,4 +42,6 @@ And because a `module` file does not unfold Mathlib's `Graph.deleteVerts`:
   is used.
 Each of these ten files says so in its header too. The module comment in
 `JordanClosed.lean` also corrects the reference to the first sentence of
-`thm:general-crosscut`. Nothing else is changed.
+`thm:general-crosscut`. Comments in `InitialPair.lean` and `JordanClosed.lean`
+clarify how the boundary arcs label the two sides of a crosscut.
+Nothing else is changed.

@@ -34,8 +34,8 @@ theorem frontier_openSquare : frontier (Plane.openSquare 0 1) = modelCurve := by
   rw [← inside_modelCurve]
   exact (jordan_curve_theorem isJordanCurve_modelCurve).frontier_inside
 
-/-- The frontier of an open bounded convex set of the plane is a Jordan curve, and the set is its
-inside. -/
+/-- The frontier of a nonempty open bounded convex set of the plane is a Jordan curve, and the
+set is its interior domain. -/
 theorem convex_jordan {E : Set Plane} (hEo : IsOpen E) (hEc : Convex ℝ E) (hEb : IsBounded E)
     (hEn : E.Nonempty) : IsJordanCurve (frontier E) ∧ inside (frontier E) = E := by
   have hS := jordan_curve_theorem isJordanCurve_modelCurve
@@ -123,7 +123,8 @@ theorem exists_homeomorph_crosscut_prod {D A B : Set (ℝ × ℝ)} {p q : ℝ ×
 
 /-! ## Lines through the origin -/
 
-/-- `crL d z` is the cross product of `d` and `z`; it vanishes exactly on the line `ℝ d`. -/
+/-- `crL d z` is the planar cross product. For `d ≠ 0` its zero set is the line `ℝ d`.
+For `d = 0` it vanishes everywhere. -/
 noncomputable def crL (d : ℝ × ℝ) : (ℝ × ℝ) →L[ℝ] ℝ :=
   d.1 • ContinuousLinearMap.snd ℝ ℝ ℝ - d.2 • ContinuousLinearMap.fst ℝ ℝ ℝ
 

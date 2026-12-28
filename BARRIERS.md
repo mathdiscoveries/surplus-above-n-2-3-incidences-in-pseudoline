@@ -82,7 +82,10 @@ related works.
   rich vertices, to show δ ≤ 1/6. That corollary is not one of the five compared theorems, and it is
   not proved in Lean.
 - **The defect at small crossings.** De Borbon, *Point-balanced arrangements in the real projective
-  plane and the Hirzebruch property*, Proposition 3.1 and Lemma 4.1: for straight lines, an identity
-  between the number of incidences and the squared sums of e^(2iθ) at the vertices, and the cases of
-  two, three and four distinct directions with sum zero. `Kernel.lean` treats the same sums, also for
+  plane and the Hirzebruch property*, gives an identity for n nonconcurrent straight lines in the
+  real projective plane. In Proposition 3.1 the sum of |∑ e^(2iθ)|² over all vertices equals
+  I − n(n + 3)/3 + 2‖M − (n/3)Id‖², where θ ranges over the line directions at each vertex,
+  M is the sum of the orthogonal projections onto the lines spanned by the unit normals and
+  ‖·‖ is the Frobenius norm. Lemma 4.1 treats the cases of two, three and four distinct
+  directions with sum zero. `Kernel.lean` treats the same sums, also for
   equal directions, and uses them to change the kernel. That paper proves no surplus of order n².

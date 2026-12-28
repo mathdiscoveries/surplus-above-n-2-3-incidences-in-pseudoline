@@ -82,7 +82,8 @@ theorem dot_smul (a v : Fin 3 → ℝ) (c : ℝ) : dot a (c • v) = c * dot a v
 @[fun_prop] theorem continuous_dot (a : Fin 3 → ℝ) : Continuous (dot a) := by
   unfold dot; fun_prop
 
-/-- The straight line with normal vector `a`. -/
+/-- The projective zero set of the form with coefficients `a`. It is a line for `a ≠ 0` and
+the entire plane for `a = 0`. -/
 @[expose] def line (a : Fin 3 → ℝ) : Set RP2 := {p | ∃ v, Represents v p ∧ dot a v = 0}
 
 theorem mem_line {a v : Fin 3 → ℝ} {p : RP2} (h : Represents v p) :

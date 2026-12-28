@@ -533,7 +533,7 @@ theorem lineAtInfinity_of_tame_of_plane (h₁ : PseudolineTame) (h₂ : PlaneSta
 
 /-! ## The planar statement, one curve at a time -/
 
-/-- The line through the origin in the direction `d`. -/
+/-- The span of `d`, a line through the origin when `d ≠ 0` and the singleton `{0}` otherwise. -/
 @[expose] def dirLine (d : ℝ × ℝ) : Set (ℝ × ℝ) := {z | ∃ t : ℝ, z = t • d}
 
 /-- **One curve at a time.** Finitely many curves `L i` (at least one) that are straight lines

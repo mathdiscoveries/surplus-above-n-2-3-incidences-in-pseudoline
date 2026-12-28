@@ -251,8 +251,8 @@ theorem linesOf_exists_lineAtInfinity {n : ℕ} (s t : Fin n → ℝ) (hs : Func
 
 /-! ## The projective plane is Hausdorff -/
 
-/-- The squared sine of the angle between `v` and `u`, times `dot u u`; it does not change when
-`v` is scaled. -/
+/-- For nonzero vectors `v` and `u` this is the squared sine of their angle times `dot u u`.
+It is invariant under nonzero rescaling of `v`. -/
 private noncomputable def sine2 (u v : Fin 3 → ℝ) : ℝ := dot (cross v u) (cross v u) / dot v v
 
 private theorem sine2_smul (u v : Fin 3 → ℝ) {c : ℝ} (hc : c ≠ 0) :
@@ -728,8 +728,8 @@ theorem lineAtInfinity_of_tame (h₁ : PseudolineTame) (h₂ : StandardLineAtInf
 /-! ## Height above the line `z = 0`
 
 `height p = z² / (x² + y² + z²)` for `p = [x : y : z]` vanishes exactly on the line `z = 0`.
-A compact set meets the line `z = 0` only inside an open set `U` stays a positive height above
-the line outside `U`; this is how the pseudolines are kept away from the push-off of the line
+If a compact set meets the line `z = 0` only inside an open set `U`, its height outside `U` is
+bounded below by a positive constant. This keeps the pseudolines away from the push-off of the line
 `z = 0` between its vertices. -/
 
 private theorem height_smul (v : Fin 3 → ℝ) {c : ℝ} (hc : c ≠ 0) :
@@ -767,7 +767,8 @@ theorem height_eq_zero_iff {p : RP2} : height p = 0 ↔ p ∈ lineZ := by
   rw [height, div_eq_zero_iff, or_iff_left hd, pow_eq_zero_iff two_ne_zero, lineZ, mem_line hv]
   simp [dot]
 
-/-- **Away from its vertices on the line `z = 0`, a compact set stays at a positive height.** -/
+/-- **Outside any open neighbourhood of its intersection with `z = 0`, a compact set stays at
+a uniformly positive height.** -/
 theorem IsCompact.exists_height_le {K U : Set RP2} (hK : IsCompact K) (hU : IsOpen U)
     (hKU : K ∩ lineZ ⊆ U) : ∃ δ > 0, ∀ q ∈ K, q ∉ U → δ ≤ height q := by
   have hc : IsCompact (K ∩ Uᶜ) := hK.inter_right hU.isClosed_compl

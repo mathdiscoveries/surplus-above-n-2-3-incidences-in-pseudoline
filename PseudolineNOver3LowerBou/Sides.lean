@@ -25,8 +25,8 @@ needs:
 * the half of the lift of another pseudoline that lies in a hemisphere `H` of a line at
   infinity is an arc `h` from a point `a` to `-a` (`IsSymLoop.exists_isHemiArc`), and when it
   meets `C` once, at `x`, its points before `x` are on the side of `a` and its points after
-  `x` are on the other side (`IsHemiArc.lt_iff`), because the rest of the loop, `-h`, joins the
-  part after `x` to `a` on the antipodal side.
+  `x` are on the other side (`IsHemiArc.lt_iff`), because the antipodal image of the portion
+  strictly after `x` is connected, misses `C` and contains `a`.
 
 No crossing chart is used. -/
 
@@ -457,8 +457,9 @@ namespace IsHemiArc
 
 variable {g h : ℝ → S2} {a : S2} {H Ck P : Set S2}
 
-/-- **Before and after a crossing.** Let the arc `h` of the loop `g` through the hemisphere `H`
-meet the symmetric set `Ck` (with sides `P`, `-P`) only at a point `x` of `H` and at `-x`.
+/-- **Before and after a crossing.** Suppose every point where the loop `g` meets the symmetric
+set `Ck` (with sides `P`, `-P`) is `x` or `-x`. Its arc `h` through the hemisphere `H` meets
+`Ck` only at `x ∈ H`.
 Then a point of the arc off `Ck` comes before `x` exactly when it is on the same side of `Ck`
 as the start `a` of the arc. -/
 theorem lt_iff (hh : IsHemiArc g h a H) (hsk : IsSides Ck P) (hCkn : -Ck = Ck)

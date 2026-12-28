@@ -73,7 +73,8 @@ theorem jordan_curve_theorem {C : Set Plane} (hC : IsJordanCurve C) : IsSeparati
 
 /-- **`thm:general-crosscut`, first sentence.** A polygonal crosscut of a Jordan domain cuts it
 into exactly two components, the interiors of the two curves the crosscut makes with the two
-arcs of `C`. The two sides are labelled by which arc of `C` their closure meets. -/
+arcs of `C`. Each side is labelled by the arc equal to the intersection of its closure with
+`C`. -/
 theorem crosscut_theorem {C P A₁ A₂ : Set Plane} {p q : Plane}
     (h : IsCrosscut C P p q) (hcut : IsCutPair C p q A₁ A₂) :
     inside C \ P = inside (A₁ ∪ P) ∪ inside (A₂ ∪ P) ∧

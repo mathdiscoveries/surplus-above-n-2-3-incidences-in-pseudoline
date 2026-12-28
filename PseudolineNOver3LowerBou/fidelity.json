@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "sources_sha256": "fee3ad7ed3a6b8234f231c568279a62413bbfcee47e44911d3539f22da69b2cc",
+  "sources_sha256": "02ab6a29bddbbec8787ad46f1c81f9b0982bbaa05bcced929d01490745f8d96f",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
@@ -127,5 +127,6 @@
     }
   ],
   "external_hypotheses": [],
-  "open_problems": []
+  "open_problems": [],
+  "shipped_source_files": 36
 }
