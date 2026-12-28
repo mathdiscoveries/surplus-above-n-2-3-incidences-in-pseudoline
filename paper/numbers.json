@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "langer",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sizes",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "area",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "negative",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "integral",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "margin",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "known_inequalities",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plane",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "quad_incidences": {
+      "auxiliary": false,
+      "key": "quad_incidences",
+      "note": "Incidences of the six lines through four points",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    }
+  }
+}
