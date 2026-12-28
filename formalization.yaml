@@ -18,12 +18,12 @@ sources:
   - title: "A Uniform Surplus Above n^2/3 Incidences for Low-Multiplicity Pseudoline Arrangements"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/surplus-above-n-2-3-incidences-in-pseudoline"
+    id: "https://doi.org/10.5281/zenodo.25715564"
     type: paper
-    location: "https://mathdiscoveries.org/results/surplus-above-n-2-3-incidences-in-pseudoline"
+    location: "https://doi.org/10.5281/zenodo.25715564"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper presents the lower bound for the incidences and the pseudoline with many vertices. `small_mult` formalizes its main theorem with no hypothesis from the literature. `small_mult_wiring` proves the same bound for wiring diagrams with no hypothesis from the literature. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The companion paper presents the lower bound for the incidences and the pseudoline with many vertices. `small_mult` formalizes its main theorem with no hypothesis from the literature. `small_mult_wiring` proves the same bound for wiring diagrams with no hypothesis from the literature. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/surplus-above-n-2-3-incidences-in-pseudoline."
   - title: "schoenflies-lean"
     authors:
       - "Álvaro Begué"
