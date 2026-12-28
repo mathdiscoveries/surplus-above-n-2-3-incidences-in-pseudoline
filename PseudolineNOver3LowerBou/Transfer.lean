@@ -77,28 +77,40 @@ private theorem exists_nodes {n : ℕ} (W : WiringDiagram n) : ∃ v : ℕ → R
       exact_mod_cast (by linarith : (s : ℝ) = t)
     · exact absurd h4.2.2 h1.ne
 
-/-- Assuming `WiringTheorem`, every arrangement that is not a pencil has the same total and
+/-- The part of `WiringTheorem` that the incidence counts use. Every arrangement that is not a
+pencil has a wiring diagram `W`, a numbering `σ` of the pseudolines in the order of the wires and
+distinct points `v s`, one for each crossing `s` of `W`, such that every pseudoline whose wire takes
+part in crossing `s` passes through `v s`. No homeomorphism is asked for. -/
+@[expose] def WiringIncidence : Prop :=
+  ∀ (n : ℕ) (A : PseudolineArrangement n), ¬ A.IsPencil →
+    ∃ (W : WiringDiagram n) (σ : Equiv.Perm (Fin n)) (v : ℕ → RP2),
+      (∀ s < W.len, ∀ i, σ i ∈ W.block s → v s ∈ A.curve i) ∧
+        ∀ s < W.len, ∀ t < W.len, v s = v t → s = t
+
+/-- `WiringTheorem` gives `WiringIncidence`: the homeomorphism carries the middle points of the
+crossings of the wires back to the arrangement. -/
+theorem wiringIncidence_of_wiringTheorem (h : WiringTheorem) : WiringIncidence := by
+  intro n A hA
+  obtain ⟨W, σ, e, he⟩ := h n A hA
+  obtain ⟨u, hu, huinj⟩ := exists_nodes W
+  refine ⟨W, σ, fun s => e.symm (u s), fun s hs i hi => ?_,
+    fun s hs t ht hst => huinj s hs t ht (e.symm.injective hst)⟩
+  have : e (e.symm (u s)) ∈ W.wire (σ i) := by simpa using hu s hs _ hi
+  rw [← he i] at this
+  exact (e.injective.mem_set_image).1 this
+
+/-- Assuming `WiringIncidence`, every arrangement that is not a pencil has the same total and
 per-curve incidence counts as a suitably labelled wiring diagram, and no crossing of the diagram has
 more wires than the largest multiplicity of the arrangement. -/
-theorem exists_wiring (h : WiringTheorem) {n : ℕ} (A : PseudolineArrangement n)
+theorem exists_wiring_of_incidence (h : WiringIncidence) {n : ℕ} (A : PseudolineArrangement n)
     (hA : ¬ A.IsPencil) : ∃ (W : WiringDiagram n) (σ : Equiv.Perm (Fin n)),
       A.incidences = W.incidences ∧ (∀ l, A.vertsOn l = W.crossingsOn (σ l)) ∧
         ∀ s < W.len, W.mult s ≤ A.maxMult := by
   classical
-  obtain ⟨W, σ, e, he⟩ := h n A hA
-  obtain ⟨u, hu, huinj⟩ := exists_nodes W
-  have hmem : ∀ p i, p ∈ A.curve i ↔ e p ∈ W.wire (σ i) := by
-    intro p i
-    rw [← he i]
-    exact (e.injective.mem_set_image).symm
-  let v : ℕ → RP2 := fun s => e.symm (u s)
-  have hv : ∀ s < W.len, ∀ i, σ i ∈ W.block s → v s ∈ A.curve i := by
-    intro s hs i hi
-    rw [hmem]
-    simpa [v] using hu s hs _ hi
+  obtain ⟨W, σ, v, hv, hvinj'⟩ := h n A hA
   have hvinj : Set.InjOn v (range W.len : Finset ℕ) := by
     intro s hs t ht hst
-    exact huinj s (mem_range.1 hs) t (mem_range.1 ht) (e.symm.injective hst)
+    exact hvinj' s (mem_range.1 hs) t (mem_range.1 ht) hst
   have uniq : ∀ i j, i ≠ j → ∀ p ∈ A.curve i, p ∈ A.curve j →
       ∃ s < W.len, σ i ∈ W.block s ∧ σ j ∈ W.block s ∧ p = v s := by
     intro i j hij p hi hj
@@ -166,19 +178,38 @@ theorem exists_wiring (h : WiringTheorem) {n : ℕ} (A : PseudolineArrangement n
     rw [hvert]
     exact ⟨s, mem_coe.2 (mem_range.2 hs), rfl⟩
 
-/-- The surplus above `n ^ 2 / 3` for pseudoline arrangements of small multiplicity. -/
-theorem small_mult (h : WiringTheorem) :
+/-- Assuming `WiringTheorem`, every arrangement that is not a pencil has the same total and
+per-curve incidence counts as a suitably labelled wiring diagram, and no crossing of the diagram has
+more wires than the largest multiplicity of the arrangement. -/
+theorem exists_wiring (h : WiringTheorem) {n : ℕ} (A : PseudolineArrangement n)
+    (hA : ¬ A.IsPencil) : ∃ (W : WiringDiagram n) (σ : Equiv.Perm (Fin n)),
+      A.incidences = W.incidences ∧ (∀ l, A.vertsOn l = W.crossingsOn (σ l)) ∧
+        ∀ s < W.len, W.mult s ≤ A.maxMult :=
+  exists_wiring_of_incidence (wiringIncidence_of_wiringTheorem h) A hA
+
+/-- The surplus above `n ^ 2 / 3` for pseudoline arrangements of small multiplicity, assuming only
+`WiringIncidence`. -/
+theorem small_mult_of_incidence (h : WiringIncidence) :
     ∃ δ : ℝ, 0 < δ ∧ δ < 1 ∧ ∀ (n : ℕ) (A : PseudolineArrangement n),
       3 ≤ n → ¬ A.IsPencil → (A.maxMult : ℝ) ≤ δ * n →
         (1 / 3 + δ) * (n : ℝ) ^ 2 < A.incidences ∧
         ∃ l, (1 / 3 + δ) * (n : ℝ) < A.vertsOn l ∧ ⌈(n : ℚ) / 3⌉₊ + 1 ≤ A.vertsOn l := by
   obtain ⟨δ, h0, h1, hδ⟩ := small_mult_wiring
   refine ⟨δ, h0, h1, fun n A hn hA hm => ?_⟩
-  obtain ⟨W, σ, hI, hl, hM⟩ := exists_wiring h A hA
+  obtain ⟨W, σ, hI, hl, hM⟩ := exists_wiring_of_incidence h A hA
   obtain ⟨k1, i, k2, k3⟩ := hδ n W hn fun s hs =>
     le_trans (by exact_mod_cast hM s hs) hm
   refine ⟨by rw [hI]; exact k1, σ.symm i, ?_⟩
   rw [hl, Equiv.apply_symm_apply]
   exact ⟨k2, k3⟩
+
+/-- The surplus above `n ^ 2 / 3` for pseudoline arrangements of small multiplicity, assuming the
+published `WiringTheorem`. The compared `small_mult` is proved in `PseudolineNOver3LowerBou/Main.lean`. -/
+theorem small_mult_of_wiringTheorem (h : WiringTheorem) :
+    ∃ δ : ℝ, 0 < δ ∧ δ < 1 ∧ ∀ (n : ℕ) (A : PseudolineArrangement n),
+      3 ≤ n → ¬ A.IsPencil → (A.maxMult : ℝ) ≤ δ * n →
+        (1 / 3 + δ) * (n : ℝ) ^ 2 < A.incidences ∧
+        ∃ l, (1 / 3 + δ) * (n : ℝ) < A.vertsOn l ∧ ⌈(n : ℚ) / 3⌉₊ + 1 ≤ A.vertsOn l :=
+  small_mult_of_incidence (wiringIncidence_of_wiringTheorem h)
 
 end PseudolineNOver3LowerBou

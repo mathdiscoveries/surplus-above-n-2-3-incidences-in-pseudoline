@@ -16,7 +16,7 @@ import Mathlib.Tactic.Ring
 
 /-! # Tests of the public definitions that only the proofs use
 
-Each public definition that only the proofs use has a positive and a negative test. The definitions
+These tests cover auxiliary definitions for the wiring bound and the examples. The definitions
 of the statement are tested in `Sanity.lean`. -/
 
 public section

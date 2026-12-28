@@ -1,25 +1,25 @@
 {
   "schema_version": 2,
-  "target": "PseudolineNOver3LowerBou",
   "discipline": "pure-math",
-  "sources_sha256": "9beb407cff104e0c623a5d28161a980b85008804133c9ce7dae5d1be0157d333",
+  "sources_sha256": "fee3ad7ed3a6b8234f231c568279a62413bbfcee47e44911d3539f22da69b2cc",
+  "verdict": "PASS",
+  "blocking_reds": 0,
   "scope": {
-    "axiom_reports": 226,
-    "specification_definitions": 30,
+    "axiom_reports": 4802,
+    "specification_definitions": 24,
     "compared_theorems": 5,
-    "supporting": 221,
-    "note": "Verify.lean has 226 distinct #print axioms queries for 5 compared results and 221 supporting theorems, including 58 HelperTests. The comparator separately checks 30 specification definitions. The packet presents 21 definitions including the topology instance. The receipt also records 60 sanity theorems separately. Definitions and private helpers need not have standalone axiom reports."
+    "supporting": 4797,
+    "note": "PseudolineNOver3LowerBou/Verify.lean runs standalone #print axioms on 4,802 declarations: the 5 compared theorems from Challenge.lean and 4,797 supporting theorems and lemmas across PseudolineNOver3LowerBou (544 supporting, including 62 Sanity tests and 58 HelperTests), Graph (624), and the bundled Schoenflies port (3,629). Every queried declaration uses only standard Lean axioms (propext, Classical.choice, Quot.sound). Definitions, structures, instances (1,231 custom definitions in the trusted definition surface, of which 24 specification definitions are checked by the comparator alongside the 5 compared theorems), and private helper lemmas (136 in PseudolineNOver3LowerBou plus private helpers in Schoenflies) do not carry standalone #print axioms queries; their axioms are audited transitively through the 4,802 queried theorems."
   },
   "claims": [
     {
       "id": "C1",
       "is_main": true,
-      "informal_statement": "There is an absolute δ in (0, 1) such that n ≥ 3 pseudolines, not all through one point, with at most δn through each point have more than (1/3 + δ)n² incidences, and some pseudoline contains more than (1/3 + δ)n vertices and at least ⌈n/3⌉ + 1. It assumes that every arrangement of pseudolines, not all through one point, is isomorphic to a wiring diagram.",
+      "informal_statement": "There is an absolute δ in (0, 1) such that n ≥ 3 pseudolines, not all through one point, with at most δn through each point have more than (1/3 + δ)n² incidences, and some pseudoline contains more than (1/3 + δ)n vertices and at least ⌈n/3⌉ + 1.",
       "lean_theorem": "PseudolineNOver3LowerBou.small_mult",
-      "lean_statement_sha256": "97466a61ac8fa8a22883fc7a334dfe448b43eaafeea5848d5b21cefbe8519a08",
+      "lean_statement_sha256": "e9335591afcfd2492352c2fdf800cff42c5c65eedd72462293ebd7781a36d6dd",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Lean proves C1 only under WiringTheorem (PseudolineNOver3LowerBou.WiringTheorem), the explicit premise h citing Goodman’s wiring diagram theorem in Felsner and Goodman, Theorem 5.1.4. The claims map discloses this premise. It supplies a single ambient homeomorphism and relabelling of each nonpencil. In Transfer.lean, exists_wiring proves the incidence and per-line equalities and the comparison of multiplicities. Applying small_mult_wiring preserves the same real δ in (0,1) before all n and arrangements. For n ≥ 3 the nonpencil and inclusive cap give the strict quadratic bound and both the strict linear and inclusive ceiling bounds on one line.",
       "witness_coverage": "inapplicable"
     },
     {
@@ -30,9 +30,9 @@
       "lean_statement_sha256": "87458f58c2eaaeca3213773a6753eabf3e7dae3a8fac0b9776d6a6594147ce59",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Counting.lean interchanges the finite sums over all vertices and labels, using vertices_finite and mult_eq_card. Each vertex contributes once on each line through it. The result holds for all n, including pencils. For n ≥ 3 division of this identity by n gives the stated arithmetic mean. As the source explains, the Lean statement is the equality of totals and has no separate average operator.",
       "witness_coverage": "required",
-      "nonvacuous_witness": "PseudolineNOver3LowerBou.Sanity.incidences_eq_sum_vertsOn_nonvacuous"
+      "nonvacuous_witness": "PseudolineNOver3LowerBou.Sanity.incidences_eq_sum_vertsOn_nonvacuous",
+      "justification": "Matches the informal double-counting identity exactly (and holds more generally for all n : ℕ and all A : PseudolineArrangement n, without requiring n ≥ 3 or non-pencil). Because A.vertices is finite (vertices_finite), both A.incidences (finsum) and A.vertsOn l (Set.ncard) are exact finite counts, and the arithmetic mean over n pseudolines is I/n by definition once I = ∑ l, A.vertsOn l. Proved unconditionally in Counting.lean with standard axioms only; non-vacuity is witnessed by Sanity.incidences_eq_sum_vertsOn_nonvacuous."
     },
     {
       "id": "C3",
@@ -42,9 +42,9 @@
       "lean_statement_sha256": "6052936e8eb129973c5d05d02b2e43ca1a5df5d1c30646e135ff459e4d5d13de",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Counting.lean maps each ordered pair of distinct labels to its unique intersection. The fibre over a vertex consists of all ordered pairs of different incident labels and has size r_v(r_v − 1). Summing these sizes gives n(n − 1) with no factor of two missing. The vertex set is finite and the identity holds even for n below three and for pencils.",
       "witness_coverage": "required",
-      "nonvacuous_witness": "PseudolineNOver3LowerBou.Sanity.sum_mult_mul_pred_nonvacuous"
+      "nonvacuous_witness": "PseudolineNOver3LowerBou.Sanity.sum_mult_mul_pred_nonvacuous",
+      "justification": "Matches the informal pair-counting identity exactly for all n : ℕ and all A : PseudolineArrangement n. Every vertex p ∈ A.vertices has A.mult p ≥ 2 (two_le_mult), so A.mult p - 1 never underflows in ℕ; on the right-hand side, n * (n - 1) equals 0 at n = 0 and n = 1 (matching the empty vertex sum) and agrees with integer subtraction for all n ≥ 1. Proved unconditionally in Counting.lean with standard axioms only; non-vacuity is witnessed by Sanity.sum_mult_mul_pred_nonvacuous."
     },
     {
       "id": "C4",
@@ -54,19 +54,18 @@
       "lean_statement_sha256": "f7e6654778a889950e6296e1a5f60090340c08adb504a6eed7c62742b965d366",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "For every natural n, Counting.lean covers the entire vertex set by a finite union over pairs of labels, taking the empty set for equal labels and a singleton for distinct labels. This proves finiteness, including when the vertex set is empty. Existence of a vertex and attainment of the maximum are separate issues.",
       "witness_coverage": "required",
-      "nonvacuous_witness": "PseudolineNOver3LowerBou.Sanity.vertices_finite_nonvacuous"
+      "nonvacuous_witness": "PseudolineNOver3LowerBou.Sanity.vertices_finite_nonvacuous",
+      "justification": "Matches the informal finiteness claim verbatim for every n : ℕ and every A : PseudolineArrangement n, proving A.vertices.Finite unconditionally in Counting.lean with standard axioms only and eliminating infinite-set default values in A.maxMult, A.incidences, and A.vertsOn. Non-vacuity is witnessed by Sanity.vertices_finite_nonvacuous."
     },
     {
       "id": "C5",
       "is_main": false,
-      "informal_statement": "There is an absolute `δ` in `(0, 1)` such that every wiring diagram with `n ≥ 3` wires in\n   which at most `δ n` wires take part in each crossing has more than `(1/3 + δ) n²` incidences,\n   and some wire takes part in more than `(1/3 + δ) n` crossings, hence in at least\n   `⌈n/3⌉ + 1`.",
+      "informal_statement": "There is an absolute `δ` in `(0, 1)` such that every wiring diagram with `n ≥ 3` wires in which at most `δ n` wires take part in each crossing has more than `(1/3 + δ) n²` incidences, and some wire takes part in more than `(1/3 + δ) n` crossings, hence in at least `⌈n/3⌉ + 1`.",
       "lean_theorem": "PseudolineNOver3LowerBou.small_mult_wiring",
       "lean_statement_sha256": "a19da970d7b2c5b132e8692456e394e2f628ae8993707b3084199198a57a220c",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Surplus.lean chooses a real δ in (0,1) before n and W. The inclusive cap applies at every s < W.len, with no restriction to two-wire crossings. The finite kernel estimates give the strict incidence surplus. Summing the crossings per wire yields one wire above the strict linear threshold, and 2 ≤ δn gives the required ceiling bound for that wire. The type has no literature premise.",
       "witness_coverage": "inapplicable"
     }
   ],
@@ -74,67 +73,59 @@
     {
       "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.maxMult",
       "kind": "junk_value_api",
-      "justification": "The image of the vertex set under mult is finite by vertices_finite, hence bounded. When small_mult uses maxMult, n ≥ 3 supplies distinct labels and their intersection supplies a vertex. The natural supremum is then a maximum. The zero defaults for empty or unbounded sets cannot affect this bound."
+      "justification": "Safe: sSup in ℕ returns 0 only on empty or unbounded sets. By vertices_finite, A.vertices is finite and every multiplicity is at most n, so A.mult '' A.vertices is always bounded above. Whenever n ≥ 3 (as required by small_mult), A.crossing 0 1 ensures A.vertices is nonempty and every vertex has multiplicity ≥ 2, so maxMult equals the true maximum. Verified by Sanity.generic_maxMult and Sanity.pencil_maxMult."
     },
     {
       "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.mult",
       "kind": "junk_value_api",
-      "justification": "Incident labels form a subset of Fin n for every point. Its Set.ncard is the finite count, as mult_eq_card shows. The infinite-set default is unreachable."
+      "justification": "Safe: {i : Fin n | p ∈ A.curve i} is a subset of the finite type Fin n, so Set.ncard never encounters an infinite set. Counting.lean:mult_eq_card proves equality with Finset.card."
     },
     {
       "declaration": "PseudolineNOver3LowerBou.PseudolineArrangement.vertsOn",
       "kind": "junk_value_api",
-      "justification": "The intersection with a fixed curve is a subset of the finite vertex set by vertices_finite. Its Set.ncard counts distinct points, including zero for an empty intersection. It never uses the infinite-set default."
+      "justification": "Safe: A.vertices ∩ A.curve l is a subset of A.vertices, which is finite by vertices_finite, so Set.ncard always returns the exact cardinality and never falls back to 0 on an infinite set."
     },
     {
       "declaration": "PseudolineNOver3LowerBou.WiringDiagram.height",
       "kind": "division_operator",
-      "justification": "The time parameter is (x + 1) times the length divided by the nonzero real 2. Even a diagram of length zero has a defined constant time."
+      "justification": "Safe: (x + 1) * W.len / 2 is exact real division by the nonzero constant 2. Moreover, WiringDiagram.height is used only in the unassumed WiringTheorem definition and does not appear in any of the five compared theorems."
     },
     {
       "declaration": "PseudolineNOver3LowerBou.WiringDiagram.height",
       "kind": "nat_truncating_sub",
-      "justification": "Both differences in height are real. The natural floor is cast back to ℝ in t minus its floor. On the drawing interval t is nonnegative, and at the last endpoint the next level has coefficient zero. The level difference can be negative."
+      "justification": "Safe static false positive: both subtractions (t - ⌊t⌋₊ and level n (...) - level n (...)) are exact ℝ subtractions rather than ℕ truncating subtraction, and kernel inspection confirms details: []. Also unused by the five compared theorems."
     },
     {
       "declaration": "PseudolineNOver3LowerBou.WiringDiagram.wire",
       "kind": "nat_truncating_sub",
-      "justification": "The third homogeneous coordinate is real 1 minus a maximum of real absolute values. There is no natural subtraction. At the boundary a zero last coordinate still leaves a nonzero triple, as square_ne ensures."
+      "justification": "Safe static false positive: 1 - max |x| |W.height i x| is exact ℝ subtraction rather than ℕ truncating subtraction, and kernel inspection confirms details: []. Also unused by the five compared theorems."
     },
     {
       "declaration": "PseudolineNOver3LowerBou.level",
       "kind": "division_operator",
-      "justification": "The quotient is in ℝ and its denominator is the cast of n. The argument k : Fin n implies k.val < n, so no application can have n = 0."
+      "justification": "Safe: (2 * (k : ℝ) + 1) / n is exact ℝ division, and the parameter k : Fin n guarantees 0 < n (k.pos), so division by zero cannot occur. Also unused by the five compared theorems."
     },
     {
       "declaration": "PseudolineNOver3LowerBou.level",
       "kind": "nat_truncating_sub",
-      "justification": "Subtracting 1 from the real quotient gives a signed real level. This operation permits negative heights and involves no natural predecessor."
+      "justification": "Safe static false positive: (2 * (k : ℝ) + 1) / n - 1 is exact ℝ subtraction rather than ℕ truncating subtraction, and kernel inspection confirms details: []. Also unused by the five compared theorems."
     },
     {
       "declaration": "PseudolineNOver3LowerBou.small_mult",
       "kind": "division_operator",
-      "justification": "Both strict arrangement bounds use 1/3 in ℝ. The ceiling takes the exact quotient (n : ℚ) / 3 with 1 added afterwards. Each divisor is the nonzero numeral 3, and the argument of the natural ceiling is nonnegative."
+      "justification": "Safe: both divisions are exact field divisions by the nonzero constant 3 — 1 / 3 in ℝ and (n : ℚ) / 3 in ℚ inside Nat.ceil (which is exact for nonnegative inputs)."
     },
     {
       "declaration": "PseudolineNOver3LowerBou.small_mult_wiring",
       "kind": "division_operator",
-      "justification": "For diagrams the incidence and wire thresholds use real thirds. The integer threshold takes the natural ceiling of rational n/3 before adding 1. The literal denominator 3 is nonzero in both fields."
+      "justification": "Safe: both divisions are exact field divisions by the nonzero constant 3 — 1 / 3 in ℝ and (n : ℚ) / 3 in ℚ inside Nat.ceil (which is exact for nonnegative inputs)."
     },
     {
       "declaration": "PseudolineNOver3LowerBou.sum_mult_mul_pred",
       "kind": "nat_truncating_sub",
-      "justification": "These are natural predecessors. Every vertex has multiplicity at least two by two_le_mult. For n ≥ 1 the right predecessor is ordinary subtraction. At n = 0 the product is zero and the vertex sum is empty, exactly the ordered pair count."
+      "justification": "Safe: genuine ℕ subtraction in A.mult p - 1 and n - 1. For every p ∈ A.vertices, two_le_mult gives A.mult p ≥ 2 so A.mult p - 1 never truncates. On the right-hand side, for n ≥ 1 there is no truncation, and at n = 0 both 0 * (0 - 1) in ℕ and 0 * (0 - 1) in ℤ equal 0, matching the empty vertex sum."
     }
   ],
-  "verdict": "PASS",
-  "blocking_reds": 0,
-  "external_hypotheses": [
-    {
-      "citation": "Theorem 5.1.4 in Felsner and Goodman (2017), Pseudoline arrangements, Chapter 5 of the Handbook of Discrete and Computational Geometry, 3rd edition, CRC Press, https://www.csun.edu/~ctoth/Handbook/chap5.pdf, where it is attributed to Goodman (1980), Proof of a conjecture of Burr, Grünbaum, and Sloane, Discrete Mathematics 32, 27–35",
-      "class": "external_literature_not_in_mathlib",
-      "name": "WiringTheorem"
-    }
-  ],
+  "external_hypotheses": [],
   "open_problems": []
 }

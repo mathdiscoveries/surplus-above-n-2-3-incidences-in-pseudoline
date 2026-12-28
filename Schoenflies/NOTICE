@@ -1,0 +1,45 @@
+Schoenflies: the Jordan curve and Jordan–Schoenflies theorems in Lean 4
+
+Copyright (c) 2026 Álvaro Begué.
+Licensed under the Apache License, Version 2.0 (the file LICENSE in this
+folder).
+
+Source: https://github.com/alonamaloh/schoenflies-lean, commit 05a43d2
+("Use mathematical names for completed theorems").
+
+This folder holds the 128 files of `Schoenflies/` that the modules
+`Schoenflies.JordanClosed` and `Schoenflies.JordanSchoenflies` import, directly
+or indirectly. The upstream root file `Schoenflies.lean`, the files
+`Schoenflies/Compose.lean` and `Schoenflies/InitialReverseTransfer.lean`, and
+the upstream `Comparator/` folder are not included. Every file keeps its
+upstream copyright and license header.
+
+Changes made here. Every file was turned into a Lean `module` file: the
+keyword `module` before the imports, every import made `public import`, and
+`@[expose] public section` after the imports. Each file says so in its header.
+Also, for Lean and Mathlib v4.35.0 (upstream uses v4.32.2):
+- `Endgame.lean`, `InitialPair.lean`, `SkeletonSectors.lean`: the deprecated
+  `Set.restrict` (and its lemmas) renamed to `Set.domRestrict`.
+- `Subarc.lean`: one `simpa` step rewritten as `change`/`rw`.
+And because this package builds with `autoImplicit = false`:
+- `Polygonal.lean`: the variable `I` of `injOn_lineMap`, auto-bound upstream,
+  is bound explicitly as `{I : Set ℝ}`.
+- `Strip.lean`: the variables `t'`, `s'` of `off_injective`, auto-bound
+  upstream, are bound explicitly as `{t' s' : ℝ}`.
+- `Graph/Relabel.lean`: the variables `e`, `x`, `y` of `IsLink.relabelEdges`
+  and `u`, `v`, `W` of `IsWalk.relabelEdges`, `IsPath.relabelEdges` and
+  `IsPathGraph.relabelEdges`, auto-bound upstream, are bound explicitly.
+- `RefinementStars.lean`: the variable `D'` of `Refines.parent_carrier` and
+  `Refines.star_carrier_subset`, auto-bound upstream, is bound explicitly.
+- `FiniteTransfer.lean`: the type variable `α` of
+  `exists_injective_pinned_avoiding`, auto-bound upstream, is bound explicitly.
+- `FreshDenseSelection.lean`: the type variable `γ` of the section
+  `TargetSegmentCover`, auto-bound upstream, is bound explicitly.
+And because a `module` file does not unfold Mathlib's `Graph.deleteVerts`:
+- `Graph/Relabel.lean` (`IsWalk.relabelEdges_deleteVerts`) and
+  `InitialPair.lean` (`deleteVert_connected_initSkel`): membership in the vertex
+  set of `deleteVerts` is rewritten with `Graph.vertexSet_deleteVerts` before it
+  is used.
+Each of these ten files says so in its header too. The module comment in
+`JordanClosed.lean` also corrects the reference to the first sentence of
+`thm:general-crosscut`. Nothing else is changed.

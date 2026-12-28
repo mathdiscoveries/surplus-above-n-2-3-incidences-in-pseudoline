@@ -8,9 +8,10 @@ Check 1, Lemma 4.2. The numbers d_m are computed as fractions, with d_0 = 0,
     d_1 = 32/45 and -d_m > 2/(3 m^2) for m = 2, ..., 500. Two truncated
     Fourier series are compared with their functions in floating point.
 Check 2a, the randomized-rank inequality of Section 7. Finitely supported
-    measures in floating point, in three separate groups: a grid, inputs with
-    repeated or clustered directions, and regular polygons. The numbers count
-    inputs. Two inputs can give the same measure.
+    measures in floating point, in three separate groups: a grid, a second
+    group, and regular polygons. The second group has one measure in two forms,
+    with a double weight on one direction and with that direction listed twice,
+    and nine inputs with clustered directions. The numbers count inputs.
 Check 2b, Lemma 4.2, parts (2) and (3). Other measures, also in floating
     point: random ones, and nearly uniform ones for which the right side of
     the bound in part (3) is less than 1.
@@ -108,7 +109,7 @@ def check_rank_inequality():
                 for k in (2, 3, 4, 6, 12, 50, 200)]
     assert all(a < b for a, b in zip(polygons, polygons[1:]))
 
-    for name, values in [('grid', grid), ('repeated or clustered', special),
+    for name, values in [('grid', grid), ('two forms, clusters', special),
                          ('regular polygons', polygons)]:
         assert max(values) <= 1 / 3 + TOL
         print(f'Check 2a passed: {name}, {len(values)} inputs, '

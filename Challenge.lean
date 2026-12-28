@@ -171,7 +171,7 @@ Goodman (1980): every arrangement of pseudolines, not all through one point, is
 isomorphic to a wiring diagram. An isomorphism is a homeomorphism of the projective
 plane taking each pseudoline to the corresponding wire, and `σ` numbers the
 pseudolines in the order of the wires. This is a published theorem that Mathlib does
-not have. It is used only as an explicit hypothesis. -/
+not have. Only the alternative proof in `Transfer.lean` takes it as a hypothesis. -/
 def WiringTheorem : Prop :=
   ∀ (n : ℕ) (A : PseudolineArrangement n), ¬ A.IsPencil →
     ∃ (W : WiringDiagram n) (σ : Equiv.Perm (Fin n)) (e : RP2 ≃ₜ RP2),
@@ -182,10 +182,8 @@ def WiringTheorem : Prop :=
 /-- **Theorem.** There is an absolute constant `δ` in `(0, 1)` such that every
 arrangement of `n ≥ 3` pseudolines, not all through one point, with `M ≤ δ n` has
 `I > (1/3 + δ) n²`. Some pseudoline then contains more than `(1/3 + δ) n` vertices,
-and at least `⌈n/3⌉ + 1`. The hypothesis `h` is the published theorem that every
-arrangement of pseudolines, not all through one point, is isomorphic to a wiring
-diagram. -/
-theorem small_mult (h : WiringTheorem) :
+and at least `⌈n/3⌉ + 1`. No hypothesis from the literature is assumed. -/
+theorem small_mult :
     ∃ δ : ℝ, 0 < δ ∧ δ < 1 ∧ ∀ (n : ℕ) (A : PseudolineArrangement n),
       3 ≤ n → ¬ A.IsPencil → (A.maxMult : ℝ) ≤ δ * n →
         (1 / 3 + δ) * (n : ℝ) ^ 2 < A.incidences ∧

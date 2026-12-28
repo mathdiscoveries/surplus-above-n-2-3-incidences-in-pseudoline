@@ -10,6 +10,7 @@ public import PseudolineNOver3LowerBou.Conic
 public import PseudolineNOver3LowerBou.Surplus
 public import PseudolineNOver3LowerBou.Transfer
 public import PseudolineNOver3LowerBou.Wires
+public import PseudolineNOver3LowerBou.Main
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
@@ -20,8 +21,7 @@ import Mathlib.Tactic.Ring
 The tests include positive and negative examples and witnesses for the arrangement
 and diagram conditions. For `WiringTheorem` they give an equivalent statement and a
 condition that would refute it. The curves in the tests are written out in
-homogeneous coordinates `[x : y : z]`. The public definitions that
-only the proofs use are tested in `HelperTests.lean`. -/
+homogeneous coordinates `[x : y : z]`. See `HelperTests.lean` for tests of auxiliary definitions. -/
 
 public section
 
@@ -382,6 +382,20 @@ theorem centre_mem_wire {n : ℕ} (W : WiringDiagram n) (h : W.len = 1) (i : Fin
 /-- No wire passes through the point `[0 : 1 : 0]`, the middle of the top side. -/
 theorem top_not_mem_wire {n : ℕ} (W : WiringDiagram n) (i : Fin n) {p : RP2}
     (hp : Represents ![0, 1, 0] p) : ¬ p ∈ W.wire i := W.top_not_mem_wire i hp
+
+/-! ## A line at infinity for a pencil -/
+
+/-- Lemma 2.1 also applies when the three lines are concurrent. -/
+theorem pencil_has_lineAtInfinity :
+    ∃ (A : PseudolineArrangement 3) (L : Set RP2), A.IsPencil ∧ IsLineAtInfinity A L := by
+  obtain ⟨L, hL⟩ := lineAtInfinityTheorem 3 (pencilLines 3) (by decide)
+  exact ⟨pencilLines 3, L, pencilLines_isPencil 3, hL⟩
+
+/-- An original line fails the vertex avoidance test. -/
+theorem pencil_member_not_lineAtInfinity (A : PseudolineArrangement 3) (hA : A.IsPencil)
+    (i : Fin 3) : ¬ IsLineAtInfinity A (A.curve i) := by
+  obtain ⟨p, hp⟩ := hA
+  exact fun h => h.2.1 p (hp i) ⟨0, 1, by decide, hp 0, hp 1⟩
 
 /-! ## The wiring theorem -/
 

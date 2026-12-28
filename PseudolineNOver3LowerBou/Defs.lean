@@ -170,7 +170,7 @@ Goodman (1980): every arrangement of pseudolines, not all through one point, is
 isomorphic to a wiring diagram. An isomorphism is a homeomorphism of the projective
 plane taking each pseudoline to the corresponding wire, and `σ` numbers the
 pseudolines in the order of the wires. This is a published theorem that Mathlib does
-not have. It is used only as an explicit hypothesis. -/
+not have. Only the alternative proof in `Transfer.lean` takes it as a hypothesis. -/
 def WiringTheorem : Prop :=
   ∀ (n : ℕ) (A : PseudolineArrangement n), ¬ A.IsPencil →
     ∃ (W : WiringDiagram n) (σ : Equiv.Perm (Fin n)) (e : RP2 ≃ₜ RP2),
