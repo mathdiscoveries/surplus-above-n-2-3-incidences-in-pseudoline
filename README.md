@@ -112,13 +112,6 @@ changes.
 - Ben Lund, *[Piercing spanned lines and hyperplanes](https://arxiv.org/abs/2610.25828)*, Abstract. A bound for the number of points whose spanned lines are all met by t other points. Only the abstract was read.
 - Rutger Campbell, Jim Geelen, Matthew E. Kroeker, *[Average plane-size in complex-representable matroids](https://doi.org/10.1007/s00493-025-00181-z)*, Combinatorica 45 (2025), article 53, Abstract. Upper bounds for average sizes of flats. The abstract gives no lower bound for incidences. Only the abstract was read.
 
-## Correction to a Note in the Statement Audit
-
-`Verify.lean` asks for the axioms of 4802 declarations: the five compared theorems, 4796 other
-theorems and one definition, `ArcData.localSequences` in `Sequences.lean`. The note under `scope` in
-`PseudolineNOver3LowerBou/fidelity.json` counts this definition among the supporting theorems and
-lemmas and says that no definition has a query of its own. Its total of 4802 is right.
-
 ## Corrections to the Search Log
 
 The entries of the search log [`sources/litsearch.md`](sources/litsearch.md) are kept as they were written. Row C6 quotes
