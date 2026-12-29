@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
       "path": "CITATION.cff",
@@ -695,15 +695,15 @@
     },
     {
       "path": "PseudolineNOver3LowerBou/fidelity.json",
-      "source_sha256": "b9e1a0303c614089191165118dd6d4146b77449e233381d59637884c6ba4a7fb",
+      "source_sha256": "d71b24cf5295c595eba798df71cd1e4719188be07b49c5a90cbed367d06c6c70",
       "source_lines": 156,
-      "reader_sha256": "b3ce7fad557b9d072ccdaceec012759335a83ccf30ace86c69937d22f53d4f0e",
+      "reader_sha256": "0a6e25ea5424e5f35068f4defb461ead699c46467e4bdab52eaf42e8e6fc2826",
       "reader_lines": 132,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "PseudolineNOver3LowerBou/receipt.json",
-      "source_sha256": "3da5e1b26b991fbde1a1eb1ba6919b3a694724a98d5a3f20864008f8911f77fd",
+      "source_sha256": "e456d86d072c35fcc114d9a9a2684781dbcfa008f970028932814df131ae1f4d",
       "source_lines": 11092,
       "reader_sha256": "5184f0b6ac1e794025c0c19736289fff6b4e5a307dc46b6e6cfd977bb65981b8",
       "reader_lines": 10538,
@@ -713,7 +713,7 @@
       "path": "README.md",
       "source_sha256": "c879a5a8cbe7982e41ea1f0ebb2bc1da88b61f54a875adbbbc743c0478dbb601",
       "source_lines": 142,
-      "reader_sha256": "00167c8cbb488b31c5a3e34e942128184471cf99c08bfb269f442945adb8b439",
+      "reader_sha256": "37895cd8c2878493277472eccaf4c8f824f79dfb6a822d5111fb13a78fbd9826",
       "reader_lines": 144,
       "summary": "reader checksum note added"
     },

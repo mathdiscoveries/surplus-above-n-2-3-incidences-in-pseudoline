@@ -9,7 +9,7 @@
     "specification_definitions": 24,
     "compared_theorems": 5,
     "supporting": 4797,
-    "note": "PseudolineNOver3LowerBou/Verify.lean runs standalone #print axioms on 4,802 declarations: the 5 compared theorems from Challenge.lean and 4,797 supporting theorems and lemmas across PseudolineNOver3LowerBou (544 supporting, including 62 Sanity tests and 58 HelperTests), Graph (624), and the bundled Schoenflies port (3,629). Every queried declaration uses only standard Lean axioms (propext, Classical.choice, Quot.sound). Definitions, structures, instances (1,231 custom definitions in the trusted definition surface, of which 24 specification definitions are checked by the comparator alongside the 5 compared theorems), and private helper lemmas (136 in PseudolineNOver3LowerBou plus private helpers in Schoenflies) do not carry standalone #print axioms queries; their axioms are audited transitively through the 4,802 queried theorems."
+    "note": "PseudolineNOver3LowerBou/Verify.lean runs #print axioms on 4,802 declarations: the 5 library theorems that prove the statements compared in Challenge.lean, 4,796 other theorems and lemmas, and 1 definition (PseudolineNOver3LowerBou.ArcData.localSequences). Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. Every queried declaration uses only standard Lean axioms (propext, Classical.choice, Quot.sound)."
   },
   "claims": [
     {
