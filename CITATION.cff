@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "A Uniform Surplus Above n^2/3 Incidences for Low-Multiplicity Pseudoline Arrangements (Lean 4)"
+title: "Surplus Above n^2/3 Incidences in Pseudoline Arrangements (Lean 4)"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

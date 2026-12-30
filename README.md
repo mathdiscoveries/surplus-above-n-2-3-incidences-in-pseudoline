@@ -1,4 +1,4 @@
-# A Uniform Surplus Above n^2/3 Incidences for Low-Multiplicity Pseudoline Arrangements (Lean 4)
+# Surplus Above n^2/3 Incidences in Pseudoline Arrangements (Lean 4)
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
